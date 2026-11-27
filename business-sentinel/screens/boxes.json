@@ -1,0 +1,56 @@
+{
+ "alertsCard": {
+  "x": 288,
+  "y": 925.28125,
+  "width": 712,
+  "height": 143
+ },
+ "sentinelAlert": {
+  "x": 305,
+  "y": 1025.28125,
+  "width": 678,
+  "height": 26
+ },
+ "dismiss": {
+  "x": 881,
+  "y": 290.421875,
+  "width": 69.65625,
+  "height": 25.5
+ },
+ "runScan": {
+  "x": 896.28125,
+  "y": 80,
+  "width": 103.71875,
+  "height": 40
+ },
+ "header": {
+  "x": 288,
+  "y": 80,
+  "width": 712,
+  "height": 40
+ },
+ "grid": {
+  "x": 288,
+  "y": 194,
+  "width": 712,
+  "height": 285.75
+ },
+ "answer": {
+  "x": 288,
+  "y": 325,
+  "width": 712,
+  "height": 173
+ },
+ "form": {
+  "x": 288,
+  "y": 140,
+  "width": 712,
+  "height": 161
+ },
+ "head": {
+  "x": 288,
+  "y": 80,
+  "width": 712,
+  "height": 36
+ }
+}

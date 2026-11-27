@@ -1,0 +1,117 @@
+[
+ {
+  "planned": 6.0,
+  "sentences": [
+   {
+    "text": "Meet Business Sentinel, in Mega-Net ERP Cloud.",
+    "caption": "Meet Business Sentinel",
+    "dur": 2.865
+   }
+  ]
+ },
+ {
+  "planned": 11.0,
+  "sentences": [
+   {
+    "text": "Most owners find money problems too late.",
+    "caption": "Problems are found too late",
+    "dur": 2.1900000000000004
+   },
+   {
+    "text": "A payment nobody chased. Cash that left with no record. Stock that quietly went missing.",
+    "caption": "Unchased payments. Unrecorded cash. Missing stock.",
+    "dur": 6.7025
+   }
+  ]
+ },
+ {
+  "planned": 17.0,
+  "sentences": [
+   {
+    "text": "Business Sentinel checks five things.",
+    "caption": "Five checks",
+    "dur": 2.0025000000000004
+   },
+   {
+    "text": "Cash or bank movements with no matching record.",
+    "caption": "Cash or bank movement, no record",
+    "dur": 2.29
+   },
+   {
+    "text": "Credit sales with no invoice or receipt.",
+    "caption": "Credit sale, no invoice or receipt",
+    "dur": 2.2525
+   },
+   {
+    "text": "Unusually large or rare entries in your books.",
+    "caption": "Unusual entries in your books",
+    "dur": 2.565
+   },
+   {
+    "text": "Customers long overdue who have never paid.",
+    "caption": "Overdue customers who never paid",
+    "dur": 2.2150000000000003
+   },
+   {
+    "text": "And stock that dropped with no record.",
+    "caption": "Stock drop with no record",
+    "dur": 1.8775
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "Choose Run Scan, and each problem appears as an alert, marked critical, warning or info.",
+    "caption": "Run Scan: alerts by severity",
+    "dur": 5.214999999999999
+   },
+   {
+    "text": "Your dashboard shows how many are still open.",
+    "caption": "Dashboard shows open alerts",
+    "dur": 2.24
+   }
+  ]
+ },
+ {
+  "planned": 8.0,
+  "sentences": [
+   {
+    "text": "Want to know more? Ask the AI Assistant in plain words, like who owes us the most money.",
+    "caption": "Ask: Who owes us the most money?",
+    "dur": 5.39
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "To act, read the alert, then chase the customer or fix the record.",
+    "caption": "Chase it or fix the record",
+    "dur": 3.89
+   },
+   {
+    "text": "Once you have looked, dismiss it, and it stays dismissed.",
+    "caption": "Dismiss it. It stays dismissed.",
+    "dur": 3.365
+   }
+  ]
+ },
+ {
+  "planned": 6.0,
+  "sentences": [
+   {
+    "text": "Business Sentinel. Spot problems sooner.",
+    "caption": "Spot problems sooner",
+    "dur": 3.1025
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]
