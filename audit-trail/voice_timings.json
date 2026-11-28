@@ -1,0 +1,107 @@
+[
+ {
+  "planned": 6.0,
+  "sentences": [
+   {
+    "text": "Meet the Audit Trail, in Mega-Net ERP Cloud.",
+    "caption": "Meet the Audit Trail",
+    "dur": 2.74
+   }
+  ]
+ },
+ {
+  "planned": 10.0,
+  "sentences": [
+   {
+    "text": "A price changed. A user's role changed. And nobody knows who did it.",
+    "caption": "Something changed. Who did it?",
+    "dur": 5.514999999999999
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "The Audit Trail keeps a record of key actions in your business.",
+    "caption": "A record of key actions",
+    "dur": 3.3275
+   },
+   {
+    "text": "Only the Owner and Admin roles can open it. Every other role is refused.",
+    "caption": "Owner and Admin only",
+    "dur": 4.677499999999999
+   },
+   {
+    "text": "Today it is read through the system's data link, not a menu in the app.",
+    "caption": "Read through a data link (API) today",
+    "dur": 3.64
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "Every entry says who did it, what they did, when, and which record it touched.",
+    "caption": "Who. What. When. Which record.",
+    "dur": 4.1274999999999995
+   },
+   {
+    "text": "Sign-ins, new users, role changes, settings, customers, invoices and payroll are recorded.",
+    "caption": "Sign-ins, roles, settings, customers, invoices, payroll",
+    "dur": 6.489999999999999
+   }
+  ]
+ },
+ {
+  "planned": 11.0,
+  "sentences": [
+   {
+    "text": "Newest entries come first.",
+    "caption": "Newest first",
+    "dur": 1.5775
+   },
+   {
+    "text": "Some changes also keep the before and after, like a payroll rate moving from eight to ten percent.",
+    "caption": "Before and after: 8 to 10 percent",
+    "dur": 4.8774999999999995
+   },
+   {
+    "text": "Payroll entries name the person, never the salary.",
+    "caption": "Names, never salaries",
+    "dur": 2.7275
+   }
+  ]
+ },
+ {
+  "planned": 12.0,
+  "sentences": [
+   {
+    "text": "Nobody can quietly rewrite history.",
+    "caption": "No quiet rewrites",
+    "dur": 1.8900000000000001
+   },
+   {
+    "text": "Entries cannot be edited or deleted through the app, even by the Owner. The system refuses.",
+    "caption": "Cannot be edited or deleted through the app",
+    "dur": 6.0275
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "So owner, staff, accountant and auditor share one record they can trust.",
+    "caption": "One record everyone can trust",
+    "dur": 4.227499999999999
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]
