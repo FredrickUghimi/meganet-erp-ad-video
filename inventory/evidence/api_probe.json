@@ -1,0 +1,471 @@
+{
+ "role_flags_default": {
+  "purchasing_staff": {
+   "can_view_accounting": false,
+   "can_manage_inventory": false,
+   "can_record_sales": false,
+   "can_manage_purchases": true,
+   "can_view_documents": false
+  },
+  "inventory_manager": {
+   "can_view_accounting": false,
+   "can_manage_inventory": true,
+   "can_record_sales": false,
+   "can_manage_purchases": false,
+   "can_view_documents": false
+  },
+  "staff": {
+   "can_view_accounting": false,
+   "can_manage_inventory": false,
+   "can_record_sales": true,
+   "can_manage_purchases": false,
+   "can_view_documents": false
+  },
+  "owner": {
+   "can_view_accounting": true,
+   "can_manage_inventory": true,
+   "can_record_sales": true,
+   "can_manage_purchases": true,
+   "can_view_documents": false
+  },
+  "admin": {
+   "can_view_accounting": true,
+   "can_manage_inventory": true,
+   "can_record_sales": true,
+   "can_manage_purchases": true,
+   "can_view_documents": false
+  },
+  "sales_staff": {
+   "can_view_accounting": false,
+   "can_manage_inventory": false,
+   "can_record_sales": true,
+   "can_manage_purchases": false,
+   "can_view_documents": false
+  }
+ },
+ "create_with_quantity_in_body": {
+  "quantity_on_hand_returned": "0.00",
+  "cost_price_returned": "0.00",
+  "reorder_level": "5.00"
+ },
+ "patch_quantity": {
+  "status": 200,
+  "body": {
+   "id": 1,
+   "item_type": "product",
+   "sku": "T-1",
+   "name": "Probe Widget",
+   "description": "",
+   "category": "",
+   "track_inventory": true,
+   "unit_price": "25.00",
+   "cost_price": "0.00",
+   "quantity_on_hand": "0.00",
+   "reorder_level": "5.00",
+   "is_active": true,
+   "created_at": "2026-11-28T13:45:15.507150Z",
+   "updated_at": "2026-11-28T13:45:15.514784Z"
+  }
+ },
+ "patch_quantity_after": {
+  "quantity_on_hand": "0.00",
+  "cost_price": "0.00"
+ },
+ "new_product_at_zero_is_flagged_low": true,
+ "post_stock_movement_direct": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"POST\" not allowed.",
+    "details": "Method \"POST\" not allowed."
+   }
+  }
+ },
+ "post_adjustment_endpoint": {
+  "status": 404,
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\">\n  <title>Page not found at /api/v1/stock-adjustments/</title>\n  <meta name=\"robots\" conten"
+ },
+ "average_cost": {
+  "after_10_at_10": [
+   "10.00",
+   "10.00"
+  ],
+  "after_10_more_at_20": [
+   "20.00",
+   "15.00"
+  ]
+ },
+ "inventory_report_row": {
+  "quantity_on_hand": "20.00",
+  "cost_price": "15.00",
+  "stock_value": "300.00",
+  "reorder_level": "5.00",
+  "is_low_stock": false
+ },
+ "inventory_report_keys": [
+  "low_stock",
+  "low_stock_count",
+  "product_count",
+  "products",
+  "total_quantity",
+  "total_stock_value"
+ ],
+ "threshold": [
+  {
+   "step": "start: 20 in stock, reorder 5",
+   "stock": "20.00",
+   "status": null,
+   "low_on_dashboard": false,
+   "low_notifications_for_owner": 0
+  },
+  {
+   "step": "cashier sells 14 -> 6 (above)",
+   "stock": "6.00",
+   "status": 201,
+   "low_on_dashboard": false,
+   "low_notifications_for_owner": 0
+  },
+  {
+   "step": "cashier sells 1 -> 5 (exactly at reorder)",
+   "stock": "5.00",
+   "status": 201,
+   "low_on_dashboard": true,
+   "low_notifications_for_owner": 1
+  },
+  {
+   "step": "cashier sells 1 -> 4 (already low)",
+   "stock": "4.00",
+   "status": 201,
+   "low_on_dashboard": true,
+   "low_notifications_for_owner": 1
+  },
+  {
+   "step": "cashier sells 4 -> 0 (zero)",
+   "stock": "0.00",
+   "status": 201,
+   "low_on_dashboard": true,
+   "low_notifications_for_owner": 1
+  },
+  {
+   "step": "cashier tries to sell 1 more at 0 (blocked)",
+   "stock": "0.00",
+   "status": 400,
+   "low_on_dashboard": true,
+   "low_notifications_for_owner": 1
+  },
+  {
+   "step": "owner buys 20 -> 20 (back above)",
+   "stock": "20.00",
+   "status": 201,
+   "low_on_dashboard": false,
+   "low_notifications_for_owner": 1
+  },
+  {
+   "step": "owner sells 15 -> 5 (exactly at reorder, owner is the actor)",
+   "stock": "5.00",
+   "status": 201,
+   "low_on_dashboard": true,
+   "low_notifications_for_owner": 1
+  }
+ ],
+ "oversell_at_zero": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": "Only 0.00 of 'Probe Widget' in stock; cannot sell 1.00."
+    }
+   }
+  }
+ },
+ "notification_example": [
+  {
+   "id": 1,
+   "kind": "low_stock",
+   "title": "Low stock: Probe Widget",
+   "message": "Probe Widget (T-1) is down to 5.00, at or below its reorder level of 5.00.",
+   "object_type": "Product",
+   "object_id": "1",
+   "created_at": "2026-11-28 13:45:15.862971+00:00",
+   "read_at": null,
+   "is_read": false
+  }
+ ],
+ "stock_after_purchase_does_not_notify": "purchases never call the low-stock hook (apps.purchases)",
+ "oversell_by_one": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": "Only 5.00 of 'Probe Gadget' in stock; cannot sell 6.00."
+    }
+   }
+  }
+ },
+ "qty_after_blocked_sale": "5.00",
+ "sell_exactly_all": {
+  "status": 201,
+  "body": {
+   "id": 6,
+   "customer": 1,
+   "customer_name": "Sample Customer A Ltd",
+   "sale_date": "2026-11-02",
+   "total_amount": "125.00",
+   "amount_received": "0.00",
+   "bank_account": null,
+   "bank_account_name": null,
+   "project": null,
+   "project_name": null,
+   "balance_due": "125.00",
+   "created_by_email": "cashier@probe.example",
+   "created_at": "2026-11-28T13:45:16.363460Z",
+   "lines": [
+    {
+     "id": 6,
+     "product": 2,
+     "product_sku": "T-2",
+     "product_name": "Probe Gadget",
+     "item_type": "product",
+     "quantity": "5.00",
+     "unit_price": "25.00",
+     "unit_cost": "4.00",
+     "line_total": "125.00"
+    }
+   ]
+  }
+ },
+ "qty_after_selling_all": "0.00",
+ "low_after_selling_all": true,
+ "reorder_0_at_zero_stock": {
+  "stock": "0.00",
+  "low": false
+ },
+ "untracked_sale": {
+  "status": 201,
+  "stock_after": "0.00",
+  "low": false
+ },
+ "purchase_untracked": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "product": [
+        "This product doesn't track inventory and can't be purchased as stock \u2014 record a non-stock cost as an Expense instead."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "service_with_track_inventory_true": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "track_inventory": [
+      "A service has no stock to track."
+     ]
+    }
+   }
+  }
+ },
+ "service": {
+  "status": 201,
+  "track_inventory": false,
+  "reorder_level": "0.00",
+  "sku": "SVC-0001"
+ },
+ "service_sale_status": 201,
+ "purchase_service": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "product": [
+        "This is a service \u2014 it has no stock to purchase. Record what you paid for it as an Expense instead."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "untrack_with_stock": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "track_inventory": [
+      "This product still has stock on hand, so it can't stop being tracked."
+     ]
+    }
+   }
+  }
+ },
+ "delete_product_with_movements": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": [
+     "This product has sales, purchases, or stock movements recorded and cannot be deleted. Deactivate it instead."
+    ]
+   }
+  }
+ },
+ "delete_product_never_used": {
+  "status": 204,
+  "body": null
+ },
+ "deactivate": {
+  "status": 200,
+  "body": {
+   "id": 1,
+   "item_type": "product",
+   "sku": "T-1",
+   "name": "Probe Widget",
+   "description": "",
+   "category": "",
+   "track_inventory": true,
+   "unit_price": "25.00",
+   "cost_price": "15.00",
+   "quantity_on_hand": "5.00",
+   "reorder_level": "5.00",
+   "is_active": false,
+   "created_at": "2026-11-28T13:45:15.507150Z",
+   "updated_at": "2026-11-28T13:45:16.635279Z"
+  }
+ },
+ "deactivated_listed_in_alerts": false,
+ "deactivated_in_inventory_report": false,
+ "sell_inactive": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "product": [
+        "This product is inactive."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "sales_return": {
+  "status": 201,
+  "stock_before": "4.00",
+  "stock_after": "5.00"
+ },
+ "purchase_return": {
+  "status": 201,
+  "stock_before": "15.00",
+  "stock_after": "5.00",
+  "cost_before": "25.00",
+  "cost_after": "25.00"
+ },
+ "quotes_for_same_stock": {
+  "stock_after_two_quotes_of_5": "5.00"
+ },
+ "convert_first": {
+  "status": 201,
+  "stock_after": "0.00"
+ },
+ "convert_second_when_stock_gone": {
+  "status": 400,
+  "body": {
+   "lines": "Only 0.00 of 'Probe Quoted' in stock; cannot sell 5.00."
+  }
+ },
+ "permissions": {
+  "plain_staff_lists_products": 200,
+  "cashier_lists_products": 200,
+  "cashier_creates_product": 403,
+  "cashier_reads_stock_movements": 403,
+  "stock_manager_reads_stock_movements": 200,
+  "stock_manager_records_sale": 403,
+  "buyer_lists_products": 200,
+  "cashier_inventory_report": 403,
+  "stock_manager_inventory_report": 200,
+  "stock_manager_dashboard_low_stock_visible": true,
+  "cashier_dashboard_low_stock_visible": true,
+  "stock_manager_notifications": [
+   "Low stock: Probe Quoted",
+   "Low stock: Probe Widget",
+   "Low stock: Probe Gadget"
+  ],
+  "cashier_notifications_low_stock": []
+ },
+ "dashboard_alert_messages": [
+  "Probe Gadget is low on stock (0.00 left, reorder at 3.00).",
+  "Probe Quoted is low on stock (0.00 left, reorder at 2.00).",
+  "Probe Widget is low on stock (5.00 left, reorder at 5.00)."
+ ],
+ "sentinel_checks": [],
+ "movement_types_seen": [
+  "purchase",
+  "purchase_return",
+  "sale",
+  "sales_return"
+ ],
+ "audit_actions_seen": [
+  "invoice.created",
+  "product.created",
+  "product.deleted",
+  "product.updated",
+  "purchase.created",
+  "purchase_return.created",
+  "quotation.accept",
+  "quotation.converted",
+  "quotation.created",
+  "quotation.send",
+  "sale.created",
+  "sales_return.created"
+ ],
+ "audit_product_updated_metadata": [
+  {
+   "sku": "T-1",
+   "name": "Probe Widget"
+  }
+ ],
+ "audit_product_deleted": [
+  {
+   "sku": "T-5",
+   "name": "Probe Never Used"
+  }
+ ],
+ "audit_sale_created_example": [
+  {
+   "actor": "cashier@probe.example",
+   "metadata": {
+    "customer_id": 1,
+    "total_amount": "25.00"
+   }
+  }
+ ],
+ "audit_has_stock_actions": []
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "planned": 5.0,
+  "sentences": [
+   {
+    "text": "Inventory, in Mega-Net ERP Cloud.",
+    "caption": "Know what you have. Get warned first.",
+    "dur": 2.3400000000000003
+   }
+  ]
+ },
+ {
+  "planned": 7.0,
+  "sentences": [
+   {
+    "text": "You find out you are out of stock when a customer is already waiting.",
+    "caption": "Out of stock, customer waiting",
+    "dur": 3.165
+   }
+  ]
+ },
+ {
+  "planned": 10.0,
+  "sentences": [
+   {
+    "text": "Your product list shows how much of each item is in stock.",
+    "caption": "Stock level for every product",
+    "dur": 2.8400000000000003
+   },
+   {
+    "text": "A Low Stock badge marks anything at or below its reorder level.",
+    "caption": "Low Stock badge",
+    "dur": 3.2275
+   }
+  ]
+ },
+ {
+  "planned": 15.0,
+  "sentences": [
+   {
+    "text": "To add a product, type the level where you want a warning.",
+    "caption": "Set a reorder level",
+    "dur": 2.8775
+   },
+   {
+    "text": "It starts with zero in stock, until you record a purchase from your supplier.",
+    "caption": "A purchase puts stock up",
+    "dur": 3.8525
+   },
+   {
+    "text": "Leave the level at zero, and that product never raises a warning.",
+    "caption": "Level 0 means no warning",
+    "dur": 3.515
+   }
+  ]
+ },
+ {
+  "planned": 14.0,
+  "sentences": [
+   {
+    "text": "Each sale takes stock down.",
+    "caption": "Each sale takes stock down",
+    "dur": 1.3775
+   },
+   {
+    "text": "The app refuses a sale for more than you have.",
+    "caption": "No selling what you don't have",
+    "dur": 2.3150000000000004
+   },
+   {
+    "text": "And when a sale brings a product to its reorder level, the warning is raised.",
+    "caption": "Warning at the reorder level",
+    "dur": 3.7900000000000005
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "The dashboard lists every product that is low, and repeats it in the business alerts.",
+    "caption": "Dashboard and Business Alerts",
+    "dur": 4.477499999999999
+   },
+   {
+    "text": "Owners and stock managers also get a notification, in the bell at the top.",
+    "caption": "A notification in the bell",
+    "dur": 3.94
+   }
+  ]
+ },
+ {
+  "planned": 11.0,
+  "sentences": [
+   {
+    "text": "The inventory report shows what is low, how much stock you hold, and its value at average cost.",
+    "caption": "Inventory report",
+    "dur": 4.9025
+   },
+   {
+    "text": "The app warns you. Ordering more is still up to you.",
+    "caption": "It warns. You reorder.",
+    "dur": 3.4525000000000006
+   }
+  ]
+ },
+ {
+  "planned": 7.0,
+  "sentences": [
+   {
+    "text": "Set your levels once, and let the app watch your stock.",
+    "caption": "Set levels once",
+    "dur": 2.915
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]
