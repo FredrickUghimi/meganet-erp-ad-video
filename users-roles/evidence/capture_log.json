@@ -1,0 +1,400 @@
+{
+ "users_before": [
+  "Sample Owner owner@sample.example Owner Nov 28, 2026",
+  "Sample Cashier cashier@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Accountant accounts@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Storekeeper stores@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Leaver leaver@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Admin admin@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password"
+ ],
+ "owner_menu_users_page": [
+  "Dashboard",
+  "Customers",
+  "Products & Services",
+  "Banking",
+  "Messages",
+  "Messaging Settings",
+  "Announcements",
+  "Manage",
+  "New announcement",
+  "Projects",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "Project Reports",
+  "My Timesheet",
+  "Time Approvals",
+  "Time Reports",
+  "Capacity Planner",
+  "Allocations",
+  "My Allocations",
+  "Resource Timeline",
+  "Resource Reports",
+  "Holidays & Capacity",
+  "Sales",
+  "Quotations",
+  "Invoices",
+  "Receipts",
+  "Sales Returns",
+  "My Day",
+  "Leads",
+  "Pipeline",
+  "Opportunities",
+  "Forecast",
+  "Reports",
+  "Pipeline settings",
+  "Purchases",
+  "Purchase Returns",
+  "Suppliers",
+  "Expenses",
+  "Payments",
+  "Employees",
+  "Leave",
+  "My Payslips",
+  "Departments & Positions",
+  "Payroll Runs",
+  "Pay Setup",
+  "Pay Items",
+  "PAYE Schedule",
+  "Pension Schedule",
+  "Payroll Rules",
+  "Reports",
+  "Journal Entries",
+  "AI Assistant",
+  "Business Sentinel",
+  "Help Tickets",
+  "Users",
+  "Business Settings"
+ ],
+ "owner_groups": [
+  "Project Management",
+  "Time Tracking",
+  "Resource Planning",
+  "Sales",
+  "Sales & CRM",
+  "Purchasing",
+  "Human Resources",
+  "Payroll",
+  "Business Insights",
+  "Support",
+  "Administration"
+ ],
+ "form_labels": [
+  "First name",
+  "Last name",
+  "Email",
+  "Password",
+  "Role",
+  "Employee record (optional)"
+ ],
+ "form_hint": [
+  "There's no email invite system yet — this creates the account immediately, so share this password with them directly. They will be asked to change it the first time they log in."
+ ],
+ "role_options": [
+  "— select a role —",
+  "Purchasing/Procurement Staff",
+  "Inventory Manager",
+  "HR Manager",
+  "Accountant",
+  "Admin",
+  "Sales Manager",
+  "Sales Staff/Cashier"
+ ],
+ "users_after_add": [
+  "Sample Owner owner@sample.example Owner Nov 28, 2026",
+  "Sample Cashier cashier@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Accountant accounts@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Storekeeper stores@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Leaver leaver@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Admin admin@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Newhire newhire@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password"
+ ],
+ "cashier_menu": [
+  "Dashboard",
+  "Customers",
+  "Messages",
+  "Announcements",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "My Timesheet",
+  "My Allocations",
+  "Holidays & Capacity",
+  "Sales",
+  "Quotations",
+  "Invoices",
+  "Receipts",
+  "Sales Returns",
+  "My Day",
+  "Leads",
+  "Pipeline",
+  "Opportunities",
+  "Forecast",
+  "Reports",
+  "Payments",
+  "Leave",
+  "My Payslips",
+  "Reports",
+  "AI Assistant",
+  "Help Tickets"
+ ],
+ "cashier_groups": [
+  "Project Management",
+  "Time Tracking",
+  "Resource Planning",
+  "Sales",
+  "Sales & CRM",
+  "Purchasing",
+  "Human Resources",
+  "Business Insights",
+  "Support"
+ ],
+ "cashier_collapsed": "Dashboard\nCustomers\nMessages\nAnnouncements\nProject Management\nTime Tracking\nResource Planning\nSales\nSales & CRM\nPurchasing\nHuman Resources\nBusiness Insights\nSupport",
+ "cashier_redirects": {
+  "/users": "/",
+  "/expenses": "/",
+  "/settings": "/",
+  "/banking": "/",
+  "/reports": "/reports"
+ },
+ "owner_menu": [
+  "Dashboard",
+  "Customers",
+  "Products & Services",
+  "Banking",
+  "Messages",
+  "Messaging Settings",
+  "Announcements",
+  "Manage",
+  "New announcement",
+  "Projects",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "Project Reports",
+  "My Timesheet",
+  "Time Approvals",
+  "Time Reports",
+  "Capacity Planner",
+  "Allocations",
+  "My Allocations",
+  "Resource Timeline",
+  "Resource Reports",
+  "Holidays & Capacity",
+  "Sales",
+  "Quotations",
+  "Invoices",
+  "Receipts",
+  "Sales Returns",
+  "My Day",
+  "Leads",
+  "Pipeline",
+  "Opportunities",
+  "Forecast",
+  "Reports",
+  "Pipeline settings",
+  "Purchases",
+  "Purchase Returns",
+  "Suppliers",
+  "Expenses",
+  "Payments",
+  "Employees",
+  "Leave",
+  "My Payslips",
+  "Departments & Positions",
+  "Payroll Runs",
+  "Pay Setup",
+  "Pay Items",
+  "PAYE Schedule",
+  "Pension Schedule",
+  "Payroll Rules",
+  "Reports",
+  "Journal Entries",
+  "AI Assistant",
+  "Business Sentinel",
+  "Help Tickets",
+  "Users",
+  "Business Settings"
+ ],
+ "owner_groups2": [
+  "Project Management",
+  "Time Tracking",
+  "Resource Planning",
+  "Sales",
+  "Sales & CRM",
+  "Purchasing",
+  "Human Resources",
+  "Payroll",
+  "Business Insights",
+  "Support",
+  "Administration"
+ ],
+ "owner_collapsed": "Dashboard\nCustomers\nProducts & Services\nBanking\nMessages\nMessaging Settings\nAnnouncements\nManage\nNew announcement\nProject Management\nTime Tracking\nResource Planning\nSales\nSales & CRM\nPurchasing\nHuman Resources\nPayroll\nBusiness Insights\nSupport\nAdministration",
+ "users_after_deactivate": [
+  "Sample Owner owner@sample.example Owner Nov 28, 2026",
+  "Sample Cashier cashier@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Accountant accounts@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Storekeeper stores@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Leaver Inactive leaver@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Reactivate Reset password",
+  "Sample Admin admin@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Newhire newhire@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password"
+ ],
+ "admin_users": [
+  "Sample Owner owner@sample.example Owner Nov 28, 2026",
+  "Sample Cashier cashier@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Accountant accounts@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Storekeeper stores@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password",
+  "Sample Leaver Inactive leaver@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Reactivate Reset password",
+  "Sample Admin admin@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate",
+  "Sample Newhire newhire@sample.example Purchasing/Procurement Staff Inventory Manager HR Manager Accountant Admin Sales Manager Sales Staff/Cashier Nov 28, 2026 Deactivate Reset password"
+ ],
+ "admin_role_options_owner_offered": [
+  "Purchasing/Procurement Staff",
+  "Inventory Manager",
+  "HR Manager",
+  "Accountant",
+  "Admin",
+  "Sales Manager",
+  "Sales Staff/Cashier"
+ ],
+ "role_changed_row": "Sample Newhire newhire@sample.example Purchasing/Procurement Staff Inventory Man",
+ "audit": [
+  {
+   "action": "organization.created",
+   "actor": "owner@sample.example",
+   "object_type": "Organization",
+   "object_id": "1",
+   "metadata": {},
+   "created_at": "2026-11-28T17:24:46.805186Z"
+  },
+  {
+   "action": "settings.updated",
+   "actor": "owner@sample.example",
+   "object_type": "BusinessSettings",
+   "object_id": "1",
+   "metadata": {
+    "changed_fields": [
+     "currency_code",
+     "timezone",
+     "address",
+     "phone_number"
+    ]
+   },
+   "created_at": "2026-11-28T17:24:46.828629Z"
+  },
+  {
+   "action": "user.added",
+   "actor": "owner@sample.example",
+   "object_type": "Membership",
+   "object_id": "2",
+   "metadata": {
+    "role": "sales_staff",
+    "email": "cashier@sample.example"
+   },
+   "created_at": "2026-11-28T17:24:47.043941Z"
+  },
+  {
+   "action": "user.added",
+   "actor": "owner@sample.example",
+   "object_type": "Membership",
+   "object_id": "3",
+   "metadata": {
+    "role": "accountant",
+    "email": "accounts@sample.example"
+   },
+   "created_at": "2026-11-28T17:24:47.241389Z"
+  },
+  {
+   "action": "user.added",
+   "actor": "owner@sample.example",
+   "object_type": "Membership",
+   "object_id": "4",
+   "metadata": {
+    "role": "inventory_manager",
+    "email": "stores@sample.example"
+   },
+   "created_at": "2026-11-28T17:24:47.429276Z"
+  },
+  {
+   "action": "user.added",
+   "actor": "owner@sample.example",
+   "object_type": "Membership",
+   "object_id": "5",
+   "metadata": {
+    "role": "sales_staff",
+    "email": "leaver@sample.example"
+   },
+   "created_at": "2026-11-28T17:24:47.614332Z"
+  },
+  {
+   "action": "user.added",
+   "actor": "owner@sample.example",
+   "object_type": "Membership",
+   "object_id": "6",
+   "metadata": {
+    "role": "admin",
+    "email": "admin@sample.example"
+   },
+   "created_at": "2026-11-28T17:24:47.827747Z"
+  },
+  {
+   "action": "login",
+   "actor": "cashier@sample.example",
+   "object_type": "",
+   "object_id": "",
+   "metadata": {
+    "role": "sales_staff"
+   },
+   "created_at": "2026-11-28T17:24:48.053961Z"
+  },
+  {
+   "action": "login",
+   "actor": "admin@sample.example",
+   "object_type": "",
+   "object_id": "",
+   "metadata": {
+    "role": "admin"
+   },
+   "created_at": "2026-11-28T17:24:48.278550Z"
+  },
+  {
+   "action": "user.added",
+   "actor": "owner@sample.example",
+   "object_type": "Membership",
+   "object_id": "7",
+   "metadata": {
+    "role": "sales_staff",
+    "email": "newhire@sample.example"
+   },
+   "created_at": "2026-11-28T17:25:03.450271Z"
+  },
+  {
+   "action": "user.updated",
+   "actor": "owner@sample.example",
+   "object_type": "Membership",
+   "object_id": "5",
+   "metadata": {
+    "role": "sales_staff",
+    "is_active": false
+   },
+   "created_at": "2026-11-28T17:25:36.436118Z"
+  },
+  {
+   "action": "user.updated",
+   "actor": "owner@sample.example",
+   "object_type": "Membership",
+   "object_id": "7",
+   "metadata": {
+    "role": "sales_manager",
+    "is_active": true
+   },
+   "created_at": "2026-11-28T17:25:43.491414Z"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+[
+ {
+  "planned": 4.0,
+  "sentences": [
+   {
+    "text": "Users, roles and permissions, in Mega-Net ERP Cloud.",
+    "caption": "Give a cashier only what they need",
+    "dur": 3.8150000000000004
+   }
+  ]
+ },
+ {
+  "planned": 8.0,
+  "sentences": [
+   {
+    "text": "One login for everyone?",
+    "caption": "One login for everyone?",
+    "dur": 1.315
+   },
+   {
+    "text": "Or every employee seeing everything?",
+    "caption": "Everyone sees everything?",
+    "dur": 1.765
+   },
+   {
+    "text": "Then nobody knows who did what.",
+    "caption": "Who did what?",
+    "dur": 1.6275
+   }
+  ]
+ },
+ {
+  "planned": 19.0,
+  "sentences": [
+   {
+    "text": "To add someone, open Users and choose New User.",
+    "caption": "Users, then New User",
+    "dur": 2.74
+   },
+   {
+    "text": "Type their name, email and a first password. They must change it when they first sign in.",
+    "caption": "Name, email, first password",
+    "dur": 5.202499999999999
+   },
+   {
+    "text": "Then pick a role. The roles are fixed, and you cannot make your own.",
+    "caption": "Pick a role: fixed list",
+    "dur": 4.427499999999999
+   },
+   {
+    "text": "For a cashier, pick Sales Staff or Cashier.",
+    "caption": "Sales Staff/Cashier",
+    "dur": 2.615
+   }
+  ]
+ },
+ {
+  "planned": 11.0,
+  "sentences": [
+   {
+    "text": "The cashier sees customers, sales, invoices and receipts.",
+    "caption": "Cashier: customers, sales, invoices",
+    "dur": 3.79
+   },
+   {
+    "text": "No banking, no payroll, no settings.",
+    "caption": "No banking. No payroll. No settings.",
+    "dur": 2.7275
+   },
+   {
+    "text": "The owner sees everything.",
+    "caption": "The owner sees everything",
+    "dur": 1.315
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "A cashier who types the address of a page they cannot use is sent back to the dashboard.",
+    "caption": "Sent back to the dashboard",
+    "dur": 4.2524999999999995
+   },
+   {
+    "text": "The server refuses them too, not just the menu.",
+    "caption": "The server says no too",
+    "dur": 2.7025
+   }
+  ]
+ },
+ {
+  "planned": 12.0,
+  "sentences": [
+   {
+    "text": "When someone leaves, choose Deactivate. They can no longer sign in or reach your data, and you can reactivate them later.",
+    "caption": "Deactivate when someone leaves",
+    "dur": 7.114999999999999
+   },
+   {
+    "text": "Only an Owner can change an Owner, and nobody can deactivate themselves.",
+    "caption": "Owners are protected",
+    "dur": 3.9525
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "New users, role changes and sign-ins are all written to the audit trail.",
+    "caption": "Everything is recorded",
+    "dur": 4.302499999999999
+   },
+   {
+    "text": "Today it is read through the system's data link, not a menu.",
+    "caption": "Read through the data link",
+    "dur": 3.2025
+   }
+  ]
+ },
+ {
+  "planned": 6.0,
+  "sentences": [
+   {
+    "text": "Give each person only what they need.",
+    "caption": "Only what they need",
+    "dur": 1.74
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]

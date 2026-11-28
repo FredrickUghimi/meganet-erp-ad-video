@@ -1,0 +1,1195 @@
+{
+ "role_names_available": [
+  "purchasing_staff",
+  "inventory_manager",
+  "hr_manager",
+  "staff",
+  "accountant",
+  "owner",
+  "admin",
+  "sales_manager",
+  "sales_staff"
+ ],
+ "role_flags_true": {
+  "purchasing_staff": [
+   "manage_purchase_returns",
+   "manage_purchases",
+   "manage_suppliers"
+  ],
+  "inventory_manager": [
+   "manage_inventory"
+  ],
+  "hr_manager": [
+   "manage_employees"
+  ],
+  "staff": [
+   "manage_quotations",
+   "record_payments",
+   "record_sales"
+  ],
+  "accountant": [
+   "manage_accounting",
+   "manage_projects",
+   "send_messages",
+   "view_accounting",
+   "view_documents",
+   "view_milestones",
+   "view_projects",
+   "view_resource_plan",
+   "view_tasks",
+   "view_timesheets"
+  ],
+  "owner": [
+   "approve_time",
+   "create_milestones",
+   "create_projects",
+   "create_tasks",
+   "delete_milestones",
+   "delete_projects",
+   "delete_tasks",
+   "edit_milestones",
+   "edit_projects",
+   "edit_tasks",
+   "manage_accounting",
+   "manage_all_crm",
+   "manage_announcements",
+   "manage_crm_settings",
+   "manage_customers",
+   "manage_employees",
+   "manage_expenses",
+   "manage_inventory",
+   "manage_messaging",
+   "manage_payroll",
+   "manage_projects",
+   "manage_purchase_returns",
+   "manage_purchases",
+   "manage_quotations",
+   "manage_resources",
+   "manage_sales_returns",
+   "manage_settings",
+   "manage_suppliers",
+   "manage_users",
+   "post_announcements",
+   "reassign_crm",
+   "record_payments",
+   "record_sales",
+   "send_messages",
+   "use_crm",
+   "view_accounting",
+   "view_all_crm",
+   "view_audit_log",
+   "view_milestones",
+   "view_projects",
+   "view_resource_plan",
+   "view_tasks",
+   "view_timesheets"
+  ],
+  "admin": [
+   "approve_time",
+   "create_milestones",
+   "create_projects",
+   "create_tasks",
+   "delete_milestones",
+   "delete_projects",
+   "delete_tasks",
+   "edit_milestones",
+   "edit_projects",
+   "edit_tasks",
+   "manage_accounting",
+   "manage_all_crm",
+   "manage_announcements",
+   "manage_crm_settings",
+   "manage_customers",
+   "manage_employees",
+   "manage_expenses",
+   "manage_inventory",
+   "manage_messaging",
+   "manage_payroll",
+   "manage_projects",
+   "manage_purchase_returns",
+   "manage_purchases",
+   "manage_quotations",
+   "manage_resources",
+   "manage_sales_returns",
+   "manage_settings",
+   "manage_suppliers",
+   "manage_users",
+   "post_announcements",
+   "reassign_crm",
+   "record_payments",
+   "record_sales",
+   "send_messages",
+   "use_crm",
+   "view_accounting",
+   "view_all_crm",
+   "view_audit_log",
+   "view_milestones",
+   "view_projects",
+   "view_resource_plan",
+   "view_tasks",
+   "view_timesheets"
+  ],
+  "sales_manager": [
+   "manage_crm_settings",
+   "manage_customers",
+   "manage_quotations",
+   "manage_sales_returns",
+   "reassign_crm",
+   "record_payments",
+   "record_sales",
+   "use_crm",
+   "view_all_crm"
+  ],
+  "sales_staff": [
+   "manage_customers",
+   "manage_quotations",
+   "manage_sales_returns",
+   "record_payments",
+   "record_sales",
+   "send_messages",
+   "use_crm"
+  ]
+ },
+ "role_flag_count": 44,
+ "roles_post_create_custom": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"POST\" not allowed.",
+    "details": "Method \"POST\" not allowed."
+   }
+  }
+ },
+ "roles_patch": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PATCH\" not allowed.",
+    "details": "Method \"PATCH\" not allowed."
+   }
+  }
+ },
+ "login_role_choices": [
+  "owner",
+  "admin",
+  "staff",
+  "accountant",
+  "sales_staff",
+  "sales_manager",
+  "purchasing_staff",
+  "inventory_manager",
+  "hr_manager"
+ ],
+ "users_list_fields": [
+  "email",
+  "first_name",
+  "id",
+  "is_active",
+  "joined_at",
+  "last_name",
+  "role",
+  "user"
+ ],
+ "cashier_get_users": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "staff_get_users": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "cashier_get_business_settings": {
+  "status": 200,
+  "body": "ok"
+ },
+ "staff_get_business_settings": {
+  "status": 200,
+  "body": "ok"
+ },
+ "cashier_get_audit_logs": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "staff_get_audit_logs": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "cashier_get_expenses": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "staff_get_expenses": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "cashier_get_bank_accounts": {
+  "status": 200,
+  "body": "ok"
+ },
+ "staff_get_bank_accounts": {
+  "status": 200,
+  "body": "ok"
+ },
+ "cashier_get_journal": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "staff_get_journal": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "cashier_get_employees": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "staff_get_employees": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "cashier_get_sales": {
+  "status": 200,
+  "body": "ok"
+ },
+ "cashier_get_customers": {
+  "status": 200,
+  "body": "ok"
+ },
+ "cashier_post_user": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "admin_can_manage_users": true,
+ "admin_creates_owner": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Only an Owner can assign the Owner role.",
+    "details": "Only an Owner can assign the Owner role."
+   }
+  }
+ },
+ "admin_creates_admin": {
+  "status": 201,
+  "body": "ok"
+ },
+ "admin_promotes_cashier_to_owner": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Only an Owner can assign the Owner role.",
+    "details": "Only an Owner can assign the Owner role."
+   }
+  }
+ },
+ "admin_changes_own_role": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "You can't change your own role or deactivate or remove your own access.",
+    "details": "You can't change your own role or deactivate or remove your own access."
+   }
+  }
+ },
+ "admin_deactivates_owner": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Only an Owner can change or remove an Owner.",
+    "details": "Only an Owner can change or remove an Owner."
+   }
+  }
+ },
+ "admin_demotes_owner": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Only an Owner can change or remove an Owner.",
+    "details": "Only an Owner can change or remove an Owner."
+   }
+  }
+ },
+ "admin_resets_owner_password": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Only an Owner can reset an Owner's password.",
+    "details": "Only an Owner can reset an Owner's password."
+   }
+  }
+ },
+ "admin_deletes_owner": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Only an Owner can change or remove an Owner.",
+    "details": "Only an Owner can change or remove an Owner."
+   }
+  }
+ },
+ "admin_deactivates_self": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "You can't change your own role or deactivate or remove your own access.",
+    "details": "You can't change your own role or deactivate or remove your own access."
+   }
+  }
+ },
+ "owner_deactivates_self": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "You can't change your own role or deactivate or remove your own access.",
+    "details": "You can't change your own role or deactivate or remove your own access."
+   }
+  }
+ },
+ "owner_demotes_self": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "You can't change your own role or deactivate or remove your own access.",
+    "details": "You can't change your own role or deactivate or remove your own access."
+   }
+  }
+ },
+ "owner_deletes_self": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "You can't change your own role or deactivate or remove your own access.",
+    "details": "You can't change your own role or deactivate or remove your own access."
+   }
+  }
+ },
+ "owners_after_attempts": 1,
+ "keep_owner_creates_second_owner": {
+  "status": 201,
+  "body": {
+   "id": 7,
+   "user": 7,
+   "email": "owner2@probe.example",
+   "first_name": "Sample",
+   "last_name": "owner",
+   "role": {
+    "id": 1,
+    "name": "owner",
+    "can_manage_settings": true,
+    "can_manage_users": true,
+    "can_view_audit_log": true,
+    "can_manage_accounting": true,
+    "can_view_accounting": true,
+    "can_manage_customers": true,
+    "can_manage_suppliers": true,
+    "can_manage_inventory": true,
+    "can_record_sales": true,
+    "can_manage_purchases": true,
+    "can_manage_expenses": true,
+    "can_record_payments": true,
+    "can_manage_quotations": true,
+    "can_manage_sales_returns": true,
+    "can_manage_purchase_returns": true,
+    "can_manage_projects": true,
+    "can_view_projects": true,
+    "can_create_projects": true,
+    "can_edit_projects": true,
+    "can_delete_projects": true,
+    "can_view_tasks": true,
+    "can_create_tasks": true,
+    "can_edit_tasks": true,
+    "can_delete_tasks": true,
+    "can_view_milestones": true,
+    "can_create_milestones": true,
+    "can_edit_milestones": true,
+    "can_delete_milestones": true,
+    "can_approve_time": true,
+    "can_view_timesheets": true,
+    "can_view_resource_plan": true,
+    "can_manage_resources": true,
+    "can_manage_employees": true,
+    "can_manage_payroll": true,
+    "can_send_messages": true,
+    "can_manage_messaging": true,
+    "can_view_documents": false,
+    "can_post_announcements": true,
+    "can_manage_announcements": true,
+    "can_use_crm": true,
+    "can_view_all_crm": true,
+    "can_reassign_crm": true,
+    "can_manage_all_crm": true,
+    "can_manage_crm_settings": true
+   },
+   "is_active": true,
+   "joined_at": "2026-11-28T17:08:18.698615Z"
+  }
+ },
+ "web_form_offers_owner_role": false,
+ "keep_owner2_demotes_owner1": {
+  "status": 200,
+  "body": {
+   "id": 1,
+   "user": 1,
+   "email": "owner@probe.example",
+   "first_name": "Sample",
+   "last_name": "Owner",
+   "role": {
+    "id": 2,
+    "name": "admin",
+    "can_manage_settings": true,
+    "can_manage_users": true,
+    "can_view_audit_log": true,
+    "can_manage_accounting": true,
+    "can_view_accounting": true,
+    "can_manage_customers": true,
+    "can_manage_suppliers": true,
+    "can_manage_inventory": true,
+    "can_record_sales": true,
+    "can_manage_purchases": true,
+    "can_manage_expenses": true,
+    "can_record_payments": true,
+    "can_manage_quotations": true,
+    "can_manage_sales_returns": true,
+    "can_manage_purchase_returns": true,
+    "can_manage_projects": true,
+    "can_view_projects": true,
+    "can_create_projects": true,
+    "can_edit_projects": true,
+    "can_delete_projects": true,
+    "can_view_tasks": true,
+    "can_create_tasks": true,
+    "can_edit_tasks": true,
+    "can_delete_tasks": true,
+    "can_view_milestones": true,
+    "can_create_milestones": true,
+    "can_edit_milestones": true,
+    "can_delete_milestones": true,
+    "can_approve_time": true,
+    "can_view_timesheets": true,
+    "can_view_resource_plan": true,
+    "can_manage_resources": true,
+    "can_manage_employees": true,
+    "can_manage_payroll": true,
+    "can_send_messages": true,
+    "can_manage_messaging": true,
+    "can_view_documents": false,
+    "can_post_announcements": true,
+    "can_manage_announcements": true,
+    "can_use_crm": true,
+    "can_view_all_crm": true,
+    "can_reassign_crm": true,
+    "can_manage_all_crm": true,
+    "can_manage_crm_settings": true
+   },
+   "is_active": true,
+   "joined_at": "2026-11-28T17:08:15.938463Z"
+  }
+ },
+ "owner2_deactivates_self_last_owner": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "You can't change your own role or deactivate or remove your own access.",
+    "details": "You can't change your own role or deactivate or remove your own access."
+   }
+  }
+ },
+ "owners_after_demote": 1,
+ "demoted_owner_repromotes_self": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "You can't change your own role or deactivate or remove your own access.",
+    "details": "You can't change your own role or deactivate or remove your own access."
+   }
+  }
+ },
+ "keep_owner2_restores_owner1": {
+  "status": 200,
+  "body": {
+   "id": 1,
+   "user": 1,
+   "email": "owner@probe.example",
+   "first_name": "Sample",
+   "last_name": "Owner",
+   "role": {
+    "id": 1,
+    "name": "owner",
+    "can_manage_settings": true,
+    "can_manage_users": true,
+    "can_view_audit_log": true,
+    "can_manage_accounting": true,
+    "can_view_accounting": true,
+    "can_manage_customers": true,
+    "can_manage_suppliers": true,
+    "can_manage_inventory": true,
+    "can_record_sales": true,
+    "can_manage_purchases": true,
+    "can_manage_expenses": true,
+    "can_record_payments": true,
+    "can_manage_quotations": true,
+    "can_manage_sales_returns": true,
+    "can_manage_purchase_returns": true,
+    "can_manage_projects": true,
+    "can_view_projects": true,
+    "can_create_projects": true,
+    "can_edit_projects": true,
+    "can_delete_projects": true,
+    "can_view_tasks": true,
+    "can_create_tasks": true,
+    "can_edit_tasks": true,
+    "can_delete_tasks": true,
+    "can_view_milestones": true,
+    "can_create_milestones": true,
+    "can_edit_milestones": true,
+    "can_delete_milestones": true,
+    "can_approve_time": true,
+    "can_view_timesheets": true,
+    "can_view_resource_plan": true,
+    "can_manage_resources": true,
+    "can_manage_employees": true,
+    "can_manage_payroll": true,
+    "can_send_messages": true,
+    "can_manage_messaging": true,
+    "can_view_documents": false,
+    "can_post_announcements": true,
+    "can_manage_announcements": true,
+    "can_use_crm": true,
+    "can_view_all_crm": true,
+    "can_reassign_crm": true,
+    "can_manage_all_crm": true,
+    "can_manage_crm_settings": true
+   },
+   "is_active": true,
+   "joined_at": "2026-11-28T17:08:15.938463Z"
+  }
+ },
+ "password_short": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "password": [
+      "This password is too short. It must contain at least 10 characters."
+     ]
+    }
+   }
+  }
+ },
+ "password_common": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "password": [
+      "This password is too common."
+     ]
+    }
+   }
+  }
+ },
+ "password_numeric_only": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "password": [
+      "This password is entirely numeric."
+     ]
+    }
+   }
+  }
+ },
+ "password_similar_to_email": {
+  "status": 201,
+  "body": "ok"
+ },
+ "keep_password_10_chars_no_symbol": {
+  "status": 201,
+  "body": {
+   "id": 9,
+   "user": 9,
+   "email": "weakish@probe.example",
+   "first_name": "",
+   "last_name": "",
+   "role": {
+    "id": 3,
+    "name": "staff",
+    "can_manage_settings": false,
+    "can_manage_users": false,
+    "can_view_audit_log": false,
+    "can_manage_accounting": false,
+    "can_view_accounting": false,
+    "can_manage_customers": false,
+    "can_manage_suppliers": false,
+    "can_manage_inventory": false,
+    "can_record_sales": true,
+    "can_manage_purchases": false,
+    "can_manage_expenses": false,
+    "can_record_payments": true,
+    "can_manage_quotations": true,
+    "can_manage_sales_returns": false,
+    "can_manage_purchase_returns": false,
+    "can_manage_projects": false,
+    "can_view_projects": false,
+    "can_create_projects": false,
+    "can_edit_projects": false,
+    "can_delete_projects": false,
+    "can_view_tasks": false,
+    "can_create_tasks": false,
+    "can_edit_tasks": false,
+    "can_delete_tasks": false,
+    "can_view_milestones": false,
+    "can_create_milestones": false,
+    "can_edit_milestones": false,
+    "can_delete_milestones": false,
+    "can_approve_time": false,
+    "can_view_timesheets": false,
+    "can_view_resource_plan": false,
+    "can_manage_resources": false,
+    "can_manage_employees": false,
+    "can_manage_payroll": false,
+    "can_send_messages": false,
+    "can_manage_messaging": false,
+    "can_view_documents": false,
+    "can_post_announcements": false,
+    "can_manage_announcements": false,
+    "can_use_crm": false,
+    "can_view_all_crm": false,
+    "can_reassign_crm": false,
+    "can_manage_all_crm": false,
+    "can_manage_crm_settings": false
+   },
+   "is_active": true,
+   "joined_at": "2026-11-28T17:08:19.647701Z"
+  }
+ },
+ "password_validators": [
+  "UserAttributeSimilarity",
+  "MinimumLength(10)",
+  "CommonPassword",
+  "NumericPassword"
+ ],
+ "keep_new_user_must_change_flag": {
+  "status": 200,
+  "body": {
+   "token": "[redacted]",
+   "user": {
+    "id": 9,
+    "email": "weakish@probe.example",
+    "first_name": "",
+    "last_name": "",
+    "role": "staff",
+    "must_change_password": true
+   },
+   "organization": {
+    "id": 1,
+    "name": "Probe Trading",
+    "currency_code": "NGN",
+    "timezone": "Africa/Lagos"
+   }
+  }
+ },
+ "new_user_login_must_change_password": true,
+ "keep_new_user_gets_blocked": {
+  "status": 403,
+  "body": "{\"error\": {\"status_code\": 403, \"message\": \"You must change your password before you can continue.\", \"details\": \"You must change your password before you can continue.\", \"code\": \"password_change_required\"}}"
+ },
+ "keep_new_user_me_ok": {
+  "status": 200,
+  "body": {
+   "id": 9,
+   "email": "weakish@probe.example",
+   "first_name": "",
+   "last_name": "",
+   "role": "staff",
+   "must_change_password": true,
+   "organization": {
+    "id": 1,
+    "name": "Probe Trading",
+    "currency_code": "NGN",
+    "timezone": "Africa/Lagos"
+   }
+  }
+ },
+ "cashier_expenses_before": 403,
+ "keep_role_change_cashier_to_accountant": {
+  "status": 200,
+  "body": {
+   "id": 3,
+   "user": 3,
+   "email": "cashier@probe.example",
+   "first_name": "Sample",
+   "last_name": "sales_staff",
+   "role": {
+    "id": 4,
+    "name": "accountant",
+    "can_manage_settings": false,
+    "can_manage_users": false,
+    "can_view_audit_log": false,
+    "can_manage_accounting": true,
+    "can_view_accounting": true,
+    "can_manage_customers": false,
+    "can_manage_suppliers": false,
+    "can_manage_inventory": false,
+    "can_record_sales": false,
+    "can_manage_purchases": false,
+    "can_manage_expenses": false,
+    "can_record_payments": false,
+    "can_manage_quotations": false,
+    "can_manage_sales_returns": false,
+    "can_manage_purchase_returns": false,
+    "can_manage_projects": true,
+    "can_view_projects": true,
+    "can_create_projects": false,
+    "can_edit_projects": false,
+    "can_delete_projects": false,
+    "can_view_tasks": true,
+    "can_create_tasks": false,
+    "can_edit_tasks": false,
+    "can_delete_tasks": false,
+    "can_view_milestones": true,
+    "can_create_milestones": false,
+    "can_edit_milestones": false,
+    "can_delete_milestones": false,
+    "can_approve_time": false,
+    "can_view_timesheets": true,
+    "can_view_resource_plan": true,
+    "can_manage_resources": false,
+    "can_manage_employees": false,
+    "can_manage_payroll": false,
+    "can_send_messages": true,
+    "can_manage_messaging": false,
+    "can_view_documents": true,
+    "can_post_announcements": false,
+    "can_manage_announcements": false,
+    "can_use_crm": false,
+    "can_view_all_crm": false,
+    "can_reassign_crm": false,
+    "can_manage_all_crm": false,
+    "can_manage_crm_settings": false
+   },
+   "is_active": true,
+   "joined_at": "2026-11-28T17:08:16.410058Z"
+  }
+ },
+ "cashier_old_token_expenses_after_role_change": 403,
+ "cashier_old_token_me_role_after_change": "accountant",
+ "cashier_old_token_sales_after_change": 403,
+ "keep_role_change_back": {
+  "status": 200,
+  "body": {
+   "id": 3,
+   "user": 3,
+   "email": "cashier@probe.example",
+   "first_name": "Sample",
+   "last_name": "sales_staff",
+   "role": {
+    "id": 5,
+    "name": "sales_staff",
+    "can_manage_settings": false,
+    "can_manage_users": false,
+    "can_view_audit_log": false,
+    "can_manage_accounting": false,
+    "can_view_accounting": false,
+    "can_manage_customers": true,
+    "can_manage_suppliers": false,
+    "can_manage_inventory": false,
+    "can_record_sales": true,
+    "can_manage_purchases": false,
+    "can_manage_expenses": false,
+    "can_record_payments": true,
+    "can_manage_quotations": true,
+    "can_manage_sales_returns": true,
+    "can_manage_purchase_returns": false,
+    "can_manage_projects": false,
+    "can_view_projects": false,
+    "can_create_projects": false,
+    "can_edit_projects": false,
+    "can_delete_projects": false,
+    "can_view_tasks": false,
+    "can_create_tasks": false,
+    "can_edit_tasks": false,
+    "can_delete_tasks": false,
+    "can_view_milestones": false,
+    "can_create_milestones": false,
+    "can_edit_milestones": false,
+    "can_delete_milestones": false,
+    "can_approve_time": false,
+    "can_view_timesheets": false,
+    "can_view_resource_plan": false,
+    "can_manage_resources": false,
+    "can_manage_employees": false,
+    "can_manage_payroll": false,
+    "can_send_messages": true,
+    "can_manage_messaging": false,
+    "can_view_documents": false,
+    "can_post_announcements": false,
+    "can_manage_announcements": false,
+    "can_use_crm": true,
+    "can_view_all_crm": false,
+    "can_reassign_crm": false,
+    "can_manage_all_crm": false,
+    "can_manage_crm_settings": false
+   },
+   "is_active": true,
+   "joined_at": "2026-11-28T17:08:16.410058Z"
+  }
+ },
+ "cashier_old_token_after_change_back_sales": 200,
+ "keep_deactivate_cashier": {
+  "status": 200,
+  "body": {
+   "id": 3,
+   "user": 3,
+   "email": "cashier@probe.example",
+   "first_name": "Sample",
+   "last_name": "sales_staff",
+   "role": {
+    "id": 5,
+    "name": "sales_staff",
+    "can_manage_settings": false,
+    "can_manage_users": false,
+    "can_view_audit_log": false,
+    "can_manage_accounting": false,
+    "can_view_accounting": false,
+    "can_manage_customers": true,
+    "can_manage_suppliers": false,
+    "can_manage_inventory": false,
+    "can_record_sales": true,
+    "can_manage_purchases": false,
+    "can_manage_expenses": false,
+    "can_record_payments": true,
+    "can_manage_quotations": true,
+    "can_manage_sales_returns": true,
+    "can_manage_purchase_returns": false,
+    "can_manage_projects": false,
+    "can_view_projects": false,
+    "can_create_projects": false,
+    "can_edit_projects": false,
+    "can_delete_projects": false,
+    "can_view_tasks": false,
+    "can_create_tasks": false,
+    "can_edit_tasks": false,
+    "can_delete_tasks": false,
+    "can_view_milestones": false,
+    "can_create_milestones": false,
+    "can_edit_milestones": false,
+    "can_delete_milestones": false,
+    "can_approve_time": false,
+    "can_view_timesheets": false,
+    "can_view_resource_plan": false,
+    "can_manage_resources": false,
+    "can_manage_employees": false,
+    "can_manage_payroll": false,
+    "can_send_messages": true,
+    "can_manage_messaging": false,
+    "can_view_documents": false,
+    "can_post_announcements": false,
+    "can_manage_announcements": false,
+    "can_use_crm": true,
+    "can_view_all_crm": false,
+    "can_reassign_crm": false,
+    "can_manage_all_crm": false,
+    "can_manage_crm_settings": false
+   },
+   "is_active": false,
+   "joined_at": "2026-11-28T17:08:16.410058Z"
+  }
+ },
+ "deactivated_token_token_row_exists": true,
+ "deactivated_token_get_me": {
+  "status": 200,
+  "body": "ok"
+ },
+ "deactivated_token_get_sales": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "deactivated_token_get_dashboard": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "You must belong to an organization to access this resource.",
+    "details": "You must belong to an organization to access this resource."
+   }
+  }
+ },
+ "deactivated_token_get_receipts": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "deactivated_token_get_announcements": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "You must belong to an organization to access this resource.",
+    "details": "You must belong to an organization to access this resource."
+   }
+  }
+ },
+ "deactivated_login_again": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "non_field_errors": [
+      "Your credentials are correct, but that role isn't available for this account. Please select the correct role and try again."
+     ]
+    }
+   }
+  }
+ },
+ "deactivated_logout": {
+  "status": 204,
+  "body": "ok"
+ },
+ "deactivated_token_row_after_logout_attempt": false,
+ "keep_reactivate_cashier": {
+  "status": 200,
+  "body": {
+   "id": 3,
+   "user": 3,
+   "email": "cashier@probe.example",
+   "first_name": "Sample",
+   "last_name": "sales_staff",
+   "role": {
+    "id": 5,
+    "name": "sales_staff",
+    "can_manage_settings": false,
+    "can_manage_users": false,
+    "can_view_audit_log": false,
+    "can_manage_accounting": false,
+    "can_view_accounting": false,
+    "can_manage_customers": true,
+    "can_manage_suppliers": false,
+    "can_manage_inventory": false,
+    "can_record_sales": true,
+    "can_manage_purchases": false,
+    "can_manage_expenses": false,
+    "can_record_payments": true,
+    "can_manage_quotations": true,
+    "can_manage_sales_returns": true,
+    "can_manage_purchase_returns": false,
+    "can_manage_projects": false,
+    "can_view_projects": false,
+    "can_create_projects": false,
+    "can_edit_projects": false,
+    "can_delete_projects": false,
+    "can_view_tasks": false,
+    "can_create_tasks": false,
+    "can_edit_tasks": false,
+    "can_delete_tasks": false,
+    "can_view_milestones": false,
+    "can_create_milestones": false,
+    "can_edit_milestones": false,
+    "can_delete_milestones": false,
+    "can_approve_time": false,
+    "can_view_timesheets": false,
+    "can_view_resource_plan": false,
+    "can_manage_resources": false,
+    "can_manage_employees": false,
+    "can_manage_payroll": false,
+    "can_send_messages": true,
+    "can_manage_messaging": false,
+    "can_view_documents": false,
+    "can_post_announcements": false,
+    "can_manage_announcements": false,
+    "can_use_crm": true,
+    "can_view_all_crm": false,
+    "can_reassign_crm": false,
+    "can_manage_all_crm": false,
+    "can_manage_crm_settings": false
+   },
+   "is_active": true,
+   "joined_at": "2026-11-28T17:08:16.410058Z"
+  }
+ },
+ "reactivated_old_token_sales": 401,
+ "user_row_is_active_after_deactivate": true,
+ "keep_reset_password_staff": {
+  "status": 200,
+  "body": {
+   "membership": 4,
+   "user": 4,
+   "temporary_password": "[redacted]",
+   "must_change_password": true
+  }
+ },
+ "reset_password_response_keys": [
+  "membership",
+  "must_change_password",
+  "temporary_password",
+  "user"
+ ],
+ "reset_password_old_token_after": 401,
+ "keep_delete_acct_user": {
+  "status": 204,
+  "body": null
+ },
+ "deleted_user_row_remains": true,
+ "deleted_user_old_token_me": 200,
+ "user_cap": "none found in code (grep)",
+ "audit_actions": [
+  "organization.created | owner@probe.example | {}",
+  "user.added | owner@probe.example | {\"email\": \"admin@probe.example\", \"role\": \"admin\"}",
+  "user.added | owner@probe.example | {\"email\": \"cashier@probe.example\", \"role\": \"sales_staff\"}",
+  "user.added | owner@probe.example | {\"email\": \"staff@probe.example\", \"role\": \"staff\"}",
+  "user.added | owner@probe.example | {\"email\": \"acct@probe.example\", \"role\": \"accountant\"}",
+  "login | admin@probe.example | {\"role\": \"admin\"}",
+  "login | cashier@probe.example | {\"role\": \"sales_staff\"}",
+  "login | staff@probe.example | {\"role\": \"staff\"}",
+  "login | acct@probe.example | {\"role\": \"accountant\"}",
+  "user.added | admin@probe.example | {\"email\": \"admin2@probe.example\", \"role\": \"admin\"}",
+  "user.added | owner@probe.example | {\"email\": \"owner2@probe.example\", \"role\": \"owner\"}",
+  "login | owner2@probe.example | {\"role\": \"owner\"}",
+  "user.updated | owner2@probe.example | {\"is_active\": true, \"role\": \"admin\"}",
+  "login | owner@probe.example | {\"role\": \"admin\"}",
+  "user.updated | owner2@probe.example | {\"is_active\": true, \"role\": \"owner\"}",
+  "user.added | owner@probe.example | {\"email\": \"newhire.sample@probe.example\", \"role\": \"staff\"}",
+  "user.added | owner@probe.example | {\"email\": \"weakish@probe.example\", \"role\": \"staff\"}",
+  "login | weakish@probe.example | {\"role\": \"staff\"}",
+  "user.updated | owner@probe.example | {\"is_active\": true, \"role\": \"accountant\"}",
+  "user.updated | owner@probe.example | {\"is_active\": true, \"role\": \"sales_staff\"}",
+  "user.updated | owner@probe.example | {\"is_active\": false, \"role\": \"sales_staff\"}",
+  "user.updated | owner@probe.example | {\"is_active\": true, \"role\": \"sales_staff\"}",
+  "password.reset | owner@probe.example | {\"membership_id\": 4, \"user_id\": 4}",
+  "user.removed | owner@probe.example | {\"email\": \"acct@probe.example\"}"
+ ],
+ "audit_delete": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"DELETE\" not allowed.",
+    "details": "Method \"DELETE\" not allowed."
+   }
+  }
+ },
+ "audit_patch": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PATCH\" not allowed.",
+    "details": "Method \"PATCH\" not allowed."
+   }
+  }
+ },
+ "audit_post": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"POST\" not allowed.",
+    "details": "Method \"POST\" not allowed."
+   }
+  }
+ },
+ "admin_get_audit": {
+  "status": 200,
+  "body": "ok"
+ }
+}
