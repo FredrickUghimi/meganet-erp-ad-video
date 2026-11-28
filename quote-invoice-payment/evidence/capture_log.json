@@ -1,0 +1,110 @@
+{
+ "balance_before": "Balance Owed\n0.00",
+ "form_total": "490.00",
+ "quotation_id": "1",
+ "draft": {
+  "badge": "Draft",
+  "title": "QUO-000001Draft"
+ },
+ "pdf_download": "QUO-000001.pdf",
+ "after_send": "Sent",
+ "after_accept": "Accepted",
+ "convert_bank_selected": "Cash in hand",
+ "invoice_id": "1",
+ "invoice": {
+  "title": "INV-000001Partially Paid",
+  "cards": [
+   "Customer: Sample Customer A Ltd",
+   "Total: 490.00",
+   "Paid: 150.00",
+   "Balance Due: 340.00",
+   "Issue Date: Nov 28, 2026",
+   "Due Date: Dec 12, 2026"
+  ],
+  "converted_from": 1
+ },
+ "balance_after_convert": "Balance Owed\n340.00",
+ "payment_bank_selected": "Cash in hand",
+ "receipt": {
+  "title": "RCT-000002",
+  "cards": [
+   "Customer: Sample Customer A Ltd",
+   "Amount: 340.00",
+   "Date: Nov 28, 2026",
+   "Method: Bank Transfer"
+  ]
+ },
+ "balance_after_payment": "Balance Owed\n0.00",
+ "recent_sales_text_on_customer_page": "Recent Sales | Statement | Search recent sales | 1 to 1 of 1. Page 1 of 1 | Date | Total | Balance due | Nov 28, 2026 | 490.00 | 340.00 | Page Size: | 25 | 1 to 1 of 1 | Page  |  of 1 | Showing this customer's most recent sales. View all sales",
+ "invoice_after_payment": {
+  "badge": "Partially Paid",
+  "cards": [
+   "Customer: Sample Customer A Ltd",
+   "Total: 490.00",
+   "Paid: 150.00",
+   "Balance Due: 340.00",
+   "Issue Date: Nov 28, 2026",
+   "Due Date: Dec 12, 2026"
+  ]
+ },
+ "no_permission_quotations_page": "Mega-Net ERP Cloud | Dashboard | Products & Services | Announcements | Project Management | My Projects | My Tasks | All Tasks | Milestones | Timeline | Time Tracking | My Timesheet | Resource Planning | My Allocations | Holidays & Capacity | Sales | Receipts | Human Resources | Leave | My Payslips | Business Insights | Reports | AI Assistant | Support | Help Tickets | Collapse | SS | Sample Stock | Welcome, Sample Stock | Today's Sales | 490.00 | 1 sale | Sales Summary | 490.00 | 1 sale · Nov 1, 2026 – Nov 28, 2026 | Recent Transactions | Sale · Sample Customer A Ltd | 490.00 · Nov 28, 2026 | Payment · Sample Customer A Ltd | 340.00 · Nov 28, 2026",
+ "no_permission_payments_page": "",
+ "sidebar_sales_staff": [
+  "Dashboard",
+  "Customers",
+  "Messages",
+  "Announcements",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "My Timesheet",
+  "My Allocations",
+  "Holidays & Capacity",
+  "Sales",
+  "Quotations",
+  "Invoices",
+  "Receipts",
+  "Sales Returns",
+  "My Day",
+  "Leads",
+  "Pipeline",
+  "Opportunities",
+  "Forecast",
+  "Reports",
+  "Payments",
+  "Leave",
+  "My Payslips",
+  "Reports",
+  "AI Assistant",
+  "Help Tickets"
+ ],
+ "sidebar_inventory_manager": [
+  "Dashboard",
+  "Products & Services",
+  "Announcements",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "My Timesheet",
+  "My Allocations",
+  "Holidays & Capacity",
+  "Receipts",
+  "Leave",
+  "My Payslips",
+  "Reports",
+  "AI Assistant",
+  "Help Tickets"
+ ],
+ "audit_via_api": [
+  "quotation.created by sample.sales@demo.example",
+  "quotation.send by sample.sales@demo.example",
+  "quotation.accept by sample.sales@demo.example",
+  "quotation.converted by sample.sales@demo.example",
+  "payment.created by sample.sales@demo.example",
+  "receipt.issued by sample.sales@demo.example"
+ ]
+}

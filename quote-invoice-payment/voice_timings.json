@@ -1,0 +1,112 @@
+[
+ {
+  "planned": 5.0,
+  "sentences": [
+   {
+    "text": "Quote, invoice, payment, in Mega-Net ERP Cloud.",
+    "caption": "Quote. Invoice. Payment.",
+    "dur": 3.365
+   }
+  ]
+ },
+ {
+  "planned": 8.0,
+  "sentences": [
+   {
+    "text": "Quotes get sent in chat. Invoices get typed again from scratch.",
+    "caption": "Quotes in chat. Invoices retyped.",
+    "dur": 4.489999999999999
+   },
+   {
+    "text": "And nobody is sure who has paid.",
+    "caption": "Who has paid?",
+    "dur": 1.64
+   }
+  ]
+ },
+ {
+  "planned": 11.0,
+  "sentences": [
+   {
+    "text": "Start with a new quotation. Pick the customer, add your products and services, and the total works itself out.",
+    "caption": "New quotation: customer, items, total",
+    "dur": 6.777499999999999
+   },
+   {
+    "text": "Add a note and a valid until date if you want.",
+    "caption": "Notes and a valid-until date",
+    "dur": 2.2775000000000003
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "Press Send to Customer to mark it sent, and download the P D F to share however you like. The app does not email it for you.",
+    "caption": "Send to Customer, then share the PDF",
+    "dur": 7.364999999999999
+   },
+   {
+    "text": "When the customer says yes, press Mark Accepted.",
+    "caption": "Customer says yes: Mark Accepted",
+    "dur": 2.6525
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "Now convert it to an invoice with one action. Every line carries over, so nothing is retyped, and stock is reduced at the same time.",
+    "caption": "One action: quotation becomes invoice",
+    "dur": 7.852499999999999
+   },
+   {
+    "text": "Here the customer pays a deposit, so the invoice shows partly paid.",
+    "caption": "Deposit taken: partly paid",
+    "dur": 3.615
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "When the rest arrives, record a payment with the method used.",
+    "caption": "Record the payment",
+    "dur": 3.1900000000000004
+   },
+   {
+    "text": "A receipt is issued automatically.",
+    "caption": "A receipt is issued automatically",
+    "dur": 1.8399999999999999
+   }
+  ]
+ },
+ {
+  "planned": 10.0,
+  "sentences": [
+   {
+    "text": "Open the customer to see the balance. After the invoice, it showed what was owed.",
+    "caption": "After the invoice: balance owed",
+    "dur": 5.2524999999999995
+   },
+   {
+    "text": "After the payment, it showed zero.",
+    "caption": "After the payment: zero",
+    "dur": 1.965
+   }
+  ]
+ },
+ {
+  "planned": 8.0,
+  "sentences": [
+   {
+    "text": "Every step is logged for the owner to review. Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 5.8149999999999995
+   }
+  ]
+ }
+]

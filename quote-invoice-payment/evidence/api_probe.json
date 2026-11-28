@@ -1,0 +1,525 @@
+{
+ "A_quote_created": {
+  "number": "QUO-000001",
+  "status": "draft",
+  "total": "220.00",
+  "line_totals": [
+   "100.00",
+   "120.00"
+  ]
+ },
+ "A_accept_from_draft_allowed": {
+  "status": 200,
+  "body": {
+   "id": 1,
+   "quotation_number": "QUO-000001",
+   "customer": 4,
+   "customer_name": "Sample Customer B Ltd",
+   "status": "accepted",
+   "quotation_date": "2026-11-28",
+   "valid_until": "2026-12-28",
+   "notes": "probe",
+   "total_amount": "220.00",
+   "converted_invoice_id": null,
+   "created_by_email": "sample.sales@demo.example",
+   "created_at": "2026-11-28T13:04:16.469853Z",
+   "updated_at": "2026-11-28T13:04:16.526087Z",
+   "lines": [
+    {
+     "id": 1,
+     "product": 1,
+     "product_sku": "DW-S",
+     "product_name": "Demo Widget Small",
+     "item_type": "product",
+     "quantity": "4.00",
+     "unit_price": "25.00",
+     "line_total": "100.00"
+    },
+    {
+     "id": 2,
+     "product": 3,
+     "product_sku": "DS-1",
+     "product_name": "Demo Setup Service",
+     "item_type": "service",
+     "quantity": "1.00",
+     "unit_price": "120.00",
+     "line_total": "120.00"
+    }
+   ]
+  }
+ },
+ "A_send": {
+  "status": 200,
+  "body": {
+   "id": 2,
+   "quotation_number": "QUO-000002",
+   "customer": 4,
+   "customer_name": "Sample Customer B Ltd",
+   "status": "sent",
+   "quotation_date": "2026-11-28",
+   "valid_until": "2026-12-28",
+   "notes": "",
+   "total_amount": "220.00",
+   "converted_invoice_id": null,
+   "created_by_email": "sample.sales@demo.example",
+   "created_at": "2026-11-28T13:04:16.558032Z",
+   "updated_at": "2026-11-28T13:04:16.590872Z",
+   "lines": [
+    {
+     "id": 3,
+     "product": 1,
+     "product_sku": "DW-S",
+     "product_name": "Demo Widget Small",
+     "item_type": "product",
+     "quantity": "4.00",
+     "unit_price": "25.00",
+     "line_total": "100.00"
+    },
+    {
+     "id": 4,
+     "product": 3,
+     "product_sku": "DS-1",
+     "product_name": "Demo Setup Service",
+     "item_type": "service",
+     "quantity": "1.00",
+     "unit_price": "120.00",
+     "line_total": "120.00"
+    }
+   ]
+  }
+ },
+ "A_send_again": {
+  "status": 400,
+  "body": {
+   "detail": "Cannot send a quotation with status 'sent'."
+  }
+ },
+ "A_convert_while_sent": {
+  "status": 400,
+  "body": {
+   "detail": "Only an accepted quotation can be converted to an invoice."
+  }
+ },
+ "A_accept": {
+  "status": 200,
+  "body": {
+   "id": 2,
+   "quotation_number": "QUO-000002",
+   "customer": 4,
+   "customer_name": "Sample Customer B Ltd",
+   "status": "accepted",
+   "quotation_date": "2026-11-28",
+   "valid_until": "2026-12-28",
+   "notes": "",
+   "total_amount": "220.00",
+   "converted_invoice_id": null,
+   "created_by_email": "sample.sales@demo.example",
+   "created_at": "2026-11-28T13:04:16.558032Z",
+   "updated_at": "2026-11-28T13:04:16.689354Z",
+   "lines": [
+    {
+     "id": 3,
+     "product": 1,
+     "product_sku": "DW-S",
+     "product_name": "Demo Widget Small",
+     "item_type": "product",
+     "quantity": "4.00",
+     "unit_price": "25.00",
+     "line_total": "100.00"
+    },
+    {
+     "id": 4,
+     "product": 3,
+     "product_sku": "DS-1",
+     "product_name": "Demo Setup Service",
+     "item_type": "service",
+     "quantity": "1.00",
+     "unit_price": "120.00",
+     "line_total": "120.00"
+    }
+   ]
+  }
+ },
+ "A_reject_after_accept": {
+  "status": 400,
+  "body": {
+   "detail": "Cannot reject a quotation with status 'accepted'."
+  }
+ },
+ "A_quotation_pdf": {
+  "status": 200,
+  "content_type": "application/pdf",
+  "bytes": 44420,
+  "starts_with": "%PDF-"
+ },
+ "A_convert_over_total": {
+  "status": 400,
+  "body": {
+   "detail": "Amount received cannot exceed the sale total."
+  }
+ },
+ "A_after_failed_convert": {
+  "quotation_status": "accepted",
+  "stock_unchanged": true,
+  "balance": "0"
+ },
+ "A_convert": {
+  "status": 201,
+  "invoice": {
+   "invoice_number": "INV-000001",
+   "total_amount": "220.00",
+   "amount_paid": "100.00",
+   "balance_due": "120.00",
+   "payment_status": "partially_paid",
+   "issue_date": "2026-11-28",
+   "due_date": "2026-12-12",
+   "source_quotation": 2
+  },
+  "lines": [
+   [
+    "Demo Widget Small",
+    "4.00",
+    "25.00",
+    "100.00"
+   ],
+   [
+    "Demo Setup Service",
+    "1.00",
+    "120.00",
+    "120.00"
+   ]
+  ]
+ },
+ "A_after_convert": {
+  "quotation": {
+   "status": "converted",
+   "converted_invoice_id": 1
+  },
+  "stock_before": "100.00",
+  "stock_after": "96.00",
+  "balance_before": "0",
+  "balance_after": "120.00"
+ },
+ "A_convert_twice": {
+  "status": 400,
+  "body": {
+   "detail": "Only an accepted quotation can be converted to an invoice."
+  }
+ },
+ "A_edit_quotation_patch": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PATCH\" not allowed.",
+    "details": "Method \"PATCH\" not allowed."
+   }
+  }
+ },
+ "A_edit_quotation_put": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PUT\" not allowed.",
+    "details": "Method \"PUT\" not allowed."
+   }
+  }
+ },
+ "A_delete_quotation": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"DELETE\" not allowed.",
+    "details": "Method \"DELETE\" not allowed."
+   }
+  }
+ },
+ "A_edit_invoice_patch": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PATCH\" not allowed.",
+    "details": "Method \"PATCH\" not allowed."
+   }
+  }
+ },
+ "A_delete_invoice": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"DELETE\" not allowed.",
+    "details": "Method \"DELETE\" not allowed."
+   }
+  }
+ },
+ "A_receipts": [
+  [
+   "RCT-000001",
+   "100.00",
+   "Sample Customer B Ltd"
+  ]
+ ],
+ "A_journal_newest": [
+  [
+   "SALE-1",
+   "Sale"
+  ],
+  [
+   "PURCHASE-1",
+   "Purchase"
+  ]
+ ],
+ "A_payment_on_account": {
+  "status": 201,
+  "related_sale": null
+ },
+ "A_invoice_after_on_account_payment": {
+  "amount_paid": "100.00",
+  "balance_due": "120.00",
+  "payment_status": "partially_paid"
+ },
+ "A_customer_balance_after_on_account_payment": "70.00",
+ "A_receipt_for_that_payment": [
+  [
+   "RCT-000002",
+   "50.00"
+  ],
+  [
+   "RCT-000001",
+   "100.00"
+  ]
+ ],
+ "A_linked_payment_too_large": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "related_sale": "This payment of 9999.00 is more than the 120.00 still owed on this invoice."
+    }
+   }
+  }
+ },
+ "A_linked_payment_rest": {
+  "status": 201,
+  "invoice": {
+   "amount_paid": "220.00",
+   "balance_due": "0.00",
+   "payment_status": "paid"
+  },
+  "customer_balance": "-50.00"
+ },
+ "A_overpay_on_account": {
+  "status": 201,
+  "customer_balance_after": "-80.00",
+  "note": "negative = customer has credit"
+ },
+ "A_sales_staff_reads_payments": 200,
+ "B_rounding": {
+  "lines": [
+   [
+    "0.33",
+    "10.05",
+    "3.32"
+   ],
+   [
+    "1.50",
+    "0.01",
+    "0.02"
+   ]
+  ],
+  "total": "3.34",
+  "raw": "0.33*10.05=3.3165 -> 3.32 ; 1.50*0.01=0.015 -> 0.02 (half up)"
+ },
+ "B_three_decimal_price": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "unit_price": [
+        "Ensure that there are no more than 2 decimal places."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "B_tax_discount_fields_ignored": {
+  "status": 201,
+  "total": "10.00",
+  "has_tax_field": false
+ },
+ "C_stock_after_quote": {
+  "before": "50.00",
+  "after": "50.00"
+ },
+ "C_convert_without_enough_stock": {
+  "status": 400,
+  "body": {
+   "lines": "Only 50.00 of 'Demo Widget Large' in stock; cannot sell 9999.00."
+  },
+  "quotation_status_after": "accepted"
+ },
+ "C_convert_no_deposit": {
+  "status": 201,
+  "payment_status": "unpaid",
+  "stock_after": "45.00",
+  "customer_balance": "300.00",
+  "due_date_default": "2026-11-28",
+  "issue_date": "2026-11-28"
+ },
+ "D_inventory_manager_list_quotations": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "D_inventory_manager_create_quotation": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "D_inventory_manager_list_invoices": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "D_inventory_manager_record_payment": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "D_inventory_manager_list_receipts": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "D_sales_staff_audit_logs": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "D_email_send_as_sales_staff": {
+  "status": 503,
+  "body": {
+   "error": {
+    "status_code": 503,
+    "message": "Email sending is not configured on this server.",
+    "details": "Email sending is not configured on this server."
+   }
+  }
+ },
+ "D_email_send_as_owner_default_setup": {
+  "status": 503,
+  "body": {
+   "error": {
+    "status_code": 503,
+    "message": "Email sending is not configured on this server.",
+    "details": "Email sending is not configured on this server."
+   }
+  }
+ },
+ "E_pipelines": {
+  "status": 200,
+  "stages": [
+   "Qualification",
+   "Proposal",
+   "Quotation sent",
+   "Negotiation",
+   "Won",
+   "Lost"
+  ]
+ },
+ "E_create_opportunity": {
+  "status": 201,
+  "body": {
+   "id": 1,
+   "status": "open",
+   "stage": "Qualification"
+  }
+ },
+ "E_link": [
+  201,
+  {
+   "id": 7,
+   "quotation_number": "QUO-000007",
+   "status": "draft",
+   "quotation_date": "2026-11-28",
+   "total_amount": "50.00",
+   "linked_at": "2026-11-28T13:04:18.757463Z"
+  }
+ ],
+ "E_after_send": {
+  "status": "open",
+  "stage": "Quotation sent"
+ },
+ "E_after_accept": {
+  "status": "open",
+  "stage": "Negotiation"
+ },
+ "E_after_convert": {
+  "status": "won",
+  "stage": "Won"
+ },
+ "F_audit_actions": {
+  "crm.opportunity.auto_won": 1,
+  "crm.opportunity.created": 1,
+  "crm.opportunity.quotation_linked": 1,
+  "crm.opportunity.stage_changed": 2,
+  "crm.opportunity.won": 1,
+  "payment.created": 2,
+  "quotation.accept": 3,
+  "quotation.converted": 2,
+  "quotation.created": 5,
+  "quotation.send": 1,
+  "receipt.issued": 3
+ },
+ "F_sample_converted_event": {
+  "action": "quotation.converted",
+  "actor_email": "sample.sales@demo.example",
+  "object_type": "Quotation",
+  "object_repr": null,
+  "metadata": {
+   "invoice_id": 3
+  }
+ }
+}
