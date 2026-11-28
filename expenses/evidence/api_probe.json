@@ -1,0 +1,707 @@
+{
+ "role_flags_default": {
+  "purchasing_staff": {
+   "can_manage_accounting": false,
+   "can_view_accounting": false,
+   "can_manage_expenses": false
+  },
+  "inventory_manager": {
+   "can_manage_accounting": false,
+   "can_view_accounting": false,
+   "can_manage_expenses": false
+  },
+  "hr_manager": {
+   "can_manage_accounting": false,
+   "can_view_accounting": false,
+   "can_manage_expenses": false
+  },
+  "staff": {
+   "can_manage_accounting": false,
+   "can_view_accounting": false,
+   "can_manage_expenses": false
+  },
+  "accountant": {
+   "can_manage_accounting": true,
+   "can_view_accounting": true,
+   "can_manage_expenses": false
+  },
+  "owner": {
+   "can_manage_accounting": true,
+   "can_view_accounting": true,
+   "can_manage_expenses": true
+  },
+  "admin": {
+   "can_manage_accounting": true,
+   "can_view_accounting": true,
+   "can_manage_expenses": true
+  },
+  "sales_manager": {
+   "can_manage_accounting": false,
+   "can_view_accounting": false,
+   "can_manage_expenses": false
+  },
+  "sales_staff": {
+   "can_manage_accounting": false,
+   "can_view_accounting": false,
+   "can_manage_expenses": false
+  }
+ },
+ "bank_accounts_at_registration": [
+  {
+   "name": "Cash in hand",
+   "balance": null
+  }
+ ],
+ "expense_categories_at_registration": {
+  "count": 0,
+  "next": null,
+  "previous": null,
+  "results": []
+ },
+ "category_duplicate_name": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "name": [
+      "An expense category with this name already exists."
+     ]
+    }
+   }
+  }
+ },
+ "category_rename_patch": {
+  "status": 200,
+  "body": {
+   "id": 4,
+   "name": "Office Supplies",
+   "is_active": true,
+   "created_at": "2026-11-28T15:20:31.758076Z"
+  }
+ },
+ "category_delete": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"DELETE\" not allowed.",
+    "details": "Method \"DELETE\" not allowed."
+   }
+  }
+ },
+ "balance_before": null,
+ "expense_ok": {
+  "status": 201,
+  "body": {
+   "id": 1,
+   "category": 1,
+   "category_name": "Rent",
+   "amount": "250.00",
+   "expense_date": "2026-11-10",
+   "description": "November shop rent",
+   "bank_account": 2,
+   "bank_account_name": "Sample Bank Current",
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-28T15:20:31.853486Z"
+  }
+ },
+ "balance_after_250": null,
+ "expense_with_unknown_fields": {
+  "status": 201,
+  "body": {
+   "id": 2,
+   "category": 1,
+   "category_name": "Rent",
+   "amount": "10.00",
+   "expense_date": "2026-11-10",
+   "description": "",
+   "bank_account": 2,
+   "bank_account_name": "Sample Bank Current",
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-28T15:20:31.884642Z"
+  }
+ },
+ "unknown_fields_in_response": [
+  "amount",
+  "bank_account",
+  "bank_account_name",
+  "category",
+  "category_name",
+  "created_at",
+  "created_by_email",
+  "description",
+  "expense_date",
+  "id",
+  "project",
+  "project_name",
+  "project_note",
+  "project_status"
+ ],
+ "amount_zero": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "amount": [
+      "Ensure this value is greater than or equal to 0.01."
+     ]
+    }
+   }
+  }
+ },
+ "amount_negative": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "amount": [
+      "Ensure this value is greater than or equal to 0.01."
+     ]
+    }
+   }
+  }
+ },
+ "amount_missing_decimals": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "amount": [
+      "Ensure that there are no more than 2 decimal places."
+     ]
+    }
+   }
+  }
+ },
+ "amount_huge": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "amount": [
+      "Ensure that there are no more than 14 digits in total."
+     ]
+    }
+   }
+  }
+ },
+ "amount_huge_but_valid_shape_insufficient": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": "Not enough money in Sample Bank Current: it holds 740.00 and this needs 999999999999.99, so it is short by 999999999259.99."
+    }
+   }
+  }
+ },
+ "no_description": {
+  "status": 201,
+  "body": {
+   "id": 3,
+   "category": 1,
+   "category_name": "Rent",
+   "amount": "1.00",
+   "expense_date": "2026-11-10",
+   "description": "",
+   "bank_account": 2,
+   "bank_account_name": "Sample Bank Current",
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-28T15:20:31.962890Z"
+  }
+ },
+ "future_date": {
+  "status": 201,
+  "body": {
+   "id": 4,
+   "category": 1,
+   "category_name": "Rent",
+   "amount": "20.00",
+   "expense_date": "2027-03-15",
+   "description": "",
+   "bank_account": 2,
+   "bank_account_name": "Sample Bank Current",
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-28T15:20:31.981706Z"
+  }
+ },
+ "future_date_effect": {
+  "balance_after_future_expense": null,
+  "dashboard_cash_today": {
+   "Cash in hand": "0.00",
+   "Sample Bank Current": "739.00"
+  }
+ },
+ "very_old_date": {
+  "status": 201,
+  "body": {
+   "id": 5,
+   "category": 1,
+   "category_name": "Rent",
+   "amount": "5.00",
+   "expense_date": "1990-01-01",
+   "description": "",
+   "bank_account": 2,
+   "bank_account_name": "Sample Bank Current",
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-28T15:20:32.077152Z"
+  }
+ },
+ "bad_date": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "expense_date": [
+      "Date has wrong format. Use one of these formats instead: YYYY-MM-DD."
+     ]
+    }
+   }
+  }
+ },
+ "no_bank_account_two_active": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": [
+      "Choose which bank or cash account the money moved through."
+     ]
+    }
+   }
+  }
+ },
+ "bank_account_omitted_two_active": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": [
+      "Choose which bank or cash account the money moved through."
+     ]
+    }
+   }
+  }
+ },
+ "insufficient_funds": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": "Not enough money in Sample Bank Current: it holds 714.00 and this needs 100000.00, so it is short by 99286.00."
+    }
+   }
+  }
+ },
+ "balance_after_refused": null,
+ "expense_patch": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PATCH\" not allowed.",
+    "details": "Method \"PATCH\" not allowed."
+   }
+  }
+ },
+ "expense_put": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PUT\" not allowed.",
+    "details": "Method \"PUT\" not allowed."
+   }
+  }
+ },
+ "expense_delete": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"DELETE\" not allowed.",
+    "details": "Method \"DELETE\" not allowed."
+   }
+  }
+ },
+ "expense_journal_entry_found": true,
+ "reverse_expense_entry": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "This entry was created automatically by a expense and can't be reversed here. Reverse the source document instead: record a correcting entry for the expense.",
+    "details": "This entry was created automatically by a expense and can't be reversed here. Reverse the source document instead: record a correcting entry for the expense."
+   }
+  }
+ },
+ "deactivate_category": {
+  "status": 200,
+  "body": {
+   "id": 2,
+   "name": "Transport",
+   "is_active": false,
+   "created_at": "2026-11-28T15:20:31.727828Z"
+  }
+ },
+ "expense_in_inactive_category": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "category": [
+      "This expense category is inactive."
+     ]
+    }
+   }
+  }
+ },
+ "report_after_category_deactivated": [
+  {
+   "name": "Rent",
+   "amount": "261.00"
+  },
+  {
+   "name": "Utilities",
+   "amount": "75.00"
+  }
+ ],
+ "expenses_list_after_deactivate": [
+  [
+   "Utilities",
+   "35.00"
+  ],
+  [
+   "Utilities",
+   "40.00"
+  ]
+ ],
+ "active_category_filter_lists": [
+  "Office Supplies",
+  "Rent",
+  "Transport",
+  "Utilities"
+ ],
+ "backdate_into_reported_month": {
+  "october_before": "40.00",
+  "october_after": "100.00"
+ },
+ "expense_report_keys": [
+  "categories",
+  "count",
+  "end_date",
+  "start_date",
+  "total_amount"
+ ],
+ "expense_report_category_keys": [
+  "amount",
+  "category_id",
+  "count",
+  "name",
+  "percent_of_total"
+ ],
+ "expense_report_nov": {
+  "start_date": "2026-11-01",
+  "end_date": "2026-11-30",
+  "categories": [
+   {
+    "category_id": 1,
+    "name": "Rent",
+    "amount": "261.00",
+    "count": 3,
+    "percent_of_total": "88.2"
+   },
+   {
+    "category_id": 3,
+    "name": "Utilities",
+    "amount": "35.00",
+    "count": 1,
+    "percent_of_total": "11.8"
+   }
+  ],
+  "total_amount": "296.00",
+  "count": 4
+ },
+ "pnl_nov_expenses": {
+  "lines": [
+   {
+    "account_id": 6,
+    "code": "9006",
+    "name": "Cost of Goods Sold",
+    "amount": "0"
+   },
+   {
+    "account_id": 8,
+    "code": "9008",
+    "name": "Salaries & Wages",
+    "amount": "0"
+   },
+   {
+    "account_id": 9,
+    "code": "9009",
+    "name": "Employer Pension Contributions",
+    "amount": "0"
+   },
+   {
+    "account_id": 15,
+    "code": "9015",
+    "name": "NSITF Contributions",
+    "amount": "0"
+   },
+   {
+    "account_id": 16,
+    "code": "9016",
+    "name": "ITF Contributions",
+    "amount": "0"
+   },
+   {
+    "account_id": 19,
+    "code": "9100",
+    "name": "Rent",
+    "amount": "261.00"
+   },
+   {
+    "account_id": 20,
+    "code": "9101",
+    "name": "Transport",
+    "amount": "0"
+   },
+   {
+    "account_id": 21,
+    "code": "9102",
+    "name": "Utilities",
+    "amount": "35.00"
+   },
+   {
+    "account_id": 22,
+    "code": "9103",
+    "name": "Supplies",
+    "amount": "0"
+   }
+  ],
+  "total_expenses": "296.00",
+  "net_profit": "-296.00"
+ },
+ "cashflow_nov_cash_out": [
+  {
+   "category": "November shop rent",
+   "amount": "250.00"
+  },
+  {
+   "category": "Expense: Utilities",
+   "amount": "35.00"
+  },
+  {
+   "category": "Expense: Rent",
+   "amount": "11.00"
+  }
+ ],
+ "cashflow_nov_total_out": "296.00",
+ "report_params_supported": {
+  "group_by_supplier": 200
+ },
+ "report_period_this_month_includes_future_dated": {
+  "status": 200,
+  "body": {
+   "start_date": "2026-11-01",
+   "end_date": "2026-11-28",
+   "categories": [
+    {
+     "category_id": 1,
+     "name": "Rent",
+     "amount": "261.00",
+     "count": 3,
+     "percent_of_total": "88.2"
+    },
+    {
+     "category_id": 3,
+     "name": "Utilities",
+     "amount": "35.00",
+     "count": 1,
+     "percent_of_total": "11.8"
+    }
+   ],
+   "total_amount": "296.00",
+   "count": 4
+  }
+ },
+ "perm_accountant": {
+  "list_expenses": 403,
+  "create_expense": 403,
+  "categories": 403,
+  "expense_report": 200,
+  "pnl": 200
+ },
+ "perm_staff": {
+  "list_expenses": 403,
+  "create_expense": 403,
+  "categories": 403,
+  "expense_report": 403,
+  "pnl": 403
+ },
+ "perm_sales_staff": {
+  "list_expenses": 403,
+  "create_expense": 403,
+  "categories": 403,
+  "expense_report": 403,
+  "pnl": 403
+ },
+ "dashboard_keys": [
+  "alerts",
+  "cash_position",
+  "generated_at",
+  "low_stock_alerts",
+  "payables",
+  "profit_summary",
+  "receivables",
+  "recent_transactions",
+  "sales_summary",
+  "today_sales"
+ ],
+ "dashboard_profit_summary": {
+  "start_date": "2026-11-01",
+  "end_date": "2026-11-28",
+  "total_income": "0",
+  "total_expenses": "296.00",
+  "net_profit": "-296.00"
+ },
+ "dashboard_recent_expense_rows": [
+  {
+   "type": "expense",
+   "id": 4,
+   "date": "2027-03-15",
+   "amount": "20.00",
+   "label": "Rent"
+  },
+  {
+   "type": "expense",
+   "id": 7,
+   "date": "2026-11-12",
+   "amount": "35.00",
+   "label": "Utilities"
+  },
+  {
+   "type": "expense",
+   "id": 3,
+   "date": "2026-11-10",
+   "amount": "1.00",
+   "label": "Rent"
+  }
+ ],
+ "notifications_kinds": [],
+ "audit_actions": [
+  [
+   "expense.created",
+   {
+    "amount": "60.00",
+    "category": "Rent"
+   }
+  ],
+  [
+   "expense_category.updated",
+   {
+    "name": "Utilities"
+   }
+  ],
+  [
+   "expense_category.updated",
+   {
+    "name": "Utilities"
+   }
+  ],
+  [
+   "expense.created",
+   {
+    "amount": "35.00",
+    "category": "Utilities"
+   }
+  ],
+  [
+   "expense.created",
+   {
+    "amount": "40.00",
+    "category": "Utilities"
+   }
+  ],
+  [
+   "expense_category.updated",
+   {
+    "name": "Transport"
+   }
+  ],
+  [
+   "expense_category.updated",
+   {
+    "name": "Transport"
+   }
+  ],
+  [
+   "expense.created",
+   {
+    "amount": "5.00",
+    "category": "Rent"
+   }
+  ]
+ ],
+ "sentinel_scan_status": 200,
+ "sentinel_findings": [
+  {
+   "check": "unusual_journal_entry",
+   "summary": "Journal entry JE-1 on 2026-11-01 looks unusual: hits a combination of accounts this organization's history almost never uses."
+  },
+  {
+   "check": "unusual_journal_entry",
+   "summary": "Journal entry JE-22 on 2026-11-01 looks unusual: amount 50000.00 is well above this organization's typical entry (avg 3118.57, threshold 35486.38); hits a combination of accounts this organization's history almost never uses."
+  },
+  {
+   "check": "unusual_journal_entry",
+   "summary": "Journal entry JE-23 on 2026-11-20 looks unusual: hits a combination of accounts this organization's history almost never uses."
+  }
+ ],
+ "sentinel_finding_checks": [
+  "unusual_journal_entry"
+ ],
+ "sentinel_expense_specific_check_exists": false
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "planned": 5.0,
+  "sentences": [
+   {
+    "text": "Expenses, in Mega-Net ERP Cloud.",
+    "caption": "Record it. Sort it. See it.",
+    "dur": 2.4150000000000005
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "Rent, fuel, power, supplies: it all adds up, and money leaves the business every week.",
+    "caption": "Money leaves every week",
+    "dur": 5.802499999999999
+   },
+   {
+    "text": "Then nobody can say where it went.",
+    "caption": "Where did it go?",
+    "dur": 1.8275
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "To record an expense, open Expenses and choose New Expense.",
+    "caption": "Expenses, then New Expense",
+    "dur": 3.64
+   },
+   {
+    "text": "Pick a category, type the amount and the date.",
+    "caption": "Category, amount, date",
+    "dur": 2.6525000000000003
+   },
+   {
+    "text": "Then say where the money came from: cash, or a bank account.",
+    "caption": "Paid from: cash or bank",
+    "dur": 3.515
+   }
+  ]
+ },
+ {
+  "planned": 10.0,
+  "sentences": [
+   {
+    "text": "It joins your list at once.",
+    "caption": "It joins the list",
+    "dur": 1.69
+   },
+   {
+    "text": "Cash in hand and each bank account keep their own balance, and the one you paid from goes down by the same amount.",
+    "caption": "The balance goes down",
+    "dur": 5.5275
+   }
+  ]
+ },
+ {
+  "planned": 14.0,
+  "sentences": [
+   {
+    "text": "Add more the same way. Need a category that is not there yet? Add it from the same form.",
+    "caption": "Any category that fits",
+    "dur": 6.114999999999999
+   },
+   {
+    "text": "The app will not take an account below zero.",
+    "caption": "Not enough money? Refused",
+    "dur": 2.1025
+   },
+   {
+    "text": "Once saved, an expense cannot be changed, so check it first.",
+    "caption": "Check before you save",
+    "dur": 3.3775
+   }
+  ]
+ },
+ {
+  "planned": 11.0,
+  "sentences": [
+   {
+    "text": "The Expense Report shows spending by category, biggest first, with a chart.",
+    "caption": "Spending by category",
+    "dur": 4.239999999999999
+   },
+   {
+    "text": "Each category has its share of the total, for any period you choose.",
+    "caption": "Share of the total",
+    "dur": 3.6525000000000003
+   }
+  ]
+ },
+ {
+  "planned": 8.0,
+  "sentences": [
+   {
+    "text": "The dashboard shows this month's expenses beside your income, and lists the latest ones.",
+    "caption": "On the dashboard too",
+    "dur": 4.6525
+   }
+  ]
+ },
+ {
+  "planned": 7.0,
+  "sentences": [
+   {
+    "text": "Know where the money goes.",
+    "caption": "Know where it goes",
+    "dur": 1.2899999999999998
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]
