@@ -1,0 +1,5 @@
+﻿item_type,sku,name,description,category,unit_price,track_inventory,reorder_level,is_active
+service,,Demo Installation Service,Fitting on site,Services,60.00,,,yes
+product,DW-200,Demo Widget Large,Large widget,Widgets,24.00,yes,10.00,yes
+product,DW-300,Demo Widget Pack,Pack of ten,Widgets,95.00,yes,5.00,yes
+product,DW-100,Demo Widget Small,Small widget,Widgets,12.50,yes,20.00,yes

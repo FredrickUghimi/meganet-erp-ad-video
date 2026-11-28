@@ -1,0 +1,9 @@
+﻿name,phone_number,email,address,is_active,lead_status,next_follow_up_date
+Sample Customer A Ltd,0800 000 0101,accounts@sample-a.example,10 Sample Street,yes,prospect,2026-12-01
+Sample Customer B Ltd,0800 000 0102,accounts@sample-b.example,22 Demo Avenue,yes,contacted,2026-12-03
+Sample Customer C Ltd,0800 000 0103,hello@sample-c.example,5 Example Road,yes,,
+Sample Customer D Ltd,0800 000 0104,info@sample-d.example,8 Test Lane,yes,negotiating,2026-12-05
+Sample Customer E Ltd,0800 000 0105,sales@sample-e.example,31 Demo Court,yes,,
+Sample Customer F Ltd,0800 000 0106,office@sample-f.example,4 Sample Close,yes,won,
+Sample Customer G Ltd,0800 000 0107,team@sample-g.example,17 Example Way,yes,,
+Sample Customer H Ltd,0800 000 0108,hello@sample-h.example,9 Demo Square,yes,prospect,2026-12-10

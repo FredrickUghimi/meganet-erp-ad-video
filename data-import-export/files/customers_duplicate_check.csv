@@ -1,0 +1,3 @@
+name,phone_number,email,address,is_active,lead_status,next_follow_up_date
+Sample Customer A Ltd,0800 000 0101,accounts@sample-a.example,10 Sample Street,yes,prospect,2026-12-01
+Sample Customer Z Ltd,0800 000 0109,hello@sample-z.example,1 Demo Row,yes,,

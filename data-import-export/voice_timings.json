@@ -1,0 +1,117 @@
+[
+ {
+  "planned": 5.0,
+  "sentences": [
+   {
+    "text": "Data Import and Export, in Mega-Net ERP Cloud.",
+    "caption": "Bring your data in. Take your lists out.",
+    "dur": 3.0525
+   }
+  ]
+ },
+ {
+  "planned": 7.0,
+  "sentences": [
+   {
+    "text": "Your customers, suppliers and products live in Excel.",
+    "caption": "Your data lives in Excel",
+    "dur": 3.29
+   },
+   {
+    "text": "Starting again by hand takes weeks.",
+    "caption": "Typing it all again takes weeks",
+    "dur": 1.9275
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "First, prepare the file. Download the template, fill in your rows, and save the sheet as a C S V file.",
+    "caption": "Template, then save as CSV",
+    "dur": 6.864999999999999
+   },
+   {
+    "text": "Customers, suppliers, and products and services can be imported. Sales and other transactions cannot.",
+    "caption": "Customers, suppliers, products",
+    "dur": 6.8774999999999995
+   }
+  ]
+ },
+ {
+  "planned": 12.0,
+  "sentences": [
+   {
+    "text": "Open Import C S V and choose your file. The whole file is checked first, and nothing is saved until every row is valid.",
+    "caption": "Checked first. Nothing saved yet.",
+    "dur": 7.4525
+   },
+   {
+    "text": "Here, four rows have problems, and each one is named by row number.",
+    "caption": "Four problems, named by row",
+    "dur": 3.7150000000000003
+   }
+  ]
+ },
+ {
+  "planned": 11.0,
+  "sentences": [
+   {
+    "text": "Fix those rows and upload again. Now every row is valid, and the preview shows them.",
+    "caption": "Fixed file: all rows valid",
+    "dur": 5.452499999999999
+   },
+   {
+    "text": "One click imports them, each created just as if you had typed it in.",
+    "caption": "One click: 8 customers imported",
+    "dur": 3.6275
+   }
+  ]
+ },
+ {
+  "planned": 8.0,
+  "sentences": [
+   {
+    "text": "Your customers are in the list, ready to use.",
+    "caption": "Customers, in the list",
+    "dur": 2.54
+   },
+   {
+    "text": "Products and services work the same way.",
+    "caption": "Products work the same way",
+    "dur": 1.89
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "To take data out, press Export C S V. You get every record, not just the page you see, in a file Excel opens.",
+    "caption": "Export CSV: every record",
+    "dur": 7.827499999999999
+   },
+   {
+    "text": "Invoices, quotations and receipts download as P D F. Reports are viewed on screen today.",
+    "caption": "PDF for invoices, quotations, receipts",
+    "dur": 5.34
+   }
+  ]
+ },
+ {
+  "planned": 7.0,
+  "sentences": [
+   {
+    "text": "Only roles that manage that kind of record see these buttons.",
+    "caption": "Only the right roles see them",
+    "dur": 3.0900000000000003
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "audit_status": 200,
+ "audit_total": 18,
+ "action_counts": {
+  "customer.created": 10,
+  "product.created": 4,
+  "login": 1,
+  "user.added": 1,
+  "settings.updated": 1,
+  "organization.created": 1
+ },
+ "import_actions": [],
+ "sample_customer_created": {
+  "id": 18,
+  "actor_email": "owner@demo.example",
+  "action": "customer.created",
+  "object_type": "Customer",
+  "object_id": "10",
+  "metadata": {
+   "name": "=1+1 Test Ltd"
+  },
+  "created_at": "2026-11-28T11:34:51.928541Z"
+ },
+ "staff_create_customer": {
+  "status": 403,
+  "body": {
+   "error": {
+    "status_code": 403,
+    "message": "Your role does not grant access to this resource.",
+    "details": "Your role does not grant access to this resource."
+   }
+  }
+ },
+ "downloads": {
+  "template": "customers-template.csv",
+  "export": "customers-2026-11-28.csv",
+  "productExport": "products-and-services-2026-11-28.csv",
+  "formulaExport": "customers-2026-11-28.csv"
+ }
+}
