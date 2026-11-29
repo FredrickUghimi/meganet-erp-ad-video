@@ -1,0 +1,168 @@
+{
+ "customers": [
+  "Sample Customer A Ltd 555 0101 customer.a@demo.example — 2,200.00",
+  "Sample Customer B Ltd 555 0102 customer.b@demo.example — 250.00",
+  "Sample Customer C Ltd 555 0103 customer.c@demo.example — 0.00"
+ ],
+ "customer_columns": [
+  "Name",
+  "Phone",
+  "Email",
+  "Lead status",
+  "Next follow-up",
+  "Balance owed"
+ ],
+ "customer_balances": {
+  "Sample Customer A Ltd": 2200,
+  "Sample Customer B Ltd": 250,
+  "Sample Customer C Ltd": 0
+ },
+ "customer_page": "← Customers | Sample Customer A Ltd | Edit Customer | Balance Owed | 2,200.00 | Contact | 555 0101 | customer.a@demo.example | — | Follow-Up | Lead status: Not a lead | Next follow-up: — | Account Overview | Owner: Sample Owner | Type: — | Segment: — · Source: — | Main contact: — | Last activity: Nov 29, 2026 | Reassign | Contacts: 0 | Notes: 0 | Sales: 2 | Invoices: 2 | Quotations: 0 | Payments: 1 | Projects: 0 | Total sales: 2,700.00 | Payments received: 500.00 | Contacts | Contact name | Job title | Role | — | Decision maker | Influencer | Billing | Technical | Other | Email | Phone |  Main contact | Add Contact | No contacts yet. | Notes | Add a note | Add Note | No notes yet. | Opportunities | New opportunity | No opportunities yet. | Activities | Add activity | Nothing planned or logged yet. | Timeline | Payment Payment received · 500.00 Nov 20, 2026 | Invoice Invoice INV-000002 · 1,200.00 Nov 10, 2026 — Due 2026-11-10 | Invoice Invoice INV-000001 · 1,500.00 Oct 12, 2026 — Due 2026-10-12 | Recent Sales | Statement | Search recent sales | 1 to 2 of 2. Page 1 of 1 | Date | Total | Balance due | Nov 10, 2026 | 1,200.00 | 1,200.00 | Oct 12, 2026 | 1,500.00 | 1,500.00 | Page Size: | 25 | 1 to 2 of 2 | Page  |  of 1 | Showing this customer's most recent sales. View all sales | Need help? Chat with us on WhatsApp",
+ "suppliers": [
+  "Sample Supplier A Ltd 555 0111 supplier.a@demo.example 2,000.00",
+  "Sample Supplier B Ltd 555 0112 supplier.b@demo.example 200.00",
+  "Sample Supplier C Ltd 555 0113 supplier.c@demo.example 0.00"
+ ],
+ "supplier_columns": [
+  "Name",
+  "Phone",
+  "Email",
+  "Balance owed"
+ ],
+ "supplier_balances": {
+  "Sample Supplier A Ltd": 2000,
+  "Sample Supplier B Ltd": 200,
+  "Sample Supplier C Ltd": 0
+ },
+ "dashboard": [
+  "Today's Sales: 0.00: 0 sales",
+  "Sales Summary: 2,100.00: 3 sales · Nov 1, 2026 – Nov 29, 2026",
+  "Money Owed to You: 2,450.00",
+  "Money You Owe: 2,200.00",
+  "Cash & Bank: 9,200.00: 1 account",
+  "Profit Summary: 1,053.60: Income 2,100.00 · Expenses 1,046.40"
+ ],
+ "receivables_page": "Receivables | As of | Search receivables | 1 to 2 of 2. Page 1 of 1 | Customer | Outstanding | 0-30 days | 31-60 days | 61-90 days | 90+ days | Sample Customer A Ltd | 2,200.00 | 1,200.00 | 1,000.00 | 0.00 | 0.00 | Sample Customer B Ltd | 250.00 | 250.00 | 0.00 | 0.00 | 0.00 | Total | 2,450.00 | 1,450.00 | 1,000.00 | 0.00 | 0.00 | Page Size: | 25 | 1 to 2 of 2 | Page  |  of 1 | Frontend 1.35.0 (dev) · Backend 1.6.0 (unknown) | Need help? Chat with us on WhatsApp",
+ "receivables_rows": [
+  "Sample Customer A Ltd 2,200.00 1,200.00 1,000.00 0.00 0.00",
+  "Sample Customer B Ltd 250.00 250.00 0.00 0.00 0.00",
+  "Total 2,450.00 1,450.00 1,000.00 0.00 0.00"
+ ],
+ "receivables_columns": [
+  "Customer",
+  "Outstanding",
+  "0-30 days",
+  "31-60 days",
+  "61-90 days",
+  "90+ days"
+ ],
+ "receivables_pinned_total": [
+  "Total 2,450.00 1,450.00 1,000.00 0.00 0.00"
+ ],
+ "payables_page": "Payables | As of | Search payables | 1 to 2 of 2. Page 1 of 1 | Supplier | Outstanding | 0-30 days | 31-60 days | 61-90 days | 90+ days | Sample Supplier A Ltd | 2,000.00 | 800.00 | 1,200.00 | 0.00 | 0.00 | Sample Supplier B Ltd | 200.00 | 200.00 | 0.00 | 0.00 | 0.00 | Total | 2,200.00 | 1,000.00 | 1,200.00 | 0.00 | 0.00 | Page Size: | 25 | 1 to 2 of 2 | Page  |  of 1 | Frontend 1.35.0 (dev) · Backend 1.6.0 (unknown) | Need help? Chat with us on WhatsApp",
+ "payables_rows": [
+  "Sample Supplier A Ltd 2,000.00 800.00 1,200.00 0.00 0.00",
+  "Sample Supplier B Ltd 200.00 200.00 0.00 0.00 0.00",
+  "Total 2,200.00 1,000.00 1,200.00 0.00 0.00"
+ ],
+ "payables_columns": [
+  "Supplier",
+  "Outstanding",
+  "0-30 days",
+  "31-60 days",
+  "61-90 days",
+  "90+ days"
+ ],
+ "payables_pinned_total": [
+  "Total 2,200.00 1,000.00 1,200.00 0.00 0.00"
+ ],
+ "ties": {
+  "customer_balances_sum": 2450,
+  "money_owed_to_you": 2450,
+  "receivables_total": 2450,
+  "supplier_balances_sum": 2200,
+  "money_you_owe": 2200,
+  "payables_total": 2200
+ },
+ "sales_sidebar": [
+  "Dashboard",
+  "Customers",
+  "Messages",
+  "Announcements",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "My Timesheet",
+  "My Allocations",
+  "Holidays & Capacity",
+  "Sales",
+  "Quotations",
+  "Invoices",
+  "Receipts",
+  "Sales Returns",
+  "My Day",
+  "Leads",
+  "Pipeline",
+  "Opportunities",
+  "Forecast",
+  "Reports",
+  "Payments",
+  "Leave",
+  "My Payslips",
+  "Reports",
+  "AI Assistant",
+  "Help Tickets"
+ ],
+ "buyer_sidebar": [
+  "Dashboard",
+  "Announcements",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "My Timesheet",
+  "My Allocations",
+  "Holidays & Capacity",
+  "Receipts",
+  "Purchases",
+  "Purchase Returns",
+  "Suppliers",
+  "Leave",
+  "My Payslips",
+  "Reports",
+  "AI Assistant",
+  "Help Tickets"
+ ],
+ "sales_dashboard_cards": [
+  "Today's Sales: 0.00: 0 sales",
+  "Sales Summary: 2,100.00: 3 sales · Nov 1, 2026 – Nov 29, 2026"
+ ],
+ "sales_/customers": "/customers | Customers Follow-Ups New Customer Export CSV Download template Import CSV Search customers 1 to 3 of 3. Page 1 of 1 Name Phone Email Lead status Next follow-up ",
+ "sales_/suppliers": "/ | Welcome, Sample Cashier Today's Sales 0.00 0 sales Sales Summary 2,100.00 3 sales · Nov 1, 2026 – Nov 29, 2026 Recent Sales 11/10 11/15 Recent Transactions Paym",
+ "sales_/reports/receivables": "/ | Welcome, Sample Cashier Today's Sales 0.00 0 sales Sales Summary 2,100.00 3 sales · Nov 1, 2026 – Nov 29, 2026 Recent Sales 11/10 11/15 Recent Transactions Paym",
+ "sales_/reports/payables": "/ | Welcome, Sample Cashier Today's Sales 0.00 0 sales Sales Summary 2,100.00 3 sales · Nov 1, 2026 – Nov 29, 2026 Recent Sales 11/10 11/15 Recent Transactions Paym",
+ "buyer_dashboard_cards": [
+  "Today's Sales: 0.00: 0 sales",
+  "Sales Summary: 2,100.00: 3 sales · Nov 1, 2026 – Nov 29, 2026"
+ ],
+ "buyer_/customers": "/ | Welcome, Sample Buyer Today's Sales 0.00 0 sales Sales Summary 2,100.00 3 sales · Nov 1, 2026 – Nov 29, 2026 Recent Sales 11/10 11/15 Recent Transactions Paymen",
+ "buyer_/suppliers": "/suppliers | Suppliers New Supplier Export CSV Download template Import CSV Search suppliers 1 to 3 of 3. Page 1 of 1 Name Phone Email Balance owed Sample Supplier A Ltd 555",
+ "buyer_/reports/receivables": "/ | Welcome, Sample Buyer Today's Sales 0.00 0 sales Sales Summary 2,100.00 3 sales · Nov 1, 2026 – Nov 29, 2026 Recent Sales 11/10 11/15 Recent Transactions Paymen",
+ "buyer_/reports/payables": "/ | Welcome, Sample Buyer Today's Sales 0.00 0 sales Sales Summary 2,100.00 3 sales · Nov 1, 2026 – Nov 29, 2026 Recent Sales 11/10 11/15 Recent Transactions Paymen",
+ "audit_count": 25,
+ "api_balances": {
+  "customers": [
+   "Sample Customer A Ltd: 2200.00",
+   "Sample Customer B Ltd: 250.00",
+   "Sample Customer C Ltd: 0.00"
+  ],
+  "suppliers": [
+   "Sample Supplier A Ltd: 2000.00",
+   "Sample Supplier B Ltd: 200.00",
+   "Sample Supplier C Ltd: 0.00"
+  ]
+ }
+}

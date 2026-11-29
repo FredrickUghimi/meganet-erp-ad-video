@@ -1,0 +1,390 @@
+{
+ "a_list_balance_due_ignores_later_payments_and_returns": {
+  "setup": "1000 purchase/sale 20 days ago, 400 paid on account, a credit-note return of 0.1 x 1000 = 100",
+  "customers_list": "500.00",
+  "customer_detail": "500.00",
+  "crm_account_overview": "500.00",
+  "customer_statement_closing_to_today": "500.00",
+  "customer_statement_closing_to_2030": "500.00",
+  "receivables_report_row": "500.00",
+  "receivables_report_total": "500.00",
+  "sales_list_balance_due": [
+   "1000.00"
+  ],
+  "suppliers_list": "500.00",
+  "supplier_detail": "500.00",
+  "supplier_statement_closing_to_today": "500.00",
+  "supplier_statement_closing_to_2030": "500.00",
+  "payables_report_row": "500.00",
+  "payables_report_total": "500.00",
+  "purchases_list_balance_due": [
+   "1000.00",
+   "0.00"
+  ],
+  "dashboard_money_owed_to_you": "500.00",
+  "dashboard_money_you_owe": "500.00",
+  "sum_of_all_customer_balances": "500.00",
+  "sum_of_all_supplier_balances": "500.00"
+ },
+ "b_future_dated_purchase_and_sale": {
+  "setup": "200 dated 10 days ago + 300 dated 10 days ahead, nothing paid",
+  "customers_list": "500.00",
+  "customer_detail": "500.00",
+  "crm_account_overview": "500.00",
+  "customer_statement_closing_to_today": "200.00",
+  "customer_statement_closing_to_2030": "500.00",
+  "receivables_report_row": "200.00",
+  "receivables_report_total": "200.00",
+  "sales_list_balance_due": [
+   "300.00",
+   "200.00"
+  ],
+  "suppliers_list": "500.00",
+  "supplier_detail": "500.00",
+  "supplier_statement_closing_to_today": "200.00",
+  "supplier_statement_closing_to_2030": "500.00",
+  "payables_report_row": "200.00",
+  "payables_report_total": "200.00",
+  "purchases_list_balance_due": [
+   "300.00",
+   "200.00",
+   "0.00"
+  ],
+  "dashboard_money_owed_to_you": "200.00",
+  "dashboard_money_you_owe": "200.00",
+  "sum_of_all_customer_balances": "500.00",
+  "sum_of_all_supplier_balances": "500.00"
+ },
+ "c_overpaid_supplier_and_customer": {
+  "setup": "A: owed 200, paid 500 on account (-300). B: owed 100.",
+  "customers_list": "-300.00",
+  "customer_detail": "-300.00",
+  "crm_account_overview": "-300.00",
+  "customer_statement_closing_to_today": "-300.00",
+  "customer_statement_closing_to_2030": "-300.00",
+  "receivables_report_row": "(not listed)",
+  "receivables_report_total": "100.00",
+  "sales_list_balance_due": [
+   "100.00",
+   "200.00"
+  ],
+  "suppliers_list": "-300.00",
+  "supplier_detail": "-300.00",
+  "supplier_statement_closing_to_today": "-300.00",
+  "supplier_statement_closing_to_2030": "-300.00",
+  "payables_report_row": "(not listed)",
+  "payables_report_total": "100.00",
+  "purchases_list_balance_due": [
+   "100.00",
+   "200.00",
+   "0.00"
+  ],
+  "dashboard_money_owed_to_you": "100.00",
+  "dashboard_money_you_owe": "100.00",
+  "sum_of_all_customer_balances": "-200.00",
+  "sum_of_all_supplier_balances": "-200.00"
+ },
+ "d_payment_on_account_vs_tied_to_sale": {
+  "setup": "invoice 1000 issued 60 days ago, due date 30 days ago (already past). Customer A paid 1000 'on account' (what the web form sends). Customer B paid 1000 tied to the sale (API field related_sale; the web form has no such field).",
+  "customer_A_on_account": {
+   "customer_balance": "0.00",
+   "invoice_payment_status": "unpaid",
+   "invoice_balance_due": "1000.00",
+   "invoice_amount_paid": "0.00"
+  },
+  "customer_B_tied_to_sale": {
+   "customer_balance": "0.00",
+   "invoice_payment_status": "paid",
+   "invoice_balance_due": "0.00"
+  },
+  "receivables_total": "0",
+  "receivables_rows": [],
+  "invoice_fields": [
+   "amount_paid",
+   "balance_due",
+   "created_at",
+   "created_by_email",
+   "customer",
+   "customer_name",
+   "due_date",
+   "id",
+   "invoice_number",
+   "issue_date",
+   "lines",
+   "notes",
+   "payment_status",
+   "project",
+   "project_name",
+   "sale",
+   "source_quotation",
+   "total_amount"
+  ]
+ },
+ "d2_aging_ignores_invoice_due_date": {
+  "setup": "100 invoice issued 70 days ago with a due date 100 days in the future (not yet due)",
+  "aging": {
+   "0-30 days": "0",
+   "31-60 days": "0",
+   "61-90 days": "100.00",
+   "90+ days": "0"
+  }
+ },
+ "e_deposit_at_conversion": {
+  "setup": "quotation 1000 accepted, converted to an invoice with 300 received at conversion",
+  "invoice_status": "partially_paid",
+  "invoice_amount_paid": "300.00",
+  "invoice_balance_due": "700.00",
+  "customers_list": "700.00",
+  "customer_detail": "700.00",
+  "crm_account_overview": "700.00",
+  "customer_statement_closing_to_today": "700.00",
+  "customer_statement_closing_to_2030": "700.00",
+  "receivables_report_row": "700.00",
+  "receivables_report_total": "700.00",
+  "sales_list_balance_due": [
+   "700.00"
+  ],
+  "dashboard_money_owed_to_you": "700.00",
+  "dashboard_money_you_owe": "0",
+  "sum_of_all_customer_balances": "700.00",
+  "sum_of_all_supplier_balances": "0.00"
+ },
+ "inactive_parties": {
+  "setup": "each owes/is owed 100, then deactivated",
+  "patch_status": [
+   200,
+   200
+  ],
+  "customers_list": "100.00",
+  "customer_detail": "100.00",
+  "crm_account_overview": "100.00",
+  "customer_statement_closing_to_today": "100.00",
+  "customer_statement_closing_to_2030": "100.00",
+  "receivables_report_row": "100.00",
+  "receivables_report_total": "100.00",
+  "sales_list_balance_due": [
+   "100.00"
+  ],
+  "suppliers_list": "100.00",
+  "supplier_detail": "100.00",
+  "supplier_statement_closing_to_today": "100.00",
+  "supplier_statement_closing_to_2030": "100.00",
+  "payables_report_row": "100.00",
+  "payables_report_total": "100.00",
+  "purchases_list_balance_due": [
+   "100.00",
+   "0.00"
+  ],
+  "dashboard_money_owed_to_you": "100.00",
+  "dashboard_money_you_owe": "100.00",
+  "sum_of_all_customer_balances": "100.00",
+  "sum_of_all_supplier_balances": "100.00"
+ },
+ "rounding": {
+  "setup": "sales 0.33 x 10.01 and 1.5 x 0.07 (more than 2 decimals before rounding)",
+  "customers_list": "3.41",
+  "customer_detail": "3.41",
+  "crm_account_overview": "3.41",
+  "customer_statement_closing_to_today": "3.41",
+  "customer_statement_closing_to_2030": "3.41",
+  "receivables_report_row": "3.41",
+  "receivables_report_total": "3.41",
+  "sales_list_balance_due": [
+   "0.11",
+   "3.30"
+  ],
+  "suppliers_list": "6.68",
+  "supplier_detail": "6.68",
+  "supplier_statement_closing_to_today": "6.68",
+  "supplier_statement_closing_to_2030": "6.68",
+  "payables_report_row": "6.68",
+  "payables_report_total": "6.68",
+  "purchases_list_balance_due": [
+   "10.01",
+   "0.00"
+  ],
+  "dashboard_money_owed_to_you": "3.41",
+  "dashboard_money_you_owe": "6.68",
+  "sum_of_all_customer_balances": "3.41",
+  "sum_of_all_supplier_balances": "6.68"
+ },
+ "returns_note": "credit-note returns reduce the balance (scenario a); cash refunds are excluded by customer_balance's docstring (not exercised: cash refund of an unpaid sale is a data-entry edge case)",
+ "sentinel_stale_receivables": {
+  "setup": "A: 500 sold 70 days ago, never paid. B: same but paid 50 yesterday. C: 500 sold 30 days ago, never paid.",
+  "findings": [
+   "Sample Customer A Ltd owes 500.00, overdue 70 days, with no payment ever recorded."
+  ]
+ },
+ "roles": {
+  "purchasing_staff": {
+   "flags": {
+    "can_manage_customers": false,
+    "can_manage_suppliers": true,
+    "can_view_accounting": false
+   },
+   "customers_list_API": 200,
+   "suppliers_list_API": 200,
+   "receivables_report": 403,
+   "payables_report": 403,
+   "customer_statement": 403,
+   "supplier_statement": 403,
+   "dashboard_API": 200,
+   "dashboard_has_owed_cards": false,
+   "API_customer_balance_visible": true,
+   "crm_overview": 200,
+   "crm_overview_balance": "100.00"
+  },
+  "inventory_manager": {
+   "flags": {
+    "can_manage_customers": false,
+    "can_manage_suppliers": false,
+    "can_view_accounting": false
+   },
+   "customers_list_API": 200,
+   "suppliers_list_API": 200,
+   "receivables_report": 403,
+   "payables_report": 403,
+   "customer_statement": 403,
+   "supplier_statement": 403,
+   "dashboard_API": 200,
+   "dashboard_has_owed_cards": false,
+   "API_customer_balance_visible": true,
+   "crm_overview": 200,
+   "crm_overview_balance": "100.00"
+  },
+  "hr_manager": {
+   "flags": {
+    "can_manage_customers": false,
+    "can_manage_suppliers": false,
+    "can_view_accounting": false
+   },
+   "customers_list_API": 200,
+   "suppliers_list_API": 200,
+   "receivables_report": 403,
+   "payables_report": 403,
+   "customer_statement": 403,
+   "supplier_statement": 403,
+   "dashboard_API": 200,
+   "dashboard_has_owed_cards": false,
+   "API_customer_balance_visible": true,
+   "crm_overview": 200,
+   "crm_overview_balance": "100.00"
+  },
+  "staff": {
+   "flags": {
+    "can_manage_customers": false,
+    "can_manage_suppliers": false,
+    "can_view_accounting": false
+   },
+   "customers_list_API": 200,
+   "suppliers_list_API": 200,
+   "receivables_report": 403,
+   "payables_report": 403,
+   "customer_statement": 403,
+   "supplier_statement": 403,
+   "dashboard_API": 200,
+   "dashboard_has_owed_cards": false,
+   "API_customer_balance_visible": true,
+   "crm_overview": 200,
+   "crm_overview_balance": "100.00"
+  },
+  "accountant": {
+   "flags": {
+    "can_manage_customers": false,
+    "can_manage_suppliers": false,
+    "can_view_accounting": true
+   },
+   "customers_list_API": 200,
+   "suppliers_list_API": 200,
+   "receivables_report": 200,
+   "payables_report": 200,
+   "customer_statement": 200,
+   "supplier_statement": 200,
+   "dashboard_API": 200,
+   "dashboard_has_owed_cards": true,
+   "API_customer_balance_visible": true,
+   "crm_overview": 200,
+   "crm_overview_balance": "100.00"
+  },
+  "owner": {
+   "flags": {
+    "can_manage_customers": true,
+    "can_manage_suppliers": true,
+    "can_view_accounting": true
+   },
+   "customers_list_API": 200,
+   "suppliers_list_API": 200,
+   "receivables_report": 200,
+   "payables_report": 200,
+   "customer_statement": 200,
+   "supplier_statement": 200,
+   "dashboard_API": 200,
+   "dashboard_has_owed_cards": true,
+   "API_customer_balance_visible": true,
+   "crm_overview": 200,
+   "crm_overview_balance": "100.00"
+  },
+  "admin": {
+   "flags": {
+    "can_manage_customers": true,
+    "can_manage_suppliers": true,
+    "can_view_accounting": true
+   },
+   "customers_list_API": 200,
+   "suppliers_list_API": 200,
+   "receivables_report": 200,
+   "payables_report": 200,
+   "customer_statement": 200,
+   "supplier_statement": 200,
+   "dashboard_API": 200,
+   "dashboard_has_owed_cards": true,
+   "API_customer_balance_visible": true,
+   "crm_overview": 200,
+   "crm_overview_balance": "100.00"
+  },
+  "sales_manager": {
+   "flags": {
+    "can_manage_customers": true,
+    "can_manage_suppliers": false,
+    "can_view_accounting": false
+   },
+   "customers_list_API": 200,
+   "suppliers_list_API": 200,
+   "receivables_report": 403,
+   "payables_report": 403,
+   "customer_statement": 403,
+   "supplier_statement": 403,
+   "dashboard_API": 200,
+   "dashboard_has_owed_cards": false,
+   "API_customer_balance_visible": true,
+   "crm_overview": 200,
+   "crm_overview_balance": "100.00"
+  },
+  "sales_staff": {
+   "flags": {
+    "can_manage_customers": true,
+    "can_manage_suppliers": false,
+    "can_view_accounting": false
+   },
+   "customers_list_API": 200,
+   "suppliers_list_API": 200,
+   "receivables_report": 403,
+   "payables_report": 403,
+   "customer_statement": 403,
+   "supplier_statement": 403,
+   "dashboard_API": 200,
+   "dashboard_has_owed_cards": false,
+   "API_customer_balance_visible": true,
+   "crm_overview": 200,
+   "crm_overview_balance": "100.00"
+  }
+ },
+ "tenant_isolation": {
+  "org2_reads_org1_customer": 404,
+  "org2_receivables_names": [
+   "Sample Customer Z Ltd"
+  ],
+  "org2_crm_overview": 404
+ },
+ "customers_page_size_default": "50 (CustomerPagination.page_size; max 200)"
+}

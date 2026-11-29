@@ -1,0 +1,42 @@
+[
+ {
+  "scene": 0,
+  "start": 0.0,
+  "length": 10.16
+ },
+ {
+  "scene": 1,
+  "start": 10.16,
+  "length": 9.48
+ },
+ {
+  "scene": 2,
+  "start": 19.64,
+  "length": 7.0
+ },
+ {
+  "scene": 3,
+  "start": 26.64,
+  "length": 9.0
+ },
+ {
+  "scene": 4,
+  "start": 35.64,
+  "length": 8.0
+ },
+ {
+  "scene": 5,
+  "start": 43.64,
+  "length": 12.44
+ },
+ {
+  "scene": 6,
+  "start": 56.09,
+  "length": 10.0
+ },
+ {
+  "scene": 7,
+  "start": 66.09,
+  "length": 11.03
+ }
+]

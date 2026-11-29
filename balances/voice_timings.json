@@ -1,0 +1,147 @@
+[
+ {
+  "planned": 8.0,
+  "sentences": [
+   {
+    "text": "Customer and Supplier Balances, in Mega-Net ERP Cloud.",
+    "caption": "Know who owes you and who you owe",
+    "dur": 3.2650000000000006
+   },
+   {
+    "text": "Customers promise to pay.",
+    "caption": "Customers promise to pay",
+    "dur": 1.3775
+   },
+   {
+    "text": "Suppliers wait for their money.",
+    "caption": "Suppliers wait for their money",
+    "dur": 1.5275
+   },
+   {
+    "text": "And nobody sees the full picture.",
+    "caption": "Nobody sees the full picture",
+    "dur": 1.69
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "Open Customers. The Balance owed column shows who owes you, and how much.",
+    "caption": "Balance owed: who owes you",
+    "dur": 4.914999999999999
+   },
+   {
+    "text": "Customer C has paid in full, so the balance is zero.",
+    "caption": "Paid in full: 0.00",
+    "dur": 2.865
+   }
+  ]
+ },
+ {
+  "planned": 7.0,
+  "sentences": [
+   {
+    "text": "Open the biggest one.",
+    "caption": "Open the biggest one",
+    "dur": 1.19
+   },
+   {
+    "text": "Balance Owed is what this customer still owes you today.",
+    "caption": "Balance Owed: still owed today",
+    "dur": 2.4400000000000004
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "Now open Suppliers. The same column shows who you owe.",
+    "caption": "Balance owed: who you owe",
+    "dur": 3.9650000000000003
+   },
+   {
+    "text": "Supplier A is owed the most.",
+    "caption": "Supplier A is owed the most",
+    "dur": 1.5025
+   }
+  ]
+ },
+ {
+  "planned": 8.0,
+  "sentences": [
+   {
+    "text": "The dashboard gives you the two totals at a glance.",
+    "caption": "Two totals at a glance",
+    "dur": 2.7275000000000005
+   },
+   {
+    "text": "Money Owed to You, and Money You Owe.",
+    "caption": "Owed to you / You owe",
+    "dur": 1.9525
+   }
+  ]
+ },
+ {
+  "planned": 12.0,
+  "sentences": [
+   {
+    "text": "Open Reports. The first report lists everyone who owes you, biggest first.",
+    "caption": "Everyone who owes you, biggest first",
+    "dur": 5.027499999999999
+   },
+   {
+    "text": "The second lists everyone you owe, the same way.",
+    "caption": "Everyone you owe, biggest first",
+    "dur": 2.4650000000000003
+   },
+   {
+    "text": "Each amount is also split by how long it has been waiting.",
+    "caption": "Split by how long it has waited",
+    "dur": 2.9525
+   }
+  ]
+ },
+ {
+  "planned": 10.0,
+  "sentences": [
+   {
+    "text": "And the totals agree.",
+    "caption": "The totals agree",
+    "dur": 1.065
+   },
+   {
+    "text": "Add up the customer balances and you get Money Owed to You.",
+    "caption": "Customers add up to Money Owed to You",
+    "dur": 2.7525000000000004
+   },
+   {
+    "text": "Add up the supplier balances and you get Money You Owe.",
+    "caption": "Suppliers add up to Money You Owe",
+    "dur": 2.5775000000000006
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "So follow up your biggest customer first, and plan supplier payments around what you owe.",
+    "caption": "Chase the biggest. Plan your payments.",
+    "dur": 4.427499999999999
+   },
+   {
+    "text": "Know who owes you, and who you owe.",
+    "caption": "Know who owes you and who you owe",
+    "dur": 1.815
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]

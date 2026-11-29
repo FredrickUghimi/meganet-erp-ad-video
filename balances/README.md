@@ -1,0 +1,6 @@
+# Customer and Supplier Balances tutorial build
+
+`run_demo.sh` (needs `SP`, a scratch dir containing `venv/` with the backend requirements, Postgres running, and checkouts of mega-net-erp-cloud and mega-net-erp-cloud-web in `$ERP_HOME`) builds a throwaway database (`bal_demo`), seeds fictional data (`seed_demo.py`: 3 customers and 3 suppliers at different balances, partial payments on real dates) and runs `capture.mjs` (Playwright, real front end, 1700 px wide desktop layout). `capture.mjs` fails if any table text is cut off by more than 3 px, if a currency symbol / country name is on the page, or if any total on the screens does not tie.
+`voice.py <scratch>/voice` makes the narration (edge-tts, en-NG-AbeoNeural); `render.py <scratch>` builds `balances_tutorial_voiced.mp4` (add `--stills` for PNG frames only; copies are in `stills/`).
+`probe_balances.py` (run with `manage.py shell` on a second throwaway database `bal_probe`) wrote `evidence/api_probe_balances.json`: every place a balance is shown, for the mismatch situations, inactive parties, rounding, roles, tenant isolation and the Business Sentinel check.
+`evidence/capture_log.json` is what the real screens showed. Tokens/passwords are random per run and kept outside the repo.
