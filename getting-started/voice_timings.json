@@ -1,0 +1,147 @@
+[
+ {
+  "planned": 8.0,
+  "sentences": [
+   {
+    "text": "Running your business from spreadsheets and notebooks?",
+    "caption": "Spreadsheets and notebooks?",
+    "dur": 2.6275000000000004
+   },
+   {
+    "text": "Nothing in one place.",
+    "caption": "Nothing in one place",
+    "dur": 1.2775
+   },
+   {
+    "text": "Here is how to get started with Mega-Net ERP Cloud.",
+    "caption": "Getting started",
+    "dur": 2.6900000000000004
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "First, create your account.",
+    "caption": "1. Create your account",
+    "dur": 1.815
+   },
+   {
+    "text": "Enter your business name, your name, your email and a password.",
+    "caption": "Business, name, email, password",
+    "dur": 3.5025000000000004
+   },
+   {
+    "text": "If sign-up is closed for you, Mega-Net sets the account up.",
+    "caption": "Sign-up closed? Mega-Net sets it up",
+    "dur": 3.2775
+   }
+  ]
+ },
+ {
+  "planned": 10.0,
+  "sentences": [
+   {
+    "text": "You become the Owner, and your business gets its own private space.",
+    "caption": "Your own private space",
+    "dur": 3.6775
+   },
+   {
+    "text": "It starts empty, with a cash account ready.",
+    "caption": "Starts empty. Cash account ready",
+    "dur": 2.5900000000000003
+   },
+   {
+    "text": "The help button opens a Getting Started guide.",
+    "caption": "Help button: Getting Started guide",
+    "dur": 2.3275
+   }
+  ]
+ },
+ {
+  "planned": 14.0,
+  "sentences": [
+   {
+    "text": "Next, fill in your business details, and add a logo if you like.",
+    "caption": "2. Business details",
+    "dur": 3.6900000000000004
+   },
+   {
+    "text": "The preview shows how your invoices will look.",
+    "caption": "Preview of the invoice header",
+    "dur": 2.165
+   },
+   {
+    "text": "Choose your currency and financial year. Both lock after your first sale.",
+    "caption": "Currency and financial year",
+    "dur": 4.427499999999999
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "Now add your first customer.",
+    "caption": "3. First customer",
+    "dur": 1.5525
+   },
+   {
+    "text": "Then add a product or service. A service sells straight away. A stocked product needs a purchase first.",
+    "caption": "4. First product or service",
+    "dur": 6.939999999999999
+   }
+  ]
+ },
+ {
+  "planned": 14.0,
+  "sentences": [
+   {
+    "text": "To create your first invoice, record a new sale and choose your customer.",
+    "caption": "5. New sale: choose customer",
+    "dur": 3.7025000000000006
+   },
+   {
+    "text": "Pick what you sold. Leave Amount received empty if they have not paid.",
+    "caption": "Product, price, amount received",
+    "dur": 4.464999999999999
+   },
+   {
+    "text": "Record it, and the invoice is created for you.",
+    "caption": "Invoice INV-000001 is created",
+    "dur": 2.6525000000000003
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "Open the invoice and choose Download PDF.",
+    "caption": "6. Download PDF",
+    "dur": 2.39
+   },
+   {
+    "text": "It carries your business name, logo and details.",
+    "caption": "Your business on the invoice",
+    "dur": 2.9525000000000006
+   }
+  ]
+ },
+ {
+  "planned": 10.0,
+  "sentences": [
+   {
+    "text": "Next, watch our tutorials on users, expenses, inventory, and quotes and payments.",
+    "caption": "Next: the other tutorials",
+    "dur": 5.39
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]

@@ -1,0 +1,287 @@
+{
+ "viewport": "1120x820 css px, scale 2",
+ "login_has_register_link": true,
+ "register_labels": [
+  "Organization name",
+  "Business name",
+  "First name",
+  "Last name",
+  "Email",
+  "Password"
+ ],
+ "register_title": "Create an Account",
+ "after_signup_url": "/",
+ "dashboard_text": "Welcome, Sample Owner Today's Sales 0.00 0 sales Sales Summary 0.00 0 sales · Nov 1, 2026 – Nov 29, 2026 Money Owed to You 0.00 Money You Owe 0.00 Cash & Bank 0.00 1 account Profit Summary 0.00 Income 0.00 · Expenses 0.00 Cash & Bank Accounts View Accounts Cash in hand 0.00 Frontend 1.35.0 (dev) · Backend 1.6.0 (unknown) Need help? Chat with us on WhatsApp",
+ "sidebar_groups": [
+  "Project Management",
+  "Time Tracking",
+  "Resource Planning",
+  "Sales",
+  "Sales & CRM",
+  "Purchasing",
+  "Human Resources",
+  "Payroll",
+  "Business Insights",
+  "Support",
+  "Administration"
+ ],
+ "sidebar_links": [
+  "Dashboard",
+  "Customers",
+  "Products & Services",
+  "Banking",
+  "Messages",
+  "Messaging Settings",
+  "Announcements",
+  "Manage",
+  "New announcement",
+  "Projects",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "Project Reports",
+  "My Timesheet",
+  "Time Approvals",
+  "Time Reports",
+  "Capacity Planner",
+  "Allocations",
+  "My Allocations",
+  "Resource Timeline",
+  "Resource Reports",
+  "Holidays & Capacity",
+  "Sales",
+  "Quotations",
+  "Invoices",
+  "Receipts",
+  "Sales Returns",
+  "My Day",
+  "Leads",
+  "Pipeline",
+  "Opportunities",
+  "Forecast",
+  "Reports",
+  "Pipeline settings",
+  "Purchases",
+  "Purchase Returns",
+  "Suppliers",
+  "Expenses",
+  "Payments",
+  "Employees",
+  "Leave",
+  "My Payslips",
+  "Departments & Positions",
+  "Payroll Runs",
+  "Pay Setup",
+  "Pay Items",
+  "PAYE Schedule",
+  "Pension Schedule",
+  "Payroll Rules",
+  "Reports",
+  "Journal Entries",
+  "AI Assistant",
+  "Business Sentinel",
+  "Help Tickets",
+  "Users",
+  "Business Settings"
+ ],
+ "change_password_prompt": 0,
+ "guide_title": "Getting Started",
+ "guide_steps": [
+  "Set Up Your Customers",
+  "Add Your Products & Services (and Suppliers, If You Stock Physical Goods)",
+  "Set Up Your Bank and Cash Accounts",
+  "Record Purchases to Stock Up",
+  "Record Sales as They Happen",
+  "Record Payments as Money Moves",
+  "Check Reports to See How the Business Is Doing",
+  "Let Business Sentinel and the AI Assistant Help",
+  "Follow Up Leads and Prospects",
+  "Tag Transactions to a Project",
+  "Manage Employees and Leave",
+  "Run Monthly Payroll",
+  "Post Manual Journal Entries"
+ ],
+ "guide_download_btn": "Download as PDF",
+ "settings_before": {
+  "business_name": "Demo Trading Company",
+  "address": "",
+  "phone": "",
+  "email": "",
+  "currency": "NGN",
+  "fy_month": "1",
+  "timezone": "Africa/Lagos"
+ },
+ "settings_sections": [
+  "Business Details",
+  "Logo",
+  "Money & Reporting",
+  "Preview on Invoices & Receipts"
+ ],
+ "settings_labels": [
+  "Business name",
+  "Address",
+  "Phone number",
+  "Contact email",
+  "Upload a logo",
+  "Currency",
+  "Financial year starts in",
+  "Time zone"
+ ],
+ "settings_timezone_left_as_default": "Africa/Lagos",
+ "settings_status": "Business settings saved.",
+ "settings_api": {
+  "business_name": "Demo Trading Company",
+  "address": "12 Sample Street",
+  "phone_number": "555 0100",
+  "contact_email": "hello@sample.example",
+  "currency_code": "USD",
+  "currency_symbol": "$",
+  "financial_year_start_month": 1,
+  "timezone": "Africa/Lagos",
+  "time_owner_self_approval": false,
+  "updated_at": "2026-11-29T05:17:13.159620Z",
+  "has_logo": true
+ },
+ "customers_empty_text": "No customers yet.",
+ "customer_form_labels": [
+  "Name",
+  "Phone",
+  "Email",
+  "Address",
+  "Account type",
+  "Industry",
+  "Website",
+  "Segment",
+  "Source",
+  "Lead status",
+  "Next follow-up"
+ ],
+ "customers_row": [
+  "Sample Customer Ltd 555 0101 cust@sample.example — 0.00"
+ ],
+ "service_form_labels": [
+  "Name",
+  "Description",
+  "Category (optional)",
+  "Price"
+ ],
+ "service_form_sku_visible": false,
+ "services_row": [
+  "Monthly bookkeeping — 150.00"
+ ],
+ "product_form_hint": [
+  "Auto-generated from the name — edit it if you want a specific SKU.",
+  "New products start at 0 in stock — quantity on hand only changes by recording a purchase (or a sale), so it always matches the stock ledger. To set opening stock, save this product, then record a purchase for it."
+ ],
+ "product_track_default": true,
+ "sale_customer_options": [
+  "Walk-in / no customer",
+  "Sample Customer Ltd"
+ ],
+ "sale_product_options": [
+  "Select a product or service…",
+  "Monthly bookkeeping"
+ ],
+ "sale_unit_price_prefilled": "150.00",
+ "sales_row": [
+  "Nov 29, 2026 Sample Customer Ltd — 150.00 150.00"
+ ],
+ "sales_page_headings": [
+  "Date",
+  "Customer",
+  "Project",
+  "Total",
+  "Balance due"
+ ],
+ "invoices_no_create_button": true,
+ "invoices_headers": [
+  "Invoice",
+  "Customer",
+  "Status",
+  "Total",
+  "Balance due",
+  "Due"
+ ],
+ "invoices_row": [
+  "INV-000001 Sample Customer Ltd Unpaid 150.00 150.00 Nov 29, 2026"
+ ],
+ "invoice_page_text": "← Invoices INV-000001Unpaid Download PDF Customer Sample Customer Ltd Total 150.00 Paid 0.00 Balance Due 150.00 Issue Date Nov 29, 2026 Due Date Nov 29, 2026 Lines Search lines 1 to 1 of 1. Page 1 of 1 Item Quantity Unit price Line total Monthly bookkeeping 1.00 150.00 150.00 Page Size: 25 1 to 1 of 1 Page of 1 Need help? Chat with us on WhatsApp",
+ "download_suggested_name": "INV-000001.pdf",
+ "download_is_pdf": true,
+ "pdf_bytes": 54799,
+ "pdf_text": "Demo Trading Company\n12 Sample Street\n555 0100 hello@sample.example\n\n\nInvoice INV-000001 unpaid\n\nIssue date: Nov. 29, 2026\nDue date: Nov. 29, 2026\nBilled to: Sample Customer Ltd\n\n\n Product                         Quantity   Unit Price   Line Total\n\n Monthly bookkeeping             1.00       150.00       150.00\n\n\n Total                  150.00\n\n Amount Paid            0.00\n\n Balance Due            150.00\n\f",
+ "pdf_pages": "1",
+ "audit": [
+  {
+   "action": "organization.created",
+   "actor": "owner@sample.example",
+   "object_type": "Organization",
+   "metadata": {}
+  },
+  {
+   "action": "settings.updated",
+   "actor": "owner@sample.example",
+   "object_type": "BusinessSettings",
+   "metadata": {
+    "changed_fields": [
+     "address",
+     "phone_number",
+     "contact_email",
+     "currency_code",
+     "logo"
+    ]
+   }
+  },
+  {
+   "action": "customer.created",
+   "actor": "owner@sample.example",
+   "object_type": "Customer",
+   "metadata": {
+    "name": "Sample Customer Ltd"
+   }
+  },
+  {
+   "action": "product.created",
+   "actor": "owner@sample.example",
+   "object_type": "Product",
+   "metadata": {
+    "sku": "SVC-0001",
+    "name": "Monthly bookkeeping"
+   }
+  },
+  {
+   "action": "sale.created",
+   "actor": "owner@sample.example",
+   "object_type": "Sale",
+   "metadata": {
+    "customer_id": 1,
+    "total_amount": "150.00"
+   }
+  },
+  {
+   "action": "invoice.created",
+   "actor": "owner@sample.example",
+   "object_type": "Invoice",
+   "metadata": {
+    "customer_id": 1,
+    "total_amount": "150.00"
+   }
+  }
+ ],
+ "receipts_count": 0,
+ "invoice_api": [
+  {
+   "invoice_number": "INV-000001",
+   "status": "unpaid",
+   "total": "150.00",
+   "balance_due": "150.00",
+   "issue_date": "2026-11-29",
+   "due_date": "2026-11-29"
+  }
+ ],
+ "bank_accounts": [
+  "Cash in hand"
+ ]
+}

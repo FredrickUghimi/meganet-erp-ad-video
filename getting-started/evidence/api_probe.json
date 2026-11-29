@@ -1,0 +1,759 @@
+{
+ "signup_short_password": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "password": [
+      "This password is too short. It must contain at least 10 characters."
+     ]
+    }
+   }
+  }
+ },
+ "signup_common_password": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "password": [
+      "This password is too common."
+     ]
+    }
+   }
+  }
+ },
+ "signup_numeric_password": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "password": [
+      "This password is too common.",
+      "This password is entirely numeric."
+     ]
+    }
+   }
+  }
+ },
+ "signup_password_like_email": {
+  "status": 201,
+  "body": "ok"
+ },
+ "signup_bad_email": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "email": [
+      "Enter a valid email address."
+     ]
+    }
+   }
+  }
+ },
+ "signup_no_org_name": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "organization_name": [
+      "This field is required."
+     ]
+    }
+   }
+  }
+ },
+ "signup_ok_response_keys": {
+  "top": [
+   "token",
+   "user",
+   "organization"
+  ],
+  "user": {
+   "id": "n",
+   "email": "owner@probe.example",
+   "first_name": "Sample",
+   "last_name": "Owner",
+   "role": "owner"
+  },
+  "organization": {
+   "id": 2,
+   "name": "Probe Trading",
+   "slug": "probe-trading-2",
+   "currency_code": "NGN",
+   "timezone": "Africa/Lagos"
+  }
+ },
+ "signup_duplicate_email": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "email": [
+      "A user with this email already exists."
+     ]
+    }
+   }
+  }
+ },
+ "signup_duplicate_email_upper": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "email": [
+      "A user with this email already exists."
+     ]
+    }
+   }
+  }
+ },
+ "signup_same_org_name_other_email": {
+  "status": 201,
+  "body": {
+   "token": "d89035886c660d063cdb9fc8786e3bc1871e150a",
+   "user": {
+    "id": 3,
+    "email": "owner2@probe.example",
+    "first_name": "Sample",
+    "last_name": "Owner",
+    "role": "owner"
+   },
+   "organization": {
+    "id": 3,
+    "name": "Probe Trading",
+    "slug": "probe-trading-3",
+    "currency_code": "NGN",
+    "timezone": "Africa/Lagos"
+   }
+  }
+ },
+ "signup_same_org_name_slug": "probe-trading-3",
+ "me": {
+  "id": 2,
+  "email": "owner@probe.example",
+  "first_name": "Sample",
+  "last_name": "Owner",
+  "role": "owner",
+  "must_change_password": false,
+  "organization": {
+   "id": 2,
+   "name": "Probe Trading",
+   "currency_code": "NGN",
+   "timezone": "Africa/Lagos"
+  }
+ },
+ "must_change_password_owner": false,
+ "business_settings_new": {
+  "business_name": "Probe Trading",
+  "address": "",
+  "phone_number": "",
+  "contact_email": "",
+  "currency_code": "NGN",
+  "currency_symbol": "\u20a6",
+  "financial_year_start_month": 1,
+  "timezone": "Africa/Lagos",
+  "time_owner_self_approval": false,
+  "updated_at": "2026-11-29T04:59:51.878861Z"
+ },
+ "logo_data_url_new": null,
+ "dashboard_new": {
+  "generated_at": "2026-11-29",
+  "today_sales": {
+   "date": "2026-11-29",
+   "total_amount": "0",
+   "count": 0
+  },
+  "sales_summary": {
+   "start_date": "2026-11-01",
+   "end_date": "2026-11-29",
+   "total_amount": "0",
+   "count": 0,
+   "average_sale": "0"
+  },
+  "recent_transactions": [],
+  "low_stock_alerts": [],
+  "receivables": {
+   "as_of": "2026-11-29",
+   "total_outstanding": "0",
+   "overdue_90_plus": "0",
+   "top_customers": []
+  },
+  "payables": {
+   "as_of": "2026-11-29",
+   "total_outstanding": "0",
+   "overdue_90_plus": "0",
+   "top_suppliers": []
+  },
+  "cash_position": {
+   "as_of": "2026-11-29",
+   "balance": "0.00",
+   "is_negative": false,
+   "has_negative_accounts": false,
+   "accounts": [
+    {
+     "id": 2,
+     "name": "Cash in hand",
+     "bank_name": "",
+     "is_active": true,
+     "is_primary": true,
+     "balance": "0.00",
+     "is_negative": false
+    }
+   ]
+  },
+  "profit_summary": {
+   "start_date": "2026-11-01",
+   "end_date": "2026-11-29",
+   "total_income": "0",
+   "total_expenses": "0",
+   "net_profit": "0"
+  },
+  "alerts": []
+ },
+ "new_customers": {
+  "status": 200,
+  "count": 0,
+  "items": []
+ },
+ "new_products": {
+  "status": 200,
+  "count": 0,
+  "items": []
+ },
+ "new_suppliers": {
+  "status": 200,
+  "count": 0,
+  "items": []
+ },
+ "new_sales": {
+  "status": 200,
+  "count": 0,
+  "items": []
+ },
+ "new_invoices": {
+  "status": 200,
+  "count": 0,
+  "items": []
+ },
+ "new_receipts": {
+  "status": 200,
+  "count": 0,
+  "items": []
+ },
+ "new_expenses": {
+  "status": 200,
+  "count": 0,
+  "items": []
+ },
+ "new_expense_categories": {
+  "status": 200,
+  "count": 0,
+  "items": []
+ },
+ "new_bank_accounts": {
+  "status": 200,
+  "count": 1,
+  "items": [
+   "Cash in hand"
+  ]
+ },
+ "new_accounts": {
+  "status": 200,
+  "count": 18,
+  "items": [
+   "Cash & Bank",
+   "Accounts Receivable",
+   "Inventory",
+   "Accounts Payable",
+   "Sales Revenue",
+   "Cost of Goods Sold",
+   "Opening Balances",
+   "Salaries & Wages",
+   "Employer Pension Contributions",
+   "Salaries Payable",
+   "PAYE Payable",
+   "Pension Payable",
+   "NHF Payable",
+   "Other Payroll Deductions",
+   "NSITF Contributions",
+   "ITF Contributions",
+   "NSITF Payable",
+   "ITF Payable"
+  ]
+ },
+ "new_employees": {
+  "status": 200,
+  "count": 0,
+  "items": []
+ },
+ "new_payroll_rules": {
+  "status": 404,
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\">\n  <title>Page not found at /api/v1/payroll/rules/</title>\n  <meta name=\"robots\" content=\"N"
+ },
+ "new_audit_logs": {
+  "status": 200,
+  "count": 1,
+  "items": [
+   "organization.created"
+  ]
+ },
+ "new_users": {
+  "status": 200,
+  "count": 1,
+  "items": [
+   "owner@probe.example"
+  ]
+ },
+ "new_accounts_detail": [
+  {
+   "name": "Cash & Bank",
+   "type": "asset",
+   "code": "9001"
+  },
+  {
+   "name": "Accounts Receivable",
+   "type": "asset",
+   "code": "9002"
+  },
+  {
+   "name": "Inventory",
+   "type": "asset",
+   "code": "9003"
+  },
+  {
+   "name": "Accounts Payable",
+   "type": "liability",
+   "code": "9004"
+  },
+  {
+   "name": "Sales Revenue",
+   "type": "income",
+   "code": "9005"
+  },
+  {
+   "name": "Cost of Goods Sold",
+   "type": "expense",
+   "code": "9006"
+  },
+  {
+   "name": "Opening Balances",
+   "type": "equity",
+   "code": "9007"
+  },
+  {
+   "name": "Salaries & Wages",
+   "type": "expense",
+   "code": "9008"
+  },
+  {
+   "name": "Employer Pension Contributions",
+   "type": "expense",
+   "code": "9009"
+  },
+  {
+   "name": "Salaries Payable",
+   "type": "liability",
+   "code": "9010"
+  },
+  {
+   "name": "PAYE Payable",
+   "type": "liability",
+   "code": "9011"
+  },
+  {
+   "name": "Pension Payable",
+   "type": "liability",
+   "code": "9012"
+  },
+  {
+   "name": "NHF Payable",
+   "type": "liability",
+   "code": "9013"
+  },
+  {
+   "name": "Other Payroll Deductions",
+   "type": "liability",
+   "code": "9014"
+  },
+  {
+   "name": "NSITF Contributions",
+   "type": "expense",
+   "code": "9015"
+  },
+  {
+   "name": "ITF Contributions",
+   "type": "expense",
+   "code": "9016"
+  },
+  {
+   "name": "NSITF Payable",
+   "type": "liability",
+   "code": "9017"
+  },
+  {
+   "name": "ITF Payable",
+   "type": "liability",
+   "code": "9018"
+  }
+ ],
+ "customer_response_keys": [
+  "id",
+  "name",
+  "phone_number",
+  "email",
+  "address",
+  "is_active",
+  "lead_status",
+  "next_follow_up_date",
+  "status_changed_at",
+  "owner",
+  "account_type",
+  "industry",
+  "website",
+  "segment",
+  "source",
+  "balance",
+  "created_at",
+  "updated_at"
+ ],
+ "product_without_sku": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "sku": [
+      "A product needs a SKU."
+     ]
+    }
+   }
+  }
+ },
+ "product_response": {
+  "item_type": "product",
+  "track_inventory": false,
+  "unit_price": "12.50",
+  "quantity_on_hand": "0.00"
+ },
+ "sale_tracked_item_no_stock": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": "Only 0.00 of 'Tracked item' in stock; cannot sell 1.00."
+    }
+   }
+  }
+ },
+ "walkin_credit_sale_refused": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "non_field_errors": [
+      "A sale that isn't paid in full needs a customer, to track what they still owe."
+     ]
+    }
+   }
+  }
+ },
+ "settings_change_currency_before_transactions": {
+  "status": 200,
+  "body": {
+   "business_name": "Probe Trading",
+   "address": "",
+   "phone_number": "",
+   "contact_email": "",
+   "currency_code": "USD",
+   "currency_symbol": "$",
+   "financial_year_start_month": 4,
+   "timezone": "Africa/Lagos",
+   "time_owner_self_approval": false,
+   "logo_data_url": null,
+   "updated_at": "2026-11-29T04:59:52.725218Z"
+  }
+ },
+ "settings_blank_business_name": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "business_name": [
+      "This field may not be blank."
+     ]
+    }
+   }
+  }
+ },
+ "settings_bad_timezone": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "timezone": [
+      "Choose a valid time zone, e.g. Africa/Lagos or Europe/London."
+     ]
+    }
+   }
+  }
+ },
+ "settings_bad_currency": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "currency_code": [
+      "Choose one of the supported currencies: NGN, USD, GBP, EUR, CNY, INR, AED, CAD, GHS, XOF, XAF, KES, ZAR, EGP."
+     ]
+    }
+   }
+  }
+ },
+ "sale_no_amount_received": {
+  "total_amount": "90.00",
+  "amount_received": "0.00",
+  "balance_due": "90.00"
+ },
+ "invoices_after_first_sale": [
+  {
+   "id": 1,
+   "invoice_number": "INV-000001",
+   "customer_name": "Sample Customer Ltd",
+   "payment_status": "unpaid",
+   "total_amount": "90.00",
+   "balance_due": "90.00",
+   "issue_date": "2026-11-27",
+   "due_date": "2026-11-27"
+  }
+ ],
+ "receipts_after_credit_sale": 0,
+ "invoice_pdf": {
+  "status": 200,
+  "content_type": "application/pdf",
+  "disposition": "inline; filename=\"INV-000001.pdf\"",
+  "bytes": 45115
+ },
+ "invoice_post_direct": {
+  "status": 201,
+  "body": {
+   "id": 2,
+   "invoice_number": "INV-000002",
+   "sale": 2,
+   "source_quotation": null,
+   "customer": 1,
+   "customer_name": "Sample Customer Ltd",
+   "project": null,
+   "project_name": null,
+   "issue_date": "2026-11-27",
+   "due_date": "2026-12-27",
+   "total_amount": "12.50",
+   "amount_paid": "0.00",
+   "balance_due": "12.50",
+   "payment_status": "unpaid",
+   "notes": "",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T04:59:53.057883Z",
+   "lines": [
+    {
+     "id": 3,
+     "product": 1,
+     "product_sku": "PAPER-001",
+     "product_name": "Printer paper (ream)",
+     "item_type": "product",
+     "quantity": "1.00",
+     "unit_price": "12.50",
+     "unit_cost": "0.00",
+     "line_total": "12.50"
+    }
+   ]
+  }
+ },
+ "settings_change_currency_after_transactions": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "currency_code": [
+      "This can't be changed once the business has recorded transactions."
+     ]
+    }
+   }
+  }
+ },
+ "settings_change_fy_after_transactions": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "financial_year_start_month": [
+      "This can't be changed once the business has recorded transactions."
+     ]
+    }
+   }
+  }
+ },
+ "settings_change_address_after_transactions": {
+  "status": 200,
+  "body": "ok"
+ },
+ "settings_change_timezone_after_transactions": {
+  "status": 200,
+  "body": "ok"
+ },
+ "business_name_change_applies_to_issued_pdf": {
+  "status": 200,
+  "body": "ok"
+ },
+ "sale_paid_without_bank_account": {
+  "status": 201,
+  "body": {
+   "id": 3,
+   "customer": 1,
+   "customer_name": "Sample Customer Ltd",
+   "sale_date": "2026-11-27",
+   "total_amount": "12.50",
+   "amount_received": "10.00",
+   "bank_account": 2,
+   "bank_account_name": "Cash in hand",
+   "project": null,
+   "project_name": null,
+   "balance_due": "2.50",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T04:59:53.138760Z",
+   "lines": [
+    {
+     "id": 4,
+     "product": 1,
+     "product_sku": "PAPER-001",
+     "product_name": "Printer paper (ream)",
+     "item_type": "product",
+     "quantity": "1.00",
+     "unit_price": "12.50",
+     "unit_cost": "0.00",
+     "line_total": "12.50"
+    }
+   ]
+  }
+ },
+ "quotations_endpoint_exists": 200,
+ "audit_after_all": [
+  {
+   "action": "organization.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "customer.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "product.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "product.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "product.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "settings.updated",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "settings.updated",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "sale.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "invoice.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "invoice.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "settings.updated",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "settings.updated",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "settings.updated",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "sale.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "invoice.created",
+   "actor": "owner@probe.example"
+  },
+  {
+   "action": "receipt.issued",
+   "actor": "owner@probe.example"
+  }
+ ],
+ "owner_first_login_owner_role": {
+  "status": 200,
+  "body": "ok"
+ },
+ "owner_login_wrong_role": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "non_field_errors": [
+      "Your credentials are correct, but that role isn't available for this account. Please select the correct role and try again."
+     ]
+    }
+   }
+  }
+ },
+ "second_org_sees": {
+  "customers": 0,
+  "invoices": 0,
+  "foreign_invoice_by_id": 404
+ }
+}
