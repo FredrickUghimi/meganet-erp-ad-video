@@ -1,0 +1,137 @@
+[
+ {
+  "planned": 5.0,
+  "sentences": [
+   {
+    "text": "Purchases and supplier payments, in Mega-Net ERP Cloud.",
+    "caption": "Buy. Stock up. Pay what you owe.",
+    "dur": 3.1900000000000004
+   }
+  ]
+ },
+ {
+  "planned": 6.0,
+  "sentences": [
+   {
+    "text": "You buy stock, and then forget what you owe your suppliers.",
+    "caption": "Stock bought, bill forgotten",
+    "dur": 3.2275
+   }
+  ]
+ },
+ {
+  "planned": 10.0,
+  "sentences": [
+   {
+    "text": "First, add your supplier. A name is enough. Phone and email are optional.",
+    "caption": "Add a supplier",
+    "dur": 6.039999999999999
+   },
+   {
+    "text": "Your list shows the balance you owe each one.",
+    "caption": "Balance owed per supplier",
+    "dur": 2.0400000000000005
+   }
+  ]
+ },
+ {
+  "planned": 12.0,
+  "sentences": [
+   {
+    "text": "Record the purchase. Choose the supplier, then add each product with its quantity and cost.",
+    "caption": "Supplier, products, quantity, cost",
+    "dur": 5.6525
+   },
+   {
+    "text": "Leave amount paid empty, to pay later.",
+    "caption": "Amount paid empty = pay later",
+    "dur": 2.29
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "Your stock goes up, and each product's average cost is updated.",
+    "caption": "Stock and average cost go up",
+    "dur": 3.4025
+   },
+   {
+    "text": "On the dashboard, Money You Owe goes up by the full amount.",
+    "caption": "Money You Owe goes up",
+    "dur": 3.115
+   },
+   {
+    "text": "Nothing is paid yet, so your cash stays the same.",
+    "caption": "Cash unchanged",
+    "dur": 2.6775
+   }
+  ]
+ },
+ {
+  "planned": 15.0,
+  "sentences": [
+   {
+    "text": "To pay, open Payments and choose payment to a supplier.",
+    "caption": "Payments: payment to a supplier",
+    "dur": 3.1025
+   },
+   {
+    "text": "Enter the amount, and the account you pay from.",
+    "caption": "Amount and paid-from account",
+    "dur": 2.4650000000000003
+   },
+   {
+    "text": "Money You Owe goes down, and so does your cash.",
+    "caption": "Owed and cash go down",
+    "dur": 2.5275000000000003
+   },
+   {
+    "text": "The payment counts against the supplier, not one particular purchase.",
+    "caption": "Against the supplier, not one purchase",
+    "dur": 3.6400000000000006
+   }
+  ]
+ },
+ {
+  "planned": 15.0,
+  "sentences": [
+   {
+    "text": "A recorded purchase cannot be edited or deleted.",
+    "caption": "No edit, no delete",
+    "dur": 2.7025
+   },
+   {
+    "text": "To send goods back, record a purchase return.",
+    "caption": "Purchase return",
+    "dur": 2.5525
+   },
+   {
+    "text": "Choose to reduce what you owe, or take a cash refund.",
+    "caption": "Reduce what you owe, or cash refund",
+    "dur": 2.9025000000000003
+   },
+   {
+    "text": "Stock goes down, and what you owe is reduced.",
+    "caption": "Stock down, owed down",
+    "dur": 2.64
+   }
+  ]
+ },
+ {
+  "planned": 7.0,
+  "sentences": [
+   {
+    "text": "Know what you bought, and what you owe.",
+    "caption": "Know what you bought and owe",
+    "dur": 1.9525
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]

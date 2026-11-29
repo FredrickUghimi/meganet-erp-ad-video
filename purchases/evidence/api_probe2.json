@@ -1,0 +1,167 @@
+{
+ "start": {
+  "owed": "100.00",
+  "cash": "10000.00"
+ },
+ "pay_zero": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "amount": [
+      "Ensure this value is greater than or equal to 0.01."
+     ]
+    }
+   }
+  }
+ },
+ "pay_negative": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "amount": [
+      "Ensure this value is greater than or equal to 0.01."
+     ]
+    }
+   }
+  }
+ },
+ "overpay_on_account_250_when_100_owed": {
+  "status": 201,
+  "body": {
+   "id": 1,
+   "direction": "to_supplier",
+   "customer": null,
+   "customer_name": null,
+   "supplier": 1,
+   "supplier_name": "Sample Supplier A Ltd",
+   "related_sale": null,
+   "related_purchase": null,
+   "amount": "250.00",
+   "payment_date": "2026-11-03",
+   "method": "Cash",
+   "bank_account": 1,
+   "bank_account_name": "Cash in hand",
+   "created_by_email": "owner@probe2.example",
+   "created_at": "2026-11-29T12:21:21.829155Z"
+  }
+ },
+ "after_overpay": {
+  "owed": "-150.00",
+  "cash": "9750.00",
+  "payables_report": "0",
+  "payables_rows": [],
+  "dashboard_payables": "0"
+ },
+ "linked_exact_remaining_after_overpay": {
+  "status": 201,
+  "body": {
+   "id": 2,
+   "direction": "to_supplier",
+   "customer": null,
+   "customer_name": null,
+   "supplier": 1,
+   "supplier_name": "Sample Supplier A Ltd",
+   "related_sale": null,
+   "related_purchase": 1,
+   "amount": "100.00",
+   "payment_date": "2026-11-03",
+   "method": "Cash",
+   "bank_account": 1,
+   "bank_account_name": "Cash in hand",
+   "created_by_email": "owner@probe2.example",
+   "created_at": "2026-11-29T12:21:21.925684Z"
+  }
+ },
+ "future_dated_payment_2030": {
+  "status": 201,
+  "body": {
+   "id": 3,
+   "direction": "to_supplier",
+   "customer": null,
+   "customer_name": null,
+   "supplier": 1,
+   "supplier_name": "Sample Supplier A Ltd",
+   "related_sale": null,
+   "related_purchase": null,
+   "amount": "5.00",
+   "payment_date": "2030-01-01",
+   "method": "Cash",
+   "bank_account": 1,
+   "bank_account_name": "Cash in hand",
+   "created_by_email": "owner@probe2.example",
+   "created_at": "2026-11-29T12:21:21.942994Z"
+  }
+ },
+ "after_future_payment": {
+  "owed": "-255.00",
+  "cash_today": "9645.00"
+ },
+ "pay_no_account_two_accounts_exist": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": [
+      "Choose which bank or cash account the money moved through."
+     ]
+    }
+   }
+  }
+ },
+ "buy_paid_now_no_account_two_accounts": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": [
+      "Choose which bank or cash account the money moved through."
+     ]
+    }
+   }
+  }
+ },
+ "statement_entry_keys": [
+  "credit",
+  "date",
+  "debit",
+  "description",
+  "id",
+  "journal_entry_id",
+  "reference",
+  "running_balance"
+ ],
+ "statement_rows": [
+  {
+   "date": "2026-11-02",
+   "description": "Purchase \u2014 amount owed to supplier",
+   "debit": "0.00",
+   "credit": "100.00",
+   "running_balance": "100.00"
+  },
+  {
+   "date": "2026-11-03",
+   "description": "Payment made to supplier",
+   "debit": "250.00",
+   "credit": "0.00",
+   "running_balance": "-150.00"
+  },
+  {
+   "date": "2026-11-03",
+   "description": "Payment made to supplier",
+   "debit": "100.00",
+   "credit": "0.00",
+   "running_balance": "-250.00"
+  }
+ ],
+ "statement_closing": "-250.00"
+}

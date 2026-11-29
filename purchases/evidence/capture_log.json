@@ -1,0 +1,228 @@
+{
+ "suppliers_before": [
+  "Sample Supplier B Ltd 555 0112 — 0.00",
+  "Sample Supplier C Ltd 555 0113 — 0.00"
+ ],
+ "supplier_form_fields": [
+  "Name",
+  "Phone",
+  "Email",
+  "Address"
+ ],
+ "suppliers_after": [
+  "Sample Supplier A Ltd 555 0111 supplier.a@demo.example 0.00",
+  "Sample Supplier B Ltd 555 0112 — 0.00",
+  "Sample Supplier C Ltd 555 0113 — 0.00"
+ ],
+ "report_before": [
+  "DW-L Demo Widget Large Widgets 20 30.00 600.00 —",
+  "DW-M Demo Widget Medium Widgets 30 20.00 600.00 —",
+  "DW-S Demo Widget Small Widgets 40 12.00 480.00 —",
+  "Total 90 1,680.00"
+ ],
+ "dashboard_before": [
+  "Today's Sales: 0.00: 0 sales",
+  "Sales Summary: 0.00: 0 sales · Nov 1, 2026 – Nov 29, 2026",
+  "Money Owed to You: 0.00",
+  "Money You Owe: 0.00",
+  "Cash & Bank: 3,320.00: 1 account",
+  "Profit Summary: 0.00: Income 0.00 · Expenses 0.00"
+ ],
+ "purchase_form_fields": [
+  "Date",
+  "Supplier",
+  "Amount paid (total for this purchase)"
+ ],
+ "purchase_total_shown": "1140.00",
+ "purchases_list": [
+  "Nov 29, 2026 Sample Supplier A Ltd — — 1,140.00 1,140.00",
+  "Nov 1, 2026 Sample Supplier B Ltd — — 1,680.00 —"
+ ],
+ "new_purchase_id": 2,
+ "products_after": [
+  "Demo Widget Large DW-L Widgets 60.00 20.00",
+  "Demo Widget Medium DW-M Widgets 40.00 50.00",
+  "Demo Widget Small DW-S Widgets 25.00 90.00"
+ ],
+ "report_after": [
+  "DW-L Demo Widget Large Widgets 20 30.00 600.00 —",
+  "DW-M Demo Widget Medium Widgets 50 20.80 1,040.00 —",
+  "DW-S Demo Widget Small Widgets 90 13.11 1,179.90 —",
+  "Total 160 2,819.90"
+ ],
+ "dashboard_after_purchase": [
+  "Today's Sales: 0.00: 0 sales",
+  "Sales Summary: 0.00: 0 sales · Nov 1, 2026 – Nov 29, 2026",
+  "Money Owed to You: 0.00",
+  "Money You Owe: 1,140.00",
+  "Cash & Bank: 3,320.00: 1 account",
+  "Profit Summary: 0.00: Income 0.00 · Expenses 0.00"
+ ],
+ "suppliers_owing": [
+  "Sample Supplier A Ltd 555 0111 supplier.a@demo.example 1,140.00",
+  "Sample Supplier B Ltd 555 0112 — 0.00",
+  "Sample Supplier C Ltd 555 0113 — 0.00"
+ ],
+ "payment_form_fields": [
+  "Direction",
+  "Supplier",
+  "Amount",
+  "Date",
+  "Method (optional)",
+  "Paid from"
+ ],
+ "payment_direction_options": [
+  "Payment from a customer",
+  "Payment to a supplier"
+ ],
+ "payment_has_purchase_picker": [
+  "payment-direction",
+  "payment-supplier",
+  "payment-amount",
+  "payment-date",
+  "payment-method",
+  "payment-bank-account"
+ ],
+ "payments_list": [
+  "Nov 29, 2026 To Sample Supplier A Ltd Bank Transfer Cash in hand 500.00"
+ ],
+ "dashboard_after_payment": [
+  "Today's Sales: 0.00: 0 sales",
+  "Sales Summary: 0.00: 0 sales · Nov 1, 2026 – Nov 29, 2026",
+  "Money Owed to You: 0.00",
+  "Money You Owe: 640.00",
+  "Cash & Bank: 2,820.00: 1 account",
+  "Profit Summary: 0.00: Income 0.00 · Expenses 0.00"
+ ],
+ "payables": [
+  "Sample Supplier A Ltd 640.00 640.00 0.00 0.00 0.00",
+  "Total 640.00 640.00 0.00 0.00 0.00"
+ ],
+ "purchases_list_after_payment": [
+  "Nov 29, 2026 Sample Supplier A Ltd — — 1,140.00 1,140.00",
+  "Nov 1, 2026 Sample Supplier B Ltd — — 1,680.00 —"
+ ],
+ "return_form_labels": [
+  "Purchase ID",
+  "Return date",
+  "Refund method",
+  "Reason (optional)"
+ ],
+ "return_refund_options": [
+  "Credit note",
+  "Cash refund"
+ ],
+ "returns_list": [
+  "PRET-000001 Nov 29, 2026 Sample Supplier A Ltd #2 credit note 110.00"
+ ],
+ "products_after_return": [
+  "Demo Widget Large DW-L Widgets 60.00 20.00",
+  "Demo Widget Medium DW-M Widgets 40.00 45.00",
+  "Demo Widget Small DW-S Widgets 25.00 90.00"
+ ],
+ "report_after_return": [
+  "DW-L Demo Widget Large Widgets 20 30.00 600.00 —",
+  "DW-M Demo Widget Medium Widgets 45 20.80 936.00 —",
+  "DW-S Demo Widget Small Widgets 90 13.11 1,179.90 —",
+  "Total 155 2,715.90"
+ ],
+ "dashboard_after_return": [
+  "Today's Sales: 0.00: 0 sales",
+  "Sales Summary: 0.00: 0 sales · Nov 1, 2026 – Nov 29, 2026",
+  "Money Owed to You: 0.00",
+  "Money You Owe: 530.00",
+  "Cash & Bank: 2,820.00: 1 account",
+  "Profit Summary: 0.00: Income 0.00 · Expenses 0.00"
+ ],
+ "supplier_page": "← Suppliers | Sample Supplier A Ltd | Balance Owed | 530.00 | Contact | 555 0111 | supplier.a@demo.example | — | Recent Purchases | Statement | Search recent purchases | 1 to 1 of 1. Page 1 of 1 | Date | Total | Balance due | Nov 29, 2026 | 1,140.00 | 1,140.00 | Page Size: | 25 | 1 to 1 of 1 | Page  |  of 1 | Showing this supplier's most recent purchases. View all purchases | Frontend 1.35.0 (dev) · Backend 1.6.0 (unknown) | Need help? Chat with us on WhatsApp",
+ "statement": "← Supplier | Sample Supplier A Ltd — Statement | Period | Today | This week | This month | Last month | This quarter | This financial year | Last financial year | Custom range | Jan 1, 2026 – Nov 29, 2026 | Search statement | 1 to 3 of 3. Page 1 of 1 | Date | Reference | Description | Debit | Credit | Running balance | Opening balance | 0.00 | Nov 29, 2026 | PURCHASE-2 | Purchase — amount owed to supplier | — | 1,140.00 | 1,140.00 | Nov 29, 2026 | PAYMENT-1 | Payment made to supplier | 500.00 | — | 640.00 | Nov 29, 2026 | PRET-1 | Purchase return — amount owed to supplier reduced | 110.00 | — | 530.00 | Closing balance | 530.00 | Page Size: | 25 | 1 to 3 of 3 | Page  |  of 1 | Need help? Chat with us on WhatsApp",
+ "buyer_sidebar": [
+  "Dashboard",
+  "Announcements",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "My Timesheet",
+  "My Allocations",
+  "Holidays & Capacity",
+  "Receipts",
+  "Purchases",
+  "Purchase Returns",
+  "Suppliers",
+  "Leave",
+  "My Payslips",
+  "Reports",
+  "AI Assistant",
+  "Help Tickets"
+ ],
+ "sales_staff_sidebar": [
+  "Dashboard",
+  "Customers",
+  "Messages",
+  "Announcements",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "My Timesheet",
+  "My Allocations",
+  "Holidays & Capacity",
+  "Sales",
+  "Quotations",
+  "Invoices",
+  "Receipts",
+  "Sales Returns",
+  "My Day",
+  "Leads",
+  "Pipeline",
+  "Opportunities",
+  "Forecast",
+  "Reports",
+  "Payments",
+  "Leave",
+  "My Payslips",
+  "Reports",
+  "AI Assistant",
+  "Help Tickets"
+ ],
+ "audit": [
+  "organization.created by owner@demo.example",
+  "settings.updated by owner@demo.example",
+  "user.added by owner@demo.example",
+  "user.added by owner@demo.example",
+  "login by sample.buyer@demo.example",
+  "login by sample.sales@demo.example",
+  "bank_account.opening_balance_set by owner@demo.example",
+  "supplier.created by owner@demo.example",
+  "supplier.created by owner@demo.example",
+  "product.created by owner@demo.example",
+  "product.created by owner@demo.example",
+  "product.created by owner@demo.example",
+  "purchase.created by owner@demo.example",
+  "supplier.created by owner@demo.example",
+  "purchase.created by owner@demo.example",
+  "payment.created by owner@demo.example",
+  "purchase_return.created by owner@demo.example"
+ ],
+ "movements": [
+  "Demo Widget Medium purchase_return -5.00 PRET-1",
+  "Demo Widget Medium purchase 20.00 PURCHASE-2",
+  "Demo Widget Small purchase 50.00 PURCHASE-2",
+  "Demo Widget Large purchase 20.00 PURCHASE-1",
+  "Demo Widget Medium purchase 30.00 PURCHASE-1",
+  "Demo Widget Small purchase 40.00 PURCHASE-1"
+ ],
+ "final_balances": {
+  "suppliers": [
+   "Sample Supplier A Ltd: 530.00",
+   "Sample Supplier B Ltd: 0.00",
+   "Sample Supplier C Ltd: 0"
+  ],
+  "cash": [
+   "Cash in hand: 2820.00"
+  ]
+ }
+}

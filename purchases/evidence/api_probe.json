@@ -1,0 +1,1278 @@
+{
+ "role_flags_default": {
+  "purchasing_staff": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": true,
+   "can_manage_inventory": false,
+   "can_record_sales": false,
+   "can_manage_purchases": true,
+   "can_record_payments": false,
+   "can_manage_purchase_returns": true,
+   "can_view_documents": false
+  },
+  "inventory_manager": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_inventory": true,
+   "can_record_sales": false,
+   "can_manage_purchases": false,
+   "can_record_payments": false,
+   "can_manage_purchase_returns": false,
+   "can_view_documents": false
+  },
+  "hr_manager": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_inventory": false,
+   "can_record_sales": false,
+   "can_manage_purchases": false,
+   "can_record_payments": false,
+   "can_manage_purchase_returns": false,
+   "can_view_documents": false
+  },
+  "staff": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_inventory": false,
+   "can_record_sales": true,
+   "can_manage_purchases": false,
+   "can_record_payments": true,
+   "can_manage_purchase_returns": false,
+   "can_view_documents": false
+  },
+  "accountant": {
+   "can_view_accounting": true,
+   "can_manage_suppliers": false,
+   "can_manage_inventory": false,
+   "can_record_sales": false,
+   "can_manage_purchases": false,
+   "can_record_payments": false,
+   "can_manage_purchase_returns": false,
+   "can_view_documents": true
+  },
+  "owner": {
+   "can_view_accounting": true,
+   "can_manage_suppliers": true,
+   "can_manage_inventory": true,
+   "can_record_sales": true,
+   "can_manage_purchases": true,
+   "can_record_payments": true,
+   "can_manage_purchase_returns": true,
+   "can_view_documents": false
+  },
+  "admin": {
+   "can_view_accounting": true,
+   "can_manage_suppliers": true,
+   "can_manage_inventory": true,
+   "can_record_sales": true,
+   "can_manage_purchases": true,
+   "can_record_payments": true,
+   "can_manage_purchase_returns": true,
+   "can_view_documents": false
+  },
+  "sales_manager": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_inventory": false,
+   "can_record_sales": true,
+   "can_manage_purchases": false,
+   "can_record_payments": true,
+   "can_manage_purchase_returns": false,
+   "can_view_documents": false
+  },
+  "sales_staff": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_inventory": false,
+   "can_record_sales": true,
+   "can_manage_purchases": false,
+   "can_record_payments": true,
+   "can_manage_purchase_returns": false,
+   "can_view_documents": false
+  }
+ },
+ "role_names": [
+  "purchasing_staff",
+  "inventory_manager",
+  "hr_manager",
+  "staff",
+  "accountant",
+  "owner",
+  "admin",
+  "sales_manager",
+  "sales_staff"
+ ],
+ "before": {
+  "stock": {
+   "qty": "0.00",
+   "avg_cost": "0.00"
+  },
+  "owed": "0",
+  "cash": "1000.00",
+  "dashboard": {
+   "money_you_owe": "0",
+   "cash": {
+    "as_of": "2026-11-29",
+    "balance": "1000.00",
+    "is_negative": false,
+    "has_negative_accounts": false,
+    "accounts": [
+     {
+      "id": 1,
+      "name": "Cash in hand",
+      "bank_name": "",
+      "is_active": true,
+      "is_primary": true,
+      "balance": "1000.00",
+      "is_negative": false
+     },
+     {
+      "id": 2,
+      "name": "Empty Account",
+      "bank_name": "Sample Bank",
+      "is_active": true,
+      "is_primary": false,
+      "balance": "0.00",
+      "is_negative": false
+     }
+    ]
+   }
+  }
+ },
+ "purchase_1_paid_later": {
+  "response": {
+   "id": 1,
+   "supplier": 1,
+   "supplier_name": "Sample Supplier A Ltd",
+   "purchase_date": "2026-11-02",
+   "total_amount": "100.00",
+   "amount_paid": "0.00",
+   "bank_account": null,
+   "bank_account_name": null,
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "balance_due": "100.00",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T12:20:32.214145Z",
+   "lines": [
+    {
+     "id": 1,
+     "product": 1,
+     "product_sku": "P-1",
+     "product_name": "Probe Widget",
+     "item_type": "product",
+     "quantity": "10.00",
+     "unit_cost": "10.00",
+     "line_total": "100.00"
+    }
+   ]
+  },
+  "stock": {
+   "qty": "10.00",
+   "avg_cost": "10.00"
+  },
+  "owed": "100.00",
+  "cash": "1000.00",
+  "dashboard": {
+   "money_you_owe": "100.00",
+   "cash": {
+    "as_of": "2026-11-29",
+    "balance": "1000.00",
+    "is_negative": false,
+    "has_negative_accounts": false,
+    "accounts": [
+     {
+      "id": 1,
+      "name": "Cash in hand",
+      "bank_name": "",
+      "is_active": true,
+      "is_primary": true,
+      "balance": "1000.00",
+      "is_negative": false
+     },
+     {
+      "id": 2,
+      "name": "Empty Account",
+      "bank_name": "Sample Bank",
+      "is_active": true,
+      "is_primary": false,
+      "balance": "0.00",
+      "is_negative": false
+     }
+    ]
+   }
+  }
+ },
+ "purchase_2_part_paid_now": {
+  "total": "200.00",
+  "amount_paid": "50.00",
+  "balance_due": "150.00",
+  "stock": {
+   "qty": "20.00",
+   "avg_cost": "15.00"
+  },
+  "owed": "250.00",
+  "cash": "950.00"
+ },
+ "purchase_fields": [
+  "amount_paid",
+  "balance_due",
+  "bank_account",
+  "bank_account_name",
+  "created_at",
+  "created_by_email",
+  "id",
+  "lines",
+  "project",
+  "project_name",
+  "project_note",
+  "project_status",
+  "purchase_date",
+  "supplier",
+  "supplier_name",
+  "total_amount"
+ ],
+ "payment_on_account_100": {
+  "fields": [
+   "amount",
+   "bank_account",
+   "bank_account_name",
+   "created_at",
+   "created_by_email",
+   "customer",
+   "customer_name",
+   "direction",
+   "id",
+   "method",
+   "payment_date",
+   "related_purchase",
+   "related_sale",
+   "supplier",
+   "supplier_name"
+  ],
+  "owed": "150.00",
+  "cash": "850.00",
+  "dashboard": {
+   "money_you_owe": "150.00",
+   "cash": {
+    "as_of": "2026-11-29",
+    "balance": "850.00",
+    "is_negative": false,
+    "has_negative_accounts": false,
+    "accounts": [
+     {
+      "id": 1,
+      "name": "Cash in hand",
+      "bank_name": "",
+      "is_active": true,
+      "is_primary": true,
+      "balance": "850.00",
+      "is_negative": false
+     },
+     {
+      "id": 2,
+      "name": "Empty Account",
+      "bank_name": "Sample Bank",
+      "is_active": true,
+      "is_primary": false,
+      "balance": "0.00",
+      "is_negative": false
+     }
+    ]
+   }
+  },
+  "purchase_1_balance_due_after": "100.00"
+ },
+ "payment_linked_to_purchase_100": {
+  "related_purchase": 1,
+  "owed": "50.00",
+  "purchase_1_balance_due_after": "100.00"
+ },
+ "linked_overpay": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "related_purchase": "This payment of 5000.00 is more than the 0.00 still owed on this bill."
+    }
+   }
+  }
+ },
+ "linked_wrong_supplier": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "related_purchase": [
+      "This purchase does not belong to the given supplier."
+     ]
+    }
+   }
+  }
+ },
+ "owed_before_overpay": "50.00",
+ "overpay_on_account_2000": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": "Not enough money in Cash in hand: it holds 750.00 and this needs 2000.00, so it is short by 1250.00."
+    }
+   }
+  }
+ },
+ "after_overpay_on_account": {
+  "owed": "50.00",
+  "cash": "750.00",
+  "payables_report": "50.00",
+  "dashboard": {
+   "money_you_owe": "50.00",
+   "cash": {
+    "as_of": "2026-11-29",
+    "balance": "750.00",
+    "is_negative": false,
+    "has_negative_accounts": false,
+    "accounts": [
+     {
+      "id": 1,
+      "name": "Cash in hand",
+      "bank_name": "",
+      "is_active": true,
+      "is_primary": true,
+      "balance": "750.00",
+      "is_negative": false
+     },
+     {
+      "id": 2,
+      "name": "Empty Account",
+      "bank_name": "Sample Bank",
+      "is_active": true,
+      "is_primary": false,
+      "balance": "0.00",
+      "is_negative": false
+     }
+    ]
+   }
+  }
+ },
+ "pay_from_empty_account": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": "Not enough money in Empty Account: it holds 0.00 and this needs 10.00, so it is short by 10.00."
+    }
+   }
+  }
+ },
+ "pay_exceeding_cash": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": "Not enough money in Cash in hand: it holds 750.00 and this needs 99999.00, so it is short by 99249.00."
+    }
+   }
+  }
+ },
+ "buy_paid_now_from_empty_account": {
+  "status": 201,
+  "body": {
+   "id": 3,
+   "supplier": 1,
+   "supplier_name": "Sample Supplier A Ltd",
+   "purchase_date": "2026-11-02",
+   "total_amount": "10.00",
+   "amount_paid": "10.00",
+   "bank_account": 2,
+   "bank_account_name": "Empty Account",
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "balance_due": "0.00",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T12:20:32.643066Z",
+   "lines": [
+    {
+     "id": 3,
+     "product": 1,
+     "product_sku": "P-1",
+     "product_name": "Probe Widget",
+     "item_type": "product",
+     "quantity": "1.00",
+     "unit_cost": "10.00",
+     "line_total": "10.00"
+    }
+   ]
+  }
+ },
+ "after_buy_from_empty_account": {
+  "cash_empty_account": "-10.00",
+  "stock": {
+   "qty": "21.00",
+   "avg_cost": "14.76"
+  }
+ },
+ "zero_quantity": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "quantity": [
+        "Ensure this value is greater than or equal to 0.01."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "negative_quantity": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "quantity": [
+        "Ensure this value is greater than or equal to 0.01."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "negative_cost": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "unit_cost": [
+        "Ensure this value is greater than or equal to 0."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "zero_cost_zero_total": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "non_field_errors": [
+      "A purchase must have a total greater than zero."
+     ]
+    }
+   }
+  }
+ },
+ "zero_cost_in_a_mixed_purchase": null,
+ "paid_more_than_total": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "amount_paid": [
+      "Amount paid cannot exceed the purchase total."
+     ]
+    }
+   }
+  }
+ },
+ "negative_paid": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "amount_paid": [
+      "Ensure this value is greater than or equal to 0."
+     ]
+    }
+   }
+  }
+ },
+ "future_date_2030": {
+  "status": 201,
+  "body": {
+   "id": 4,
+   "supplier": 1,
+   "supplier_name": "Sample Supplier A Ltd",
+   "purchase_date": "2030-01-01",
+   "total_amount": "10.00",
+   "amount_paid": "0.00",
+   "bank_account": null,
+   "bank_account_name": null,
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "balance_due": "10.00",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T12:20:32.730890Z",
+   "lines": [
+    {
+     "id": 4,
+     "product": 1,
+     "product_sku": "P-1",
+     "product_name": "Probe Widget",
+     "item_type": "product",
+     "quantity": "1.00",
+     "unit_cost": "10.00",
+     "line_total": "10.00"
+    }
+   ]
+  }
+ },
+ "after_future_dated": {
+  "owed": "60.00",
+  "payables_today": "50.00",
+  "stock": {
+   "qty": "22.00",
+   "avg_cost": "14.54"
+  }
+ },
+ "back_dated_2020": {
+  "status": 201,
+  "body": {
+   "id": 5,
+   "supplier": 1,
+   "supplier_name": "Sample Supplier A Ltd",
+   "purchase_date": "2020-01-01",
+   "total_amount": "10.00",
+   "amount_paid": "0.00",
+   "bank_account": null,
+   "bank_account_name": null,
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "balance_due": "10.00",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T12:20:32.782849Z",
+   "lines": [
+    {
+     "id": 5,
+     "product": 1,
+     "product_sku": "P-1",
+     "product_name": "Probe Widget",
+     "item_type": "product",
+     "quantity": "1.00",
+     "unit_cost": "10.00",
+     "line_total": "10.00"
+    }
+   ]
+  }
+ },
+ "after_back_dated": {
+  "stock": {
+   "qty": "23.00",
+   "avg_cost": "14.34"
+  }
+ },
+ "empty_lines": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      "A purchase needs at least one line."
+     ]
+    }
+   }
+  }
+ },
+ "buy_a_service": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "product": [
+        "This is a service \u2014 it has no stock to purchase. Record what you paid for it as an Expense instead."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "buy_inactive_product": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "product": [
+        "This product is inactive."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "inactive_supplier_listed_by_active_filter": [
+  "Sample Supplier A Ltd",
+  "Sample Supplier B Ltd"
+ ],
+ "buy_from_inactive_supplier": {
+  "status": 201,
+  "body": {
+   "id": 6,
+   "supplier": 3,
+   "supplier_name": "Sample Supplier Off Ltd",
+   "purchase_date": "2026-11-02",
+   "total_amount": "10.00",
+   "amount_paid": "0.00",
+   "bank_account": null,
+   "bank_account_name": null,
+   "project": null,
+   "project_name": null,
+   "project_status": null,
+   "project_note": null,
+   "balance_due": "10.00",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T12:20:32.897090Z",
+   "lines": [
+    {
+     "id": 6,
+     "product": 1,
+     "product_sku": "P-1",
+     "product_name": "Probe Widget",
+     "item_type": "product",
+     "quantity": "1.00",
+     "unit_cost": "10.00",
+     "line_total": "10.00"
+    }
+   ]
+  }
+ },
+ "pay_inactive_supplier": {
+  "status": 201,
+  "body": {
+   "id": 3,
+   "direction": "to_supplier",
+   "customer": null,
+   "customer_name": null,
+   "supplier": 3,
+   "supplier_name": "Sample Supplier Off Ltd",
+   "related_sale": null,
+   "related_purchase": null,
+   "amount": "1.00",
+   "payment_date": "2026-11-03",
+   "method": "Bank Transfer",
+   "bank_account": 1,
+   "bank_account_name": "Cash in hand",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T12:20:32.925104Z"
+  }
+ },
+ "inactive_supplier_owed_after_probe": "9.00",
+ "purchase_edit": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PATCH\" not allowed.",
+    "details": "Method \"PATCH\" not allowed."
+   }
+  }
+ },
+ "purchase_replace": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PUT\" not allowed.",
+    "details": "Method \"PUT\" not allowed."
+   }
+  }
+ },
+ "purchase_delete": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"DELETE\" not allowed.",
+    "details": "Method \"DELETE\" not allowed."
+   }
+  }
+ },
+ "payment_edit": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"PATCH\" not allowed.",
+    "details": "Method \"PATCH\" not allowed."
+   }
+  }
+ },
+ "payment_delete": {
+  "status": 405,
+  "body": {
+   "error": {
+    "status_code": 405,
+    "message": "Method \"DELETE\" not allowed.",
+    "details": "Method \"DELETE\" not allowed."
+   }
+  }
+ },
+ "supplier_delete_with_history": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": [
+     "This supplier has purchases or payments recorded and cannot be deleted. Deactivate it instead."
+    ]
+   }
+  }
+ },
+ "supplier_delete_unused": {
+  "status": 204,
+  "body": null
+ },
+ "return_setup": {
+  "stock": {
+   "qty": "24.00",
+   "avg_cost": "14.16"
+  },
+  "owed": "70.00",
+  "cash": "749.00",
+  "avg_cost": "14.16"
+ },
+ "return_more_than_bought": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      "Cannot return 11.00 of 'Probe Widget' \u2014 only 10.00 of that line remains returnable."
+     ]
+    }
+   }
+  }
+ },
+ "return_zero": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "quantity": [
+        "Ensure this value is greater than or equal to 0.01."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "return_negative": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      {
+       "quantity": [
+        "Ensure this value is greater than or equal to 0.01."
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "return_4_credit_note": {
+  "status": 201,
+  "body": {
+   "id": 1,
+   "return_number": "PRET-000001",
+   "purchase": 1,
+   "supplier_name": "Sample Supplier A Ltd",
+   "return_date": "2026-11-04",
+   "refund_method": "credit_note",
+   "bank_account": null,
+   "bank_account_name": null,
+   "reason": "Damaged",
+   "total_amount": "40.00",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T12:20:33.089676Z",
+   "lines": [
+    {
+     "id": 1,
+     "purchase_line": 1,
+     "product_sku": "P-1",
+     "product_name": "Probe Widget",
+     "quantity": "4.00",
+     "unit_cost": "10.00",
+     "line_total": "40.00"
+    }
+   ]
+  }
+ },
+ "after_return_credit_note": {
+  "stock": {
+   "qty": "20.00",
+   "avg_cost": "14.16"
+  },
+  "owed": "30.00",
+  "cash": "749.00",
+  "avg_cost_unchanged": "14.16"
+ },
+ "return_the_rest_plus_one": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      "Cannot return 7.00 of 'Probe Widget' \u2014 only 6.00 of that line remains returnable."
+     ]
+    }
+   }
+  }
+ },
+ "return_wrong_line": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": [
+      "Purchase line 2 does not belong to this purchase."
+     ]
+    }
+   }
+  }
+ },
+ "return_2_cash_refund": {
+  "status": 201,
+  "body": {
+   "id": 2,
+   "return_number": "PRET-000002",
+   "purchase": 2,
+   "supplier_name": "Sample Supplier A Ltd",
+   "return_date": "2026-11-04",
+   "refund_method": "cash_refund",
+   "bank_account": 1,
+   "bank_account_name": "Cash in hand",
+   "reason": "Damaged",
+   "total_amount": "40.00",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T12:20:33.156057Z",
+   "lines": [
+    {
+     "id": 2,
+     "purchase_line": 2,
+     "product_sku": "P-1",
+     "product_name": "Probe Widget",
+     "quantity": "2.00",
+     "unit_cost": "20.00",
+     "line_total": "40.00"
+    }
+   ]
+  }
+ },
+ "after_return_cash_refund": {
+  "stock": {
+   "qty": "18.00",
+   "avg_cost": "14.16"
+  },
+  "owed": "30.00",
+  "cash": "789.00"
+ },
+ "return_cash_refund_without_account": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "bank_account": [
+      "Choose which bank or cash account the money moved through."
+     ]
+    }
+   }
+  }
+ },
+ "credit_note_larger_than_owed": null,
+ "sell_all_stock": {
+  "status": 201,
+  "body": {
+   "id": 1,
+   "customer": 1,
+   "customer_name": "Sample Customer A Ltd",
+   "sale_date": "2026-11-05",
+   "total_amount": "450.00",
+   "amount_received": "0.00",
+   "bank_account": null,
+   "bank_account_name": null,
+   "project": null,
+   "project_name": null,
+   "balance_due": "450.00",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T12:20:33.241237Z",
+   "lines": [
+    {
+     "id": 1,
+     "product": 1,
+     "product_sku": "P-1",
+     "product_name": "Probe Widget",
+     "item_type": "product",
+     "quantity": "18.00",
+     "unit_price": "25.00",
+     "unit_cost": "14.16",
+     "line_total": "450.00"
+    }
+   ]
+  }
+ },
+ "return_after_stock_sold": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "lines": "Only 0.00 of 'Probe Widget' in stock; cannot return to the supplier 1.00."
+    }
+   }
+  }
+ },
+ "after_sell_all": {
+  "qty": "0.00",
+  "avg_cost": "14.16"
+ },
+ "avg_walk": {
+  "10@10": [
+   "10.00",
+   "10.00"
+  ],
+  "+10@20": [
+   "20.00",
+   "15.00"
+  ],
+  "return 5 of the @20 lot": [
+   "15.00",
+   "15.00",
+   201
+  ],
+  "+10@30": [
+   "25.00",
+   "21.00"
+  ]
+ },
+ "role_access": {
+  "sales_staff": {
+   "list_suppliers": 200,
+   "create_supplier": 403,
+   "list_purchases": 403,
+   "create_purchase": 403,
+   "list_payments_to_supplier": 403,
+   "create_supplier_payment": 201,
+   "list_purchase_returns": 403,
+   "payables_report": 403,
+   "supplier_statement": 403,
+   "dashboard_payables_shown": false
+  },
+  "inventory_manager": {
+   "list_suppliers": 200,
+   "create_supplier": 403,
+   "list_purchases": 403,
+   "create_purchase": 403,
+   "list_payments_to_supplier": 403,
+   "create_supplier_payment": 403,
+   "list_purchase_returns": 403,
+   "payables_report": 403,
+   "supplier_statement": 403,
+   "dashboard_payables_shown": false
+  },
+  "purchasing_staff": {
+   "list_suppliers": 200,
+   "create_supplier": 201,
+   "list_purchases": 200,
+   "create_purchase": 201,
+   "list_payments_to_supplier": 200,
+   "create_supplier_payment": 403,
+   "list_purchase_returns": 200,
+   "payables_report": 403,
+   "supplier_statement": 403,
+   "dashboard_payables_shown": false
+  },
+  "staff": {
+   "list_suppliers": 200,
+   "create_supplier": 403,
+   "list_purchases": 403,
+   "create_purchase": 403,
+   "list_payments_to_supplier": 403,
+   "create_supplier_payment": 201,
+   "list_purchase_returns": 403,
+   "payables_report": 403,
+   "supplier_statement": 403,
+   "dashboard_payables_shown": false
+  }
+ },
+ "supplier_statement": {
+  "status": 200,
+  "keys": [
+   "closing_balance",
+   "end_date",
+   "entries",
+   "opening_balance",
+   "start_date",
+   "supplier"
+  ],
+  "closing_balance": "528.00",
+  "entries": [
+   {
+    "date": "2026-11-02",
+    "description": "Purchase \u2014 amount owed to supplier",
+    "debit": "0.00",
+    "credit": "100.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-02",
+    "description": "Purchase \u2014 amount owed to supplier",
+    "debit": "0.00",
+    "credit": "150.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-02",
+    "description": "Purchase \u2014 amount owed to supplier",
+    "debit": "0.00",
+    "credit": "100.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-02",
+    "description": "Purchase \u2014 amount owed to supplier",
+    "debit": "0.00",
+    "credit": "200.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-02",
+    "description": "Purchase \u2014 amount owed to supplier",
+    "debit": "0.00",
+    "credit": "300.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-02",
+    "description": "Purchase \u2014 amount owed to supplier",
+    "debit": "0.00",
+    "credit": "10.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-03",
+    "description": "Payment made to supplier",
+    "debit": "100.00",
+    "credit": "0.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-03",
+    "description": "Payment made to supplier",
+    "debit": "100.00",
+    "credit": "0.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-03",
+    "description": "Payment made to supplier",
+    "debit": "1.00",
+    "credit": "0.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-03",
+    "description": "Payment made to supplier",
+    "debit": "1.00",
+    "credit": "0.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-04",
+    "description": "Purchase return \u2014 amount owed to supplier reduced",
+    "debit": "40.00",
+    "credit": "0.00",
+    "balance": null
+   },
+   {
+    "date": "2026-11-04",
+    "description": "Purchase return \u2014 amount owed to supplier reduced",
+    "debit": "100.00",
+    "credit": "0.00",
+    "balance": null
+   }
+  ]
+ },
+ "supplier_balance_equals_statement": [
+  "538.00",
+  "528.00"
+ ],
+ "audit_actions": [
+  "customer.created",
+  "invoice.created",
+  "payment.created",
+  "product.created",
+  "product.updated",
+  "purchase.created",
+  "purchase_return.created",
+  "sale.created",
+  "supplier.created",
+  "supplier.deleted",
+  "supplier.updated"
+ ],
+ "audit_purchase_payment_rows": [
+  {
+   "action": "payment.created",
+   "meta": {
+    "amount": "1.00",
+    "direction": "to_supplier"
+   }
+  },
+  {
+   "action": "purchase.created",
+   "meta": {
+    "supplier_id": 1,
+    "total_amount": "10.00"
+   }
+  },
+  {
+   "action": "supplier.created",
+   "meta": {
+    "name": "By purchasing_staff"
+   }
+  },
+  {
+   "action": "payment.created",
+   "meta": {
+    "amount": "1.00",
+    "direction": "to_supplier"
+   }
+  },
+  {
+   "action": "purchase.created",
+   "meta": {
+    "supplier_id": 1,
+    "total_amount": "300.00"
+   }
+  },
+  {
+   "action": "purchase_return.created",
+   "meta": {
+    "purchase_id": 8,
+    "total_amount": "100.00"
+   }
+  },
+  {
+   "action": "purchase.created",
+   "meta": {
+    "supplier_id": 1,
+    "total_amount": "200.00"
+   }
+  },
+  {
+   "action": "purchase.created",
+   "meta": {
+    "supplier_id": 1,
+    "total_amount": "100.00"
+   }
+  },
+  {
+   "action": "purchase_return.created",
+   "meta": {
+    "purchase_id": 2,
+    "total_amount": "40.00"
+   }
+  },
+  {
+   "action": "purchase_return.created",
+   "meta": {
+    "purchase_id": 1,
+    "total_amount": "40.00"
+   }
+  },
+  {
+   "action": "supplier.deleted",
+   "meta": {
+    "name": "Sample Supplier New Ltd"
+   }
+  },
+  {
+   "action": "supplier.created",
+   "meta": {
+    "name": "Sample Supplier New Ltd"
+   }
+  }
+ ],
+ "stock_movements_for_probe_widget": [
+  "purchase 1.00 PURCHASE-10",
+  "sale -18.00 SALE-1",
+  "purchase_return -2.00 PRET-2",
+  "purchase_return -4.00 PRET-1",
+  "purchase 1.00 PURCHASE-6",
+  "purchase 1.00 PURCHASE-5",
+  "purchase 1.00 PURCHASE-4",
+  "purchase 1.00 PURCHASE-3",
+  "purchase 10.00 PURCHASE-2",
+  "purchase 10.00 PURCHASE-1"
+ ]
+}
