@@ -1,0 +1,117 @@
+[
+ {
+  "planned": 4.5,
+  "sentences": [
+   {
+    "text": "Supplier statements, in Mega-Net ERP Cloud.",
+    "caption": "See exactly what you owe each supplier",
+    "dur": 2.74
+   }
+  ]
+ },
+ {
+  "planned": 7.0,
+  "sentences": [
+   {
+    "text": "Your supplier says you owe more than you think.",
+    "caption": "Supplier: \"You owe me more\"",
+    "dur": 2.2275
+   },
+   {
+    "text": "And nobody can prove who is right.",
+    "caption": "Nobody can prove it",
+    "dur": 1.7525000000000002
+   }
+  ]
+ },
+ {
+  "planned": 9.0,
+  "sentences": [
+   {
+    "text": "Open the supplier. Balance Owed shows what you owe them today.",
+    "caption": "Balance Owed: what you owe today",
+    "dur": 3.9525
+   },
+   {
+    "text": "Then click Statement.",
+    "caption": "Click Statement",
+    "dur": 1.2025
+   }
+  ]
+ },
+ {
+  "planned": 12.0,
+  "sentences": [
+   {
+    "text": "The statement lists every purchase, payment and return, in date order.",
+    "caption": "Every line, in date order",
+    "dur": 4.14
+   },
+   {
+    "text": "Read it line by line: what you bought, what you paid, and what you returned.",
+    "caption": "Bought, paid, returned",
+    "dur": 4.114999999999999
+   }
+  ]
+ },
+ {
+  "planned": 13.0,
+  "sentences": [
+   {
+    "text": "After each line, the running balance goes up or down.",
+    "caption": "Running balance after each line",
+    "dur": 2.89
+   },
+   {
+    "text": "At the end, the closing balance is the figure you owe.",
+    "caption": "Closing balance",
+    "dur": 2.815
+   },
+   {
+    "text": "It matches Balance Owed, and Money You Owe on the dashboard.",
+    "caption": "Same figure everywhere",
+    "dur": 3.1775
+   }
+  ]
+ },
+ {
+  "planned": 15.0,
+  "sentences": [
+   {
+    "text": "Want a different time? Choose a period.",
+    "caption": "Choose a period",
+    "dur": 2.8150000000000004
+   },
+   {
+    "text": "Earlier entries are carried in as the opening balance.",
+    "caption": "Opening balance carried in",
+    "dur": 2.89
+   },
+   {
+    "text": "To agree the figure, read the lines out to your supplier, or take a screenshot.",
+    "caption": "Read it out, or take a screenshot",
+    "dur": 4.139999999999999
+   },
+   {
+    "text": "Owners, admins and accountants can open statements.",
+    "caption": "Owners, admins, accountants",
+    "dur": 3.3025
+   }
+  ]
+ },
+ {
+  "planned": 6.0,
+  "sentences": [
+   {
+    "text": "Know exactly what you owe each supplier.",
+    "caption": "Know what you owe each supplier",
+    "dur": 1.9024999999999999
+   },
+   {
+    "text": "Learn more at meganet software dot com dot N G.",
+    "caption": "meganetsoftware.com.ng",
+    "dur": 2.79
+   }
+  ]
+ }
+]

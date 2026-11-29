@@ -1,0 +1,147 @@
+{
+ "suppliers": [
+  "Sample Supplier A Ltd 555 0111 supplier.a@demo.example 330.00",
+  "Sample Supplier B Ltd 555 0112 — 0.00",
+  "Sample Supplier C Ltd 555 0113 — 0.00"
+ ],
+ "supplier_page": "← Suppliers | Sample Supplier A Ltd | Balance Owed | 330.00 | Contact | 555 0111 | supplier.a@demo.example | — | Recent Purchases | Statement | Search recent purchases | 1 to 2 of 2. Page 1 of 1 | Date | Total | Balance due | Nov 14, 2026 | 440.00 | 440.00 | Nov 3, 2026 | 700.00 | 700.00 | Page Size: | 25 | 1 to 2 of 2 | Page  |  of 1 | Showing this supplier's most recent purchases. View all purchases | Need help? Chat with us on WhatsApp",
+ "statement_url": "http://127.0.0.1:5173/suppliers/3/statement",
+ "statement_default": "← Supplier | Sample Supplier A Ltd — Statement | Period | Today | This week | This month | Last month | This quarter | This financial year | Last financial year | Custom range | Jan 1, 2026 – Nov 29, 2026 | Search statement | 1 to 5 of 5. Page 1 of 1 | Date | Reference | Description | Debit | Credit | Running balance | Opening balance | 0.00 | Nov 3, 2026 | PURCHASE-2 | Purchase — amount owed to supplier | — | 700.00 | 700.00 | Nov 10, 2026 | PAYMENT-1 | Payment made to supplier | 300.00 | — | 400.00 | Nov 14, 2026 | PURCHASE-3 | Purchase — amount owed to supplier | — | 440.00 | 840.00 | Nov 18, 2026 | PRET-1 | Purchase return — amount owed to supplier reduced | 110.00 | — | 730.00 | Nov 24, 2026 | PAYMENT-2 | Payment made to supplier | 400.00 | — | 330.00 | Closing balance | 330.00 | Page Size: | 25 | 1 to 5 of 5 | Page  |  of 1 | Need help? Chat with us on WhatsApp",
+ "statement_columns": [
+  "Date",
+  "Reference",
+  "Description",
+  "Debit",
+  "Credit",
+  "Running balance"
+ ],
+ "period_options": [
+  "Today",
+  "This week",
+  "This month",
+  "Last month",
+  "This quarter",
+  "This financial year",
+  "Last financial year",
+  "Custom range"
+ ],
+ "statement_rows": [
+  "Opening balance 0.00",
+  "Nov 3, 2026 PURCHASE-2 Purchase — amount owed to supplier — 700.00 700.00",
+  "Nov 10, 2026 PAYMENT-1 Payment made to supplier 300.00 — 400.00",
+  "Nov 14, 2026 PURCHASE-3 Purchase — amount owed to supplier — 440.00 840.00",
+  "Nov 18, 2026 PRET-1 Purchase return — amount owed to supplier reduced 110.00 — 730.00",
+  "Nov 24, 2026 PAYMENT-2 Payment made to supplier 400.00 — 330.00",
+  "Closing balance 330.00"
+ ],
+ "statement_custom": "← Supplier | Sample Supplier A Ltd — Statement | Period | Today | This week | This month | Last month | This quarter | This financial year | Last financial year | Custom range | Start date | End date | Nov 15, 2026 – Nov 29, 2026 | Search statement | 1 to 2 of 2. Page 1 of 1 | Date | Reference | Description | Debit | Credit | Running balance | Opening balance | 840.00 | Nov 18, 2026 | PRET-1 | Purchase return — amount owed to supplier reduced | 110.00 | — | 730.00 | Nov 24, 2026 | PAYMENT-2 | Payment made to supplier | 400.00 | — | 330.00 | Closing balance | 330.00 | Page Size: | 25 | 1 to 2 of 2 | Page  |  of 1 | Need help? Chat with us on WhatsApp",
+ "statement_custom_rows": [
+  "Opening balance 840.00",
+  "Nov 18, 2026 PRET-1 Purchase return — amount owed to supplier reduced 110.00 — 730.00",
+  "Nov 24, 2026 PAYMENT-2 Payment made to supplier 400.00 — 330.00",
+  "Closing balance 330.00"
+ ],
+ "dashboard": [
+  "Today's Sales: 0.00: 0 sales",
+  "Sales Summary: 0.00: 0 sales · Nov 1, 2026 – Nov 29, 2026",
+  "Money Owed to You: 0.00",
+  "Money You Owe: 330.00",
+  "Cash & Bank: 2,620.00: 1 account",
+  "Profit Summary: 0.00: Income 0.00 · Expenses 0.00"
+ ],
+ "payables": [
+  "Sample Supplier A Ltd 330.00 330.00 0.00 0.00 0.00",
+  "Total 330.00 330.00 0.00 0.00 0.00"
+ ],
+ "reports_index_statement_cards": [
+  "Customer Statements · One customer's sales, payments and credit notes for a period, with a running balance.",
+  "Supplier Statements · One supplier's purchases, payments and credit notes for a period, with a running balance."
+ ],
+ "buyer_sidebar": [
+  "Dashboard",
+  "Announcements",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "My Timesheet",
+  "My Allocations",
+  "Holidays & Capacity",
+  "Receipts",
+  "Purchases",
+  "Purchase Returns",
+  "Suppliers",
+  "Leave",
+  "My Payslips",
+  "Reports",
+  "AI Assistant",
+  "Help Tickets"
+ ],
+ "buyer_supplier_page_url": "http://127.0.0.1:5173/suppliers/3",
+ "buyer_sees_statement_link": 1,
+ "buyer_supplier_page_text": "← Suppliers | Sample Supplier A Ltd | Balance Owed | 330.00 | Contact | 555 0111 | supplier.a@demo.example | — | Recent Purchases | Statement | Search recent purchases | 1 to 2 of 2. Page 1 of 1 | Date | Total | Balance due | Nov 14, 2026 | 440.00 | 440.00 | Nov 3, 2026 | 700.00 | 700.00 | Page Size: | 25 | 1 to 2 of 2 | Page  |  of 1 | Showing this supplier's most recent purchases. View all purchases | Frontend 1.35.0 (dev) · Backend 1.6.0 (unknown) | Need help? Chat with us on WhatsApp",
+ "buyer_statement_url_after_direct_visit": "http://127.0.0.1:5173/",
+ "sales_sidebar": [
+  "Dashboard",
+  "Customers",
+  "Messages",
+  "Announcements",
+  "My Projects",
+  "My Tasks",
+  "All Tasks",
+  "Milestones",
+  "Timeline",
+  "My Timesheet",
+  "My Allocations",
+  "Holidays & Capacity",
+  "Sales",
+  "Quotations",
+  "Invoices",
+  "Receipts",
+  "Sales Returns",
+  "My Day",
+  "Leads",
+  "Pipeline",
+  "Opportunities",
+  "Forecast",
+  "Reports",
+  "Payments",
+  "Leave",
+  "My Payslips",
+  "Reports",
+  "AI Assistant",
+  "Help Tickets"
+ ],
+ "audit": [
+  "organization.created by owner@demo.example",
+  "settings.updated by owner@demo.example",
+  "user.added by owner@demo.example",
+  "user.added by owner@demo.example",
+  "login by sample.buyer@demo.example",
+  "login by sample.sales@demo.example",
+  "bank_account.opening_balance_set by owner@demo.example",
+  "supplier.created by owner@demo.example",
+  "supplier.created by owner@demo.example",
+  "supplier.created by owner@demo.example",
+  "product.created by owner@demo.example",
+  "product.created by owner@demo.example",
+  "product.created by owner@demo.example",
+  "purchase.created by owner@demo.example",
+  "purchase.created by owner@demo.example",
+  "payment.created by owner@demo.example",
+  "purchase.created by owner@demo.example",
+  "purchase_return.created by owner@demo.example",
+  "payment.created by owner@demo.example"
+ ],
+ "final_balances": {
+  "suppliers": [
+   "Sample Supplier A Ltd: 330.00",
+   "Sample Supplier B Ltd: 0.00",
+   "Sample Supplier C Ltd: 0"
+  ],
+  "cash": [
+   "Cash in hand: 2620.00"
+  ]
+ }
+}

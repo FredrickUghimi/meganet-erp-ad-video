@@ -1,0 +1,679 @@
+{
+ "role_flags": {
+  "purchasing_staff": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": true,
+   "can_manage_purchases": true,
+   "can_record_payments": false
+  },
+  "inventory_manager": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_purchases": false,
+   "can_record_payments": false
+  },
+  "hr_manager": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_purchases": false,
+   "can_record_payments": false
+  },
+  "staff": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_purchases": false,
+   "can_record_payments": true
+  },
+  "accountant": {
+   "can_view_accounting": true,
+   "can_manage_suppliers": false,
+   "can_manage_purchases": false,
+   "can_record_payments": false
+  },
+  "owner": {
+   "can_view_accounting": true,
+   "can_manage_suppliers": true,
+   "can_manage_purchases": true,
+   "can_record_payments": true
+  },
+  "admin": {
+   "can_view_accounting": true,
+   "can_manage_suppliers": true,
+   "can_manage_purchases": true,
+   "can_record_payments": true
+  },
+  "sales_manager": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_purchases": false,
+   "can_record_payments": true
+  },
+  "sales_staff": {
+   "can_view_accounting": false,
+   "can_manage_suppliers": false,
+   "can_manage_purchases": false,
+   "can_record_payments": true
+  }
+ },
+ "no_activity": {
+  "statement": {
+   "status": 200,
+   "range": [
+    "2026-11-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "0",
+   "count": 0,
+   "on_this_page": 0,
+   "next": false,
+   "lines": []
+  },
+  "balance": "0"
+ },
+ "story": {
+  "this_financial_year": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "330.00",
+   "count": 5,
+   "on_this_page": 5,
+   "next": false,
+   "lines": [
+    "2026-11-03 PURCHASE-1 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 700.00 | bal 700.00",
+    "2026-11-10 PAYMENT-1 | Payment made to supplier | dr 300.00 cr 0.00 | bal 400.00",
+    "2026-11-14 PURCHASE-2 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 440.00 | bal 840.00",
+    "2026-11-18 PRET-1 | Purchase return \u2014 amount owed to supplier reduced | dr 110.00 cr 0.00 | bal 730.00",
+    "2026-11-24 PAYMENT-2 | Payment made to supplier | dr 400.00 cr 0.00 | bal 330.00"
+   ]
+  },
+  "balance": "330.00",
+  "dashboard_money_you_owe": "330.00",
+  "payables": {
+   "total": "330.00",
+   "rows": {
+    "Sample Supplier A Ltd": "330.00"
+   }
+  }
+ },
+ "api_default_period_is_this_month": {
+  "status": 200,
+  "range": [
+   "2026-11-01",
+   "2026-11-29"
+  ],
+  "opening": "0",
+  "closing": "330.00",
+  "count": 5,
+  "on_this_page": 5,
+  "next": false,
+  "lines": [
+   "2026-11-03 PURCHASE-1 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 700.00 | bal 700.00",
+   "2026-11-10 PAYMENT-1 | Payment made to supplier | dr 300.00 cr 0.00 | bal 400.00",
+   "2026-11-14 PURCHASE-2 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 440.00 | bal 840.00",
+   "2026-11-18 PRET-1 | Purchase return \u2014 amount owed to supplier reduced | dr 110.00 cr 0.00 | bal 730.00",
+   "2026-11-24 PAYMENT-2 | Payment made to supplier | dr 400.00 cr 0.00 | bal 330.00"
+  ]
+ },
+ "custom_range_with_opening_balance_15_to_29_nov": {
+  "status": 200,
+  "range": [
+   "2026-11-15",
+   "2026-11-29"
+  ],
+  "opening": "840.00",
+  "closing": "330.00",
+  "count": 2,
+  "on_this_page": 2,
+  "next": false,
+  "lines": [
+   "2026-11-18 PRET-1 | Purchase return \u2014 amount owed to supplier reduced | dr 110.00 cr 0.00 | bal 730.00",
+   "2026-11-24 PAYMENT-2 | Payment made to supplier | dr 400.00 cr 0.00 | bal 330.00"
+  ]
+ },
+ "boundary_start_equals_entry_day_14_nov": {
+  "status": 200,
+  "range": [
+   "2026-11-14",
+   "2026-11-14"
+  ],
+  "opening": "400.00",
+  "closing": "840.00",
+  "count": 1,
+  "on_this_page": 1,
+  "next": false,
+  "lines": [
+   "2026-11-14 PURCHASE-2 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 440.00 | bal 840.00"
+  ]
+ },
+ "boundary_end_equals_entry_day_10_nov": {
+  "status": 200,
+  "range": [
+   "2026-11-01",
+   "2026-11-10"
+  ],
+  "opening": "0",
+  "closing": "400.00",
+  "count": 2,
+  "on_this_page": 2,
+  "next": false,
+  "lines": [
+   "2026-11-03 PURCHASE-1 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 700.00 | bal 700.00",
+   "2026-11-10 PAYMENT-1 | Payment made to supplier | dr 300.00 cr 0.00 | bal 400.00"
+  ]
+ },
+ "day_before_first_entry_range": {
+  "status": 200,
+  "range": [
+   "2026-11-01",
+   "2026-11-02"
+  ],
+  "opening": "0",
+  "closing": "0",
+  "count": 0,
+  "on_this_page": 0,
+  "next": false,
+  "lines": []
+ },
+ "range_with_no_entries_after_activity": {
+  "status": 200,
+  "range": [
+   "2026-11-25",
+   "2026-11-28"
+  ],
+  "opening": "330.00",
+  "closing": "330.00",
+  "count": 0,
+  "on_this_page": 0,
+  "next": false,
+  "lines": []
+ },
+ "period_today": {
+  "status": 200,
+  "range": [
+   "2026-11-29",
+   "2026-11-29"
+  ],
+  "opening": "330.00",
+  "closing": "330.00",
+  "count": 0,
+  "on_this_page": 0,
+  "next": false,
+  "lines": []
+ },
+ "period_last_month": {
+  "status": 200,
+  "range": [
+   "2026-10-01",
+   "2026-10-31"
+  ],
+  "opening": "0",
+  "closing": "0",
+  "count": 0,
+  "on_this_page": 0,
+  "next": false,
+  "lines": []
+ },
+ "bad_period": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "period": "Unknown period 'forever'. Use one of ['today', 'this_week', 'this_month', 'last_month', 'this_quarter', 'this_financial_year', 'last_financial_year'], or start_date/end_date."
+    }
+   }
+  }
+ },
+ "only_start_date": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": [
+     "start_date and end_date must be provided together."
+    ]
+   }
+  }
+ },
+ "start_after_end": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "start_date": "Must not be after end_date."
+    }
+   }
+  }
+ },
+ "missing_supplier_id": {
+  "status": 400,
+  "body": {
+   "error": {
+    "status_code": 400,
+    "message": "Validation failed.",
+    "details": {
+     "supplier_id": "This field is required."
+    }
+   }
+  }
+ },
+ "unknown_supplier_id": {
+  "status": 404,
+  "body": {
+   "error": {
+    "status_code": 404,
+    "message": "No Supplier matches the given query.",
+    "details": "No Supplier matches the given query."
+   }
+  }
+ },
+ "huge_range_1900_to_2200": {
+  "status": 200,
+  "range": [
+   "1900-01-01",
+   "2200-12-31"
+  ],
+  "opening": "0",
+  "closing": "330.00",
+  "count": 5,
+  "on_this_page": 5,
+  "next": false,
+  "lines": [
+   "2026-11-03 PURCHASE-1 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 700.00 | bal 700.00",
+   "2026-11-10 PAYMENT-1 | Payment made to supplier | dr 300.00 cr 0.00 | bal 400.00",
+   "2026-11-14 PURCHASE-2 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 440.00 | bal 840.00",
+   "2026-11-18 PRET-1 | Purchase return \u2014 amount owed to supplier reduced | dr 110.00 cr 0.00 | bal 730.00",
+   "2026-11-24 PAYMENT-2 | Payment made to supplier | dr 400.00 cr 0.00 | bal 330.00"
+  ]
+ },
+ "future_dated": {
+  "balance_on_supplier_page": "300.00",
+  "statement_this_financial_year_today": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "100.00",
+   "count": 1,
+   "on_this_page": 1,
+   "next": false,
+   "lines": [
+    "2026-11-05 PURCHASE-3 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 100.00 | bal 100.00"
+   ]
+  },
+  "statement_to_31_dec": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-12-31"
+   ],
+   "opening": "0",
+   "closing": "300.00",
+   "count": 3,
+   "on_this_page": 3,
+   "next": false,
+   "lines": [
+    "2026-11-05 PURCHASE-3 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 100.00 | bal 100.00",
+    "2026-12-15 PURCHASE-4 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 250.00 | bal 350.00",
+    "2026-12-20 PAYMENT-3 | Payment made to supplier | dr 50.00 cr 0.00 | bal 300.00"
+   ]
+  },
+  "payables_as_of_today": "100.00",
+  "payables_as_of_31_dec": "300.00",
+  "dashboard_money_you_owe_total": "430.00",
+  "payables_total_today": "430.00"
+ },
+ "overpay_payment": {
+  "status": 201,
+  "body": {
+   "id": 4,
+   "direction": "to_supplier",
+   "customer": null,
+   "customer_name": null,
+   "supplier": 4,
+   "supplier_name": "Sample Supplier Overpaid Ltd",
+   "related_sale": null,
+   "related_purchase": null,
+   "amount": "250.00",
+   "payment_date": "2026-11-20",
+   "method": "Bank Transfer",
+   "bank_account": 1,
+   "bank_account_name": "Cash in hand",
+   "created_by_email": "owner@probe.example",
+   "created_at": "2026-11-29T15:20:24.817109Z"
+  }
+ },
+ "overpaid": {
+  "balance_on_supplier_page": "-150.00",
+  "statement": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "-150.00",
+   "count": 2,
+   "on_this_page": 2,
+   "next": false,
+   "lines": [
+    "2026-11-02 PURCHASE-5 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 100.00 | bal 100.00",
+    "2026-11-20 PAYMENT-4 | Payment made to supplier | dr 250.00 cr 0.00 | bal -150.00"
+   ]
+  },
+  "payables_rows": "absent from Payables",
+  "payables_total": "430.00",
+  "dashboard_money_you_owe": "430.00"
+ },
+ "deactivated": {
+  "statement": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "-150.00",
+   "count": 2,
+   "on_this_page": 2,
+   "next": false,
+   "lines": [
+    "2026-11-02 PURCHASE-5 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 100.00 | bal 100.00",
+    "2026-11-20 PAYMENT-4 | Payment made to supplier | dr 250.00 cr 0.00 | bal -150.00"
+   ]
+  },
+  "listed_in_all": true,
+  "listed_with_is_active_true": false,
+  "balance_still_shown": "-150.00"
+ },
+ "not_on_statement": {
+  "purchases": {
+   "paid_in_full_total": "100.00",
+   "part_paid_total": "100.00",
+   "part_paid_paid": "40.00",
+   "unpaid_total": "100.00"
+  },
+  "statement": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "130.00",
+   "count": 3,
+   "on_this_page": 3,
+   "next": false,
+   "lines": [
+    "2026-11-03 PURCHASE-7 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 60.00 | bal 60.00",
+    "2026-11-04 PURCHASE-8 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 100.00 | bal 160.00",
+    "2026-11-06 PAYMENT-5 | Payment made to supplier | dr 30.00 cr 0.00 | bal 130.00"
+   ]
+  },
+  "balance": "130.00"
+ },
+ "rounding": {
+  "statement": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "1.99",
+   "count": 3,
+   "on_this_page": 3,
+   "next": false,
+   "lines": [
+    "2026-11-02 PURCHASE-9 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 0.99 | bal 0.99",
+    "2026-11-03 PURCHASE-10 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.10 | bal 2.09",
+    "2026-11-04 PAYMENT-6 | Payment made to supplier | dr 0.10 cr 0.00 | bal 1.99"
+   ]
+  },
+  "balance": "1.99"
+ },
+ "same_day_payment_recorded_first": {
+  "status": 200,
+  "range": [
+   "2026-01-01",
+   "2026-11-29"
+  ],
+  "opening": "0",
+  "closing": "15.00",
+  "count": 2,
+  "on_this_page": 2,
+  "next": false,
+  "lines": [
+   "2026-11-10 PAYMENT-7 | Payment made to supplier | dr 5.00 cr 0.00 | bal -5.00",
+   "2026-11-10 PURCHASE-11 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 20.00 | bal 15.00"
+  ]
+ },
+ "long_list": {
+  "default_page": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "230.00",
+   "count": 230,
+   "on_this_page": 25,
+   "next": true,
+   "lines": [
+    "2026-01-01 PURCHASE-12 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 1.00",
+    "2026-01-02 PURCHASE-67 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 2.00",
+    "2026-01-03 PURCHASE-122 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 3.00",
+    "2026-01-04 PURCHASE-177 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 4.00",
+    "2026-01-05 PURCHASE-232 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 5.00",
+    "2026-01-07 PURCHASE-45 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 6.00",
+    "2026-01-08 PURCHASE-100 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 7.00",
+    "2026-01-09 PURCHASE-155 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 8.00",
+    "2026-01-10 PURCHASE-210 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 9.00",
+    "2026-01-12 PURCHASE-23 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 10.00",
+    "2026-01-13 PURCHASE-78 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 11.00",
+    "2026-01-14 PURCHASE-133 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 12.00"
+   ]
+  },
+  "page_size_200": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "230.00",
+   "count": 230,
+   "on_this_page": 200,
+   "next": true,
+   "lines": [
+    "2026-01-01 PURCHASE-12 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 1.00",
+    "2026-01-02 PURCHASE-67 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 2.00",
+    "2026-01-03 PURCHASE-122 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 3.00",
+    "2026-01-04 PURCHASE-177 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 4.00",
+    "2026-01-05 PURCHASE-232 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 5.00",
+    "2026-01-07 PURCHASE-45 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 6.00",
+    "2026-01-08 PURCHASE-100 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 7.00",
+    "2026-01-09 PURCHASE-155 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 8.00",
+    "2026-01-10 PURCHASE-210 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 9.00",
+    "2026-01-12 PURCHASE-23 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 10.00",
+    "2026-01-13 PURCHASE-78 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 11.00",
+    "2026-01-14 PURCHASE-133 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 12.00"
+   ]
+  },
+  "page_size_500": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "230.00",
+   "count": 230,
+   "on_this_page": 200,
+   "next": true,
+   "lines": [
+    "2026-01-01 PURCHASE-12 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 1.00",
+    "2026-01-02 PURCHASE-67 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 2.00",
+    "2026-01-03 PURCHASE-122 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 3.00",
+    "2026-01-04 PURCHASE-177 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 4.00",
+    "2026-01-05 PURCHASE-232 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 5.00",
+    "2026-01-07 PURCHASE-45 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 6.00",
+    "2026-01-08 PURCHASE-100 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 7.00",
+    "2026-01-09 PURCHASE-155 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 8.00",
+    "2026-01-10 PURCHASE-210 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 9.00",
+    "2026-01-12 PURCHASE-23 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 10.00",
+    "2026-01-13 PURCHASE-78 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 11.00",
+    "2026-01-14 PURCHASE-133 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 12.00"
+   ]
+  },
+  "page_2_of_default": {
+   "status": 200,
+   "range": [
+    "2026-01-01",
+    "2026-11-29"
+   ],
+   "opening": "0",
+   "closing": "230.00",
+   "count": 230,
+   "on_this_page": 25,
+   "next": true,
+   "lines": [
+    "2026-02-06 PURCHASE-233 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 26.00",
+    "2026-02-08 PURCHASE-46 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 27.00",
+    "2026-02-09 PURCHASE-101 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 28.00",
+    "2026-02-10 PURCHASE-156 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 29.00",
+    "2026-02-11 PURCHASE-211 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 30.00",
+    "2026-02-13 PURCHASE-24 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 31.00",
+    "2026-02-14 PURCHASE-79 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 32.00",
+    "2026-02-15 PURCHASE-134 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 33.00",
+    "2026-02-16 PURCHASE-189 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 34.00",
+    "2026-02-19 PURCHASE-57 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 35.00",
+    "2026-02-20 PURCHASE-112 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 36.00",
+    "2026-02-21 PURCHASE-167 | Purchase \u2014 amount owed to supplier | dr 0.00 cr 1.00 | bal 37.00"
+   ]
+  },
+  "balance": "230.00"
+ },
+ "role_access": {
+  "purchasing_staff": {
+   "statement": 403,
+   "customer_statement_endpoint": 403,
+   "supplier_page_api": 200,
+   "payables_report": 403,
+   "dashboard_payables_visible": false
+  },
+  "inventory_manager": {
+   "statement": 403,
+   "customer_statement_endpoint": 403,
+   "supplier_page_api": 200,
+   "payables_report": 403,
+   "dashboard_payables_visible": false
+  },
+  "hr_manager": {
+   "statement": 403,
+   "customer_statement_endpoint": 403,
+   "supplier_page_api": 200,
+   "payables_report": 403,
+   "dashboard_payables_visible": false
+  },
+  "staff": {
+   "statement": 403,
+   "customer_statement_endpoint": 403,
+   "supplier_page_api": 200,
+   "payables_report": 403,
+   "dashboard_payables_visible": false
+  },
+  "accountant": {
+   "statement": 200,
+   "customer_statement_endpoint": 404,
+   "supplier_page_api": 200,
+   "payables_report": 200,
+   "dashboard_payables_visible": true
+  },
+  "owner": {
+   "statement": 200,
+   "customer_statement_endpoint": 404,
+   "supplier_page_api": 200,
+   "payables_report": 200,
+   "dashboard_payables_visible": true
+  },
+  "admin": {
+   "statement": 200,
+   "customer_statement_endpoint": 404,
+   "supplier_page_api": 200,
+   "payables_report": 200,
+   "dashboard_payables_visible": true
+  },
+  "sales_manager": {
+   "statement": 403,
+   "customer_statement_endpoint": 403,
+   "supplier_page_api": 200,
+   "payables_report": 403,
+   "dashboard_payables_visible": false
+  },
+  "sales_staff": {
+   "statement": 403,
+   "customer_statement_endpoint": 403,
+   "supplier_page_api": 200,
+   "payables_report": 403,
+   "dashboard_payables_visible": false
+  }
+ },
+ "unauthenticated_statement": 401,
+ "other_org_asks_for_this_supplier": {
+  "status": 404
+ },
+ "customer_statement": {
+  "status": 200,
+  "keys": [
+   "closing_balance",
+   "customer",
+   "end_date",
+   "entries",
+   "opening_balance",
+   "start_date"
+  ]
+ },
+ "statement_is_read_only_methods": {
+  "post": 405,
+  "put": 405,
+  "patch": 405,
+  "delete": 405
+ },
+ "export_style_endpoints": {
+  "pdf/": 404,
+  "csv/": 404,
+  "export/": 404,
+  "send/": 404,
+  "email/": 404
+ },
+ "export_by_format_param": {
+  "csv": [
+   "application/json"
+  ],
+  "pdf": [
+   "application/json"
+  ]
+ },
+ "audit": {
+  "rows_before_viewing_statements": 279,
+  "rows_after_viewing_two_statements": 279,
+  "actions_present": [
+   "customer.created",
+   "login",
+   "purchase.created"
+  ]
+ }
+}
